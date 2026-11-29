@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="WorkloadTools" constructor="WorkloadSnapshotPlanner" version="0.0.1" display-name-key="Workload Snapshot Planner" description-key="Pharmacy Workload Snapshot Planner: builds the daily directorate workload table from Ward List and Review List reports, sharing only anonymised snapshots" control-type="standard" >
+    <!-- No external services: everything runs in the browser; data is saved by the host app through the SharePoint connector -->
+    <external-service-usage enabled="false">
+    </external-service-usage>
+    <!-- JSON array of snapshot chunks from the WorkloadSnapshots SharePoint list (see SETUP.md) -->
+    <property name="reportsData" display-name-key="Snapshots data" description-key="JSON of the shared report snapshot chunks: [{ReportKey, FileName, Kind, Seq, Parts, Chunk, UploadedBy, UploadedAt}]" of-type="Multiple" usage="input" required="false" />
+    <!-- JSON array of list chunks from the WorkloadSnapshotConfig SharePoint list (see SETUP.md) -->
+    <property name="configData" display-name-key="Config data" description-key="JSON of the shared list chunks: [{Kind, Seq, Chunk, SavedBy, SavedAt}]" of-type="Multiple" usage="input" required="false" />
+    <property name="userName" display-name-key="User name" description-key="Name of the signed-in user, recorded against uploads and saves" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="saveStatus" display-name-key="Save status" description-key="Result of the last save, set by the host app (text beginning with Error is shown in red)" of-type="Multiple" usage="input" required="false" />
+    <!-- Request for the host app to save or clear data; handled in the control's OnChange -->
+    <property name="saveRequest" display-name-key="Save request" description-key="JSON request for the host app (op: addReports, clearReports, saveConfig or refresh)" of-type="Multiple" usage="output" required="false" />
+    <resources>
+      <code path="index.ts" order="1"/>
+      <css path="css/WorkloadSnapshotPlanner.css" order="1" />
+    </resources>
+  </control>
+</manifest>

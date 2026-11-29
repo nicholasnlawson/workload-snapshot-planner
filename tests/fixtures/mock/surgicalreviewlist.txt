@@ -1,0 +1,866 @@
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 1
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X05331022         O'NEILL,DARREN          DGC30-2       Morphine Sulphate 10 MG/1 ML Ampoule                       5 MG               AS REQUIRED EVERY 4 HR               01/11/26-2330          PRN US
+                                                                                                                                                                                                      RN
+X05331022         O'NEILL,DARREN          DGC30-2       Cyclizine 50 MG/1 ML Ampoule                               50 MG              AS REQUIRED EVERY 8 HR               01/11/26-2330          PRN US
+                                                                                                                                                                                                      RN
+X05331022         O'NEILL,DARREN          DGC30-2       Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 10pm                   02/11/26-0005          SCH US
+                                                                                                                                                                                                      RN
+X05331033         QURESHI,AMINA           DGC30-3       Insulin Glargine (Lantus) 100 Units/ML                     18 UNIT            ONCE A DAY AT 10pm                   30/10/26-2030          SCH US
+                                                                                                                                                                                                      RN
+X05331033         QURESHI,AMINA           DGC30-3       Insulin Aspart (Novorapid) 100 Units/ML                    6 UNIT             THREE TIMES A DAY WITH MEALS         30/10/26-2032          SCH US
+                                                                                                                                                                                                      RN
+X05331055         DIXON,SARAH             DGC30-6       Metformin 500 MG Tablet                                    1 G                TWICE A DAY                          02/11/26-0730          SCH US
+                                                                                                                                                                                                      RN
+X05331055         DIXON,SARAH             DGC30-6       Amlodipine 5 MG Tablet                                     5 MG               ONCE A DAY AT 8am                    02/11/26-0730          SCH US
+                                                                                                                                                                                                      RN
+X05331055         DIXON,SARAH             DGC30-6       Atorvastatin 20 MG Tablet                                  20 MG              ONCE A DAY AT 10pm                   02/11/26-0731          SCH US
+                                                                                                                                                                                                      RN
+X05331066         MCALLISTER,HUGH         DGC30-8       Levetiracetam 500 MG Tablet                                1 G                TWICE A DAY                          29/10/26-1800          SCH US
+                                                                                                                                                                                                      RN
+X05332066         ROBSON,CALLUM           DGC31-10      Adalimumab (Humira) 40 MG/0.4 ML Pen                       40 MG              EVERY 2 WEEKS (TUESDAY)              01/11/26-1900          SCH US
+                                                                                                                                                                                                      RN
+X05332066         ROBSON,CALLUM           DGC31-10      Mesalazine 800 MG M/R Tablet                               2.4 G              TWICE A DAY                          01/11/26-1900          SCH US
+                                                                                                                                                                                                      RN
+X05332022         NATH,VIKRAM             DGC31-3       Chlordiazepoxide 10 MG Capsule                             20 MG              FOUR TIMES A DAY                     01/11/26-2100          SCH US
+                                                                                                                                                                                                      RN
+X05332022         NATH,VIKRAM             DGC31-3       Pabrinex IV High Potency Ampoules                          1 PAIR             THREE TIMES A DAY                    01/11/26-2102          SCH US
+                                                                                                                                                                                                      RN
+X05332022         NATH,VIKRAM             DGC31-3       Thiamine 100 MG Tablet                                     100 MG             THREE TIMES A DAY                    01/11/26-2102          SCH US
+                                                                                                                                                                                                      RN
+X05332044         AHMED,KHALID            DGC31-7       Gliclazide 80 MG Tablet                                    160 MG             TWICE A DAY                          02/11/26-0410          SCH US
+                                                                                                                                                                                                      RN
+X05332044         AHMED,KHALID            DGC31-7       Metformin 500 MG Tablet                                    500 MG             TWICE A DAY                          02/11/26-0410          SCH US
+                                                                                                                                                                                                      RN
+X05332044         AHMED,KHALID            DGC31-7       Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 10pm                   02/11/26-0412          SCH US
+                                                                                                                                                                                                      RN
+X05332044         AHMED,KHALID            DGC31-7       Ramipril 5 MG Capsule                                      5 MG               ONCE A DAY AT 8am                    02/11/26-0412          SCH US
+                                                                                                                                                                                                      RN
+X05332055         WILKINSON,JOAN          DGC31-9       Warfarin 1 MG Tablet                                       4 MG               ONCE A DAY AT 6pm                    25/10/26-1745          SCH US
+                                                                                                                                                                                                      RN
+X05333011         FLETCHER,NORMA          DGC33-1       Pyridostigmine 60 MG Tablet                                60 MG              FOUR TIMES A DAY                     29/10/26-1500          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 2
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X05333022         SINGH,HARPREET          DGC33-2       Lisinopril 10 MG Tablet                                    10 MG              ONCE A DAY AT 8am                    01/11/26-2100          SCH US
+                                                                                                                                                                                                      RN
+X05333022         SINGH,HARPREET          DGC33-2       Co-codamol 30/500 MG Tablet                                2 TABLETS          AS REQUIRED EVERY 6 HR               01/11/26-2105          PRN US
+                                                                                                                                                                                                      RN
+X05333033         DONNELLY,BRIDGET        DGC33-4       Methotrexate 2.5 MG Tablet                                 15 MG              ONCE A WEEK (TUESDAY)                30/10/26-1600          SCH US
+                                                                                                                                                                                                      RN
+X05333033         DONNELLY,BRIDGET        DGC33-4       Folic Acid 5 MG Tablet                                     5 MG               ONCE A DAY EXCEPT TUESDAY            30/10/26-1600          SCH US
+                                                                                                                                                                                                      RN
+X05333044         OKAFOR,CHIDERA          DGC33-5       Paracetamol 1 G/100 ML Infusion                            1 G                FOUR TIMES A DAY                     02/11/26-0600          SCH US
+                                                                                                                                                                                                      RN
+X05333066         LAVENDER,SEAN           DGC33-7       Phenytoin Sodium (Epanutin) 100 MG Capsule                 300 MG             ONCE A DAY AT 10pm                   31/10/26-2200          SCH US
+                                                                                                                                                                                                      RN
+X05336033         MBEKI,THABO             DGC36-4       Insulin Glargine (Lantus) 100 Units/ML                     24 UNIT            ONCE A DAY AT 10pm                   01/11/26-2145          SCH US
+                                                                                                                                                                                                      RN
+X05336033         MBEKI,THABO             DGC36-4       Insulin Aspart (Novorapid) 100 Units/ML                    8 UNIT             THREE TIMES A DAY WITH MEALS         01/11/26-2145          SCH US
+                                                                                                                                                                                                      RN
+X05336033         MBEKI,THABO             DGC36-4       Flucloxacillin 500 MG Capsule                              1 G                FOUR TIMES A DAY                     01/11/26-2150          SCH US
+                                                                                                                                                                                                      RN
+X05336044         CARTER,EDNA             DGC36-5       Rivaroxaban 20 MG Tablet                                   20 MG              ONCE A DAY AT 12pm                   29/10/26-1700          SCH US
+                                                                                                                                                                                                      RN
+X05336044         CARTER,EDNA             DGC36-5       Salbutamol 2.5 MG/2.5 ML Nebule                            2.5 MG             FOUR TIMES A DAY                     29/10/26-1705          SCH US
+                                                                                                                                                                                                      RN
+X05336044         CARTER,EDNA             DGC36-5       Ipratropium 500 MCG/2 ML Nebule                            500 MCG            FOUR TIMES A DAY                     29/10/26-1705          SCH US
+                                                                                                                                                                                                      RN
+X05336055         WATTS,BRIAN             DGC36-6       Ramipril 10 MG Capsule                                     10 MG              ONCE A DAY AT 8am                    02/11/26-0700          SCH US
+                                                                                                                                                                                                      RN
+X05336055         WATTS,BRIAN             DGC36-6       Bisoprolol 5 MG Tablet                                     5 MG               ONCE A DAY AT 8am                    02/11/26-0700          SCH US
+                                                                                                                                                                                                      RN
+X05336055         WATTS,BRIAN             DGC36-6       Allopurinol 300 MG Tablet                                  300 MG             ONCE A DAY AT 8am                    02/11/26-0700          SCH US
+                                                                                                                                                                                                      RN
+X05336066         HINDMARSH,SYLVIA        DGC36-8       Warfarin 1 MG Tablet                                       3 MG               ONCE A DAY AT 6pm                    28/10/26-1800          SCH US
+                                                                                                                                                                                                      RN
+X05341022         VAZ,CATARINA            DGD41-3       ~Tacrolimus (Prograf) 1 MG Capsule                         4 MG               TWICE A DAY AT 8am AND 8pm           01/11/26-1600          SCH US
+                                                                                                                                                                                                      RN
+X05341022         VAZ,CATARINA            DGD41-3       Mycophenolate Mofetil 500 MG Tablet                        500 MG             TWICE A DAY                          01/11/26-1600          SCH US
+                                                                                                                                                                                                      RN
+X05341022         VAZ,CATARINA            DGD41-3       Prednisolone 5 MG Tablet                                   5 MG               ONCE A DAY AT 8am                    01/11/26-1600          SCH US
+                                                                                                                                                                                                      RN
+X05341033         BRADLEY,KENNETH         DGD41-5       Bicalutamide 150 MG Tablet                                 150 MG             ONCE A DAY AT 8am                    30/10/26-1800          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 3
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X05341044         STOREY,MAUREEN          DGD41-6       Nitrofurantoin 50 MG Tablet                                100 MG             ONCE A DAY AT 10pm                   29/10/26-2000          SCH US
+                                                                                                                                                                                                      RN
+X05341066         NGUYEN,LINH             DGD41-9       Ibuprofen 400 MG Tablet                                    400 MG             AS REQUIRED EVERY 8 HR               02/11/26-0500          PRN US
+                                                                                                                                                                                                      RN
+X05341066         NGUYEN,LINH             DGD41-9       Paracetamol 500 MG Tablet                                  1 G                FOUR TIMES A DAY                     02/11/26-0500          SCH US
+                                                                                                                                                                                                      RN
+X05342011         ARMSTRONG,IVY           DGD42-1       Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 10pm                   26/10/26-2100          SCH US
+                                                                                                                                                                                                      RN
+X05342033         HALLIDAY,GRETA          DGD42-4       Etanercept (Enbrel) 50 MG/1 ML Pen                         50 MG              ONCE A WEEK (FRIDAY)                 01/11/26-1900          SCH US
+                                                                                                                                                                                                      RN
+X05342033         HALLIDAY,GRETA          DGD42-4       Amitriptyline 10 MG Tablet                                 20 MG              ONCE A DAY AT 10pm                   01/11/26-1900          SCH US
+                                                                                                                                                                                                      RN
+X05342044         BOOTH,DENNIS            DGD42-6       Co-beneldopa (Sinemet Plus) 25/100 MG Tab                  1 TABLET           FOUR TIMES A DAY (6/10/2/6)          29/10/26-1800          SCH US
+                                                                                                                                                                                                      RN
+X05342066         KUMAR,RAJESH            DGD42-8       Prednisolone 5 MG Tablet                                   40 MG              ONCE A DAY AT 8am                    02/11/26-0700          SCH US
+                                                                                                                                                                                                      RN
+X05342066         KUMAR,RAJESH            DGD42-8       Salbutamol 100 MCG Inhaler                                 2 PUFFS            AS REQUIRED EVERY 4 HR               02/11/26-0700          PRN US
+                                                                                                                                                                                                      RN
+X05342066         KUMAR,RAJESH            DGD42-8       Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 10pm                   02/11/26-0705          SCH US
+                                                                                                                                                                                                      RN
+X05347022         ABBOTT,CAROLINE         DGD47-2       Lamotrigine 100 MG Tablet                                  150 MG             TWICE A DAY                          01/11/26-2100          SCH US
+                                                                                                                                                                                                      RN
+X05347033         O'HARA,FRANCES          DGD47-4       Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          29/10/26-1700          SCH US
+                                                                                                                                                                                                      RN
+X05347033         O'HARA,FRANCES          DGD47-4       Letrozole 2.5 MG Tablet                                    2.5 MG             ONCE A DAY AT 8am                    29/10/26-1700          SCH US
+                                                                                                                                                                                                      RN
+X05347044         TODD,MARLENE            DGD47-5       Edoxaban 60 MG Tablet                                      60 MG              ONCE A DAY AT 8am                    28/10/26-1800          SCH US
+                                                                                                                                                                                                      RN
+X05347055         RILEY,GEMMA             DGD47-6       Tranexamic Acid 500 MG Tablet                              1 G                THREE TIMES A DAY                    02/11/26-0730          SCH US
+                                                                                                                                                                                                      RN
+X05347055         RILEY,GEMMA             DGD47-6       Morphine Sulphate (Oramorph) 10 MG/5 ML                    10 MG              AS REQUIRED EVERY 2 HR               02/11/26-0730          PRN US
+                                                                                                                                                                                                      RN
+X05347055         RILEY,GEMMA             DGD47-6       Ferrous Fumarate 210 MG Tablet                             210 MG             TWICE A DAY                          02/11/26-0730          SCH US
+                                                                                                                                                                                                      RN
+X05347066         CHAPMAN,VERA            DGD47-8       Morphine Sulphate 10 MG/1 ML Ampoule                       5 MG               AS REQUIRED EVERY 1 HR               27/10/26-1600          PRN US
+                                                                                                                                                                                                      RN
+X05347066         CHAPMAN,VERA            DGD47-8       Cyclizine 50 MG/1 ML Ampoule                               50 MG              AS REQUIRED EVERY 8 HR               27/10/26-1600          PRN US
+                                                                                                                                                                                                      RN
+X05347066         CHAPMAN,VERA            DGD47-8       Midazolam 10 MG/2 ML Ampoule                               2.5 MG             AS REQUIRED EVERY 1 HR               27/10/26-1600          PRN US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 4
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X05348011         MILBURN,ELSIE           DGD48-1       Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 10pm                   31/10/26-2100          SCH US
+                                                                                                                                                                                                      RN
+X05348022         SNAITH,WALTER           DGD48-2       Insulin Human Mix 30/70 (Humulin M3)                       26 UNIT            TWICE A DAY BEFORE MEALS             01/11/26-1800          SCH US
+                                                                                                                                                                                                      RN
+X05348033         PATTERSON,NORA          DGD48-3       Baclofen 10 MG Tablet                                      10 MG              THREE TIMES A DAY                    30/10/26-1800          SCH US
+                                                                                                                                                                                                      RN
+X05348033         PATTERSON,NORA          DGD48-3       Co-codamol 8/500 MG Tablet                                 2 TABLETS          AS REQUIRED EVERY 6 HR               30/10/26-1800          PRN US
+                                                                                                                                                                                                      RN
+X05348044         RIPLEY,DENZIL           DGD48-5       Methadone 1 MG/1 ML Oral Solution                          60 ML              ONCE A DAY AT 8am                    02/11/26-0400          SCH US
+                                                                                                                                                                                                      RN
+X05348044         RIPLEY,DENZIL           DGD48-5       Senna 7.5 MG Tablet                                        2 TABLETS          ONCE A DAY AT 10pm                   02/11/26-0400          SCH US
+                                                                                                                                                                                                      RN
+X05348066         ELLIOTT,FRANK           DGD48-9       Carbamazepine M/R 200 MG Tablet                            400 MG             TWICE A DAY                          29/10/26-2000          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 5
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06001010         STOKOE,LIAM             DGB20-1       Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    30/10/26-1642          SCH US
+                                                                                                                                                                                                      RN
+X06001010         STOKOE,LIAM             DGB20-1       Gentamicin 80 MG/2 ML Ampoule                              360 MG             ONCE A DAY AT 2pm                    31/10/26-0945          SCH US
+                                                                                                                                                                                                      RN
+X06001010         STOKOE,LIAM             DGB20-1       Sodium Chloride 0.9% Infusion 1000 ML                      1000 ML            OVER 6 HOURS                         02/11/26-0532          ONCE US
+                                                                                                                                                                                                      RN
+X06001010         STOKOE,LIAM             DGB20-1       Lansoprazole 30 MG Capsule                                 30 MG              ONCE A DAY AT 8am                    02/11/26-0536          SCH US
+                                                                                                                                                                                                      RN
+X06001034         EMBLETON,COLIN          DGB20-18      Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    28/10/26-0915          SCH US
+                                                                                                                                                                                                      RN
+X06001034         EMBLETON,COLIN          DGB20-18      Gentamicin 80 MG/2 ML Ampoule                              360 MG             ONCE A DAY AT 2pm                    21/10/26-0244          SCH US
+                                                                                                                                                                                                      RN
+X06002010         WILSON,CHLOE            DGB21-11      Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     26/10/26-1506          SCH US
+                                                                                                                                                                                                      RN
+X06002010         WILSON,CHLOE            DGB21-11      Edoxaban 60 MG Tablet                                      60 MG              ONCE A DAY AT 6pm                    01/11/26-0203          SCH US
+                                                                                                                                                                                                      RN
+X06002027         HERON,EMMA              DGB21-18      Edoxaban 60 MG Tablet                                      60 MG              ONCE A DAY AT 6pm                    23/10/26-0716          SCH US
+                                                                                                                                                                                                      RN
+X06002027         HERON,EMMA              DGB21-18      Adcal-D3 Chewable Tablet                                   1 TABLET           TWICE A DAY                          21/10/26-1315          SCH US
+                                                                                                                                                                                                      RN
+X06002027         HERON,EMMA              DGB21-18      Paracetamol 500 MG Tablet                                  1 G                FOUR TIMES A DAY                     02/11/26-0207          SCH US
+                                                                                                                                                                                                      RN
+X06003034         DAWSON,DANIEL           DGB22-21      Furosemide 20 MG/2 ML Ampoule                              40 MG              TWICE A DAY                          02/11/26-0310          SCH US
+                                                                                                                                                                                                      RN
+X06003034         DAWSON,DANIEL           DGB22-21      Warfarin 1 MG Tablet                                       3 MG               ONCE A DAY AT 6pm                    01/11/26-1216          SCH US
+                                                                                                                                                                                                      RN
+X06003034         DAWSON,DANIEL           DGB22-21      Ramipril 2.5 MG Capsule                                    2.5 MG             ONCE A DAY AT 8am                    31/10/26-1432          SCH US
+                                                                                                                                                                                                      RN
+X06003034         DAWSON,DANIEL           DGB22-21      Ticagrelor 90 MG Tablet                                    90 MG              TWICE A DAY                          01/11/26-2343          SCH US
+                                                                                                                                                                                                      RN
+X06004027         CROZIER,JOHN            DGB26-3.2     Omeprazole 40 MG Injection                                 40 MG              TWICE A DAY                          31/10/26-1124          SCH US
+                                                                                                                                                                                                      RN
+X06005027         HERON,MOHAMMED          DGB28-16      Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          28/10/26-1538          SCH US
+                                                                                                                                                                                                      RN
+X06005027         HERON,MOHAMMED          DGB28-16      Aciclovir 400 MG Tablet                                    400 MG             TWICE A DAY                          02/11/26-0044          SCH US
+                                                                                                                                                                                                      RN
+X06005034         ELDER,PRIYA             DGB28-23      Co-Trimoxazole 480 MG Tablet                               480 MG             ONCE A DAY ON MON WED FRI            23/10/26-2039          SCH US
+                                                                                                                                                                                                      RN
+X06005041         THIRLWELL,AISHA         DGB28-3       Mycophenolate Mofetil 500 MG Tablet                        1 G                TWICE A DAY                          26/10/26-0859          SCH US
+                                                                                                                                                                                                      RN
+X06005041         THIRLWELL,AISHA         DGB28-3       Allopurinol 100 MG Tablet                                  100 MG             ONCE A DAY AT 8am                    26/10/26-2036          SCH US
+                                                                                                                                                                                                      RN
+X06006010         RAHMAN,KAREN            DGC32-16      Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          02/11/26-0632          SCH US
+                                                                                                                                                                                                      RN
+X06006010         RAHMAN,KAREN            DGC32-16      Levetiracetam 500 MG Tablet                                500 MG             TWICE A DAY                          01/11/26-1927          SCH US
+                                                                                                                                                                                                      RN
+X06006010         RAHMAN,KAREN            DGC32-16      Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    02/11/26-0527          SCH US
+                                                                                                                                                                                                      RN
+X06006010         RAHMAN,KAREN            DGC32-16      Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          02/11/26-0644          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 6
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06006027         OWENS,EMMA              DGC32-2       Prednisolone 5 MG Tablet                                   30 MG              ONCE A DAY AT 8am                    24/10/26-0827          SCH US
+                                                                                                                                                                                                      RN
+X06006034         DAS,FATIMA              DGC32-23      Atorvastatin 40 MG Tablet                                  40 MG              ONCE A DAY AT 10pm                   01/11/26-1959          SCH US
+                                                                                                                                                                                                      RN
+X06006034         DAS,FATIMA              DGC32-23      Furosemide 40 MG Tablet                                    40 MG              ONCE A DAY AT 8am                    02/11/26-0332          SCH US
+                                                                                                                                                                                                      RN
+X06006034         DAS,FATIMA              DGC32-23      Lansoprazole 30 MG Capsule                                 30 MG              ONCE A DAY AT 8am                    01/11/26-1959          SCH US
+                                                                                                                                                                                                      RN
+X06006034         DAS,FATIMA              DGC32-23      Senna 7.5 MG Tablet                                        2 TABLETS          ONCE A DAY AT 10pm                   02/11/26-0538          SCH US
+                                                                                                                                                                                                      RN
+X06007010         REID,KENNETH            DGCCU-1.4     Amiodarone 200 MG Tablet                                   200 MG             THREE TIMES A DAY                    30/10/26-1043          SCH US
+                                                                                                                                                                                                      RN
+X06007010         REID,KENNETH            DGCCU-1.4     Ticagrelor 90 MG Tablet                                    90 MG              TWICE A DAY                          29/10/26-0218          SCH US
+                                                                                                                                                                                                      RN
+X06007027         HUTCHINSON,EMMA         DGCCU-2.1     Ticagrelor 90 MG Tablet                                    90 MG              TWICE A DAY                          29/10/26-0405          SCH US
+                                                                                                                                                                                                      RN
+X06007027         HUTCHINSON,EMMA         DGCCU-2.1     Lansoprazole 30 MG Capsule                                 30 MG              ONCE A DAY AT 8am                    01/11/26-0525          SCH US
+                                                                                                                                                                                                      RN
+X06007027         HUTCHINSON,EMMA         DGCCU-2.1     Bisoprolol 5 MG Tablet                                     5 MG               ONCE A DAY AT 8am                    30/10/26-1141          SCH US
+                                                                                                                                                                                                      RN
+X06007027         HUTCHINSON,EMMA         DGCCU-2.1     Glyceryl Trinitrate 400 MICROGRAM Spray                    1 SPRAY            AS REQUIRED                          01/11/26-2240          PRN US
+                                                                                                                                                                                                      RN
+X06007034         HALL,NORMAN             DGCCU-3.3     Warfarin 1 MG Tablet                                       3 MG               ONCE A DAY AT 6pm                    29/10/26-1857          SCH US
+                                                                                                                                                                                                      RN
+X06007034         HALL,NORMAN             DGCCU-3.3     Ramipril 2.5 MG Capsule                                    2.5 MG             ONCE A DAY AT 8am                    30/10/26-2054          SCH US
+                                                                                                                                                                                                      RN
+X06007034         HALL,NORMAN             DGCCU-3.3     Glyceryl Trinitrate 400 MICROGRAM Spray                    1 SPRAY            AS REQUIRED                          31/10/26-1430          PRN US
+                                                                                                                                                                                                      RN
+X06007041         MILNE,HANNAH            DGCCU-3.5     Ticagrelor 90 MG Tablet                                    90 MG              TWICE A DAY                          01/11/26-1814          SCH US
+                                                                                                                                                                                                      RN
+X06007041         MILNE,HANNAH            DGCCU-3.5     Warfarin 1 MG Tablet                                       3 MG               ONCE A DAY AT 6pm                    01/11/26-0323          SCH US
+                                                                                                                                                                                                      RN
+X06008027         JOBLING,GILLIAN         DGD40-13      Hydrocortisone 10 MG Tablet                                10 MG              TWICE A DAY                          30/10/26-1857          SCH US
+                                                                                                                                                                                                      RN
+X06008034         HARDY,MOHAMMED          DGD40-14      Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          31/10/26-0059          SCH US
+                                                                                                                                                                                                      RN
+X06008034         HARDY,MOHAMMED          DGD40-14      Glucose 40% Oral Gel                                       1 TUBE             AS REQUIRED                          02/11/26-0659          PRN US
+                                                                                                                                                                                                      RN
+X06008041         CORBETT,KENNETH         DGD40-19      Lansoprazole 30 MG Capsule                                 30 MG              ONCE A DAY AT 8am                    31/10/26-1936          SCH US
+                                                                                                                                                                                                      RN
+X06008041         CORBETT,KENNETH         DGD40-19      Metformin 500 MG Tablet                                    1 G                TWICE A DAY                          02/11/26-0308          SCH US
+                                                                                                                                                                                                      RN
+X06008041         CORBETT,KENNETH         DGD40-19      Insulin Aspart (Novorapid) 100 Units/ML                    8 UNIT             THREE TIMES A DAY WITH MEALS         27/10/26-1809          SCH US
+                                                                                                                                                                                                      RN
+X06008058         OGLE,GRAHAM             DGD40-21      Insulin Glargine (Lantus) 100 Units/ML                     22 UNIT            ONCE A DAY AT 10pm                   02/11/26-0411          SCH US
+                                                                                                                                                                                                      RN
+X06008058         OGLE,GRAHAM             DGD40-21      Levothyroxine 100 MICROGRAM Tablet                         100 MICROGRAM      ONCE A DAY AT 6am                    02/11/26-0050          SCH US
+                                                                                                                                                                                                      RN
+X06008058         OGLE,GRAHAM             DGD40-21      Metformin 500 MG Tablet                                    1 G                TWICE A DAY                          01/11/26-1527          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 7
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06008058         OGLE,GRAHAM             DGD40-21      Glucose 40% Oral Gel                                       1 TUBE             AS REQUIRED                          02/11/26-0444          PRN US
+                                                                                                                                                                                                      RN
+X06009010         BELL,MOHAMMED           DGD46-10      Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          31/10/26-2117          SCH US
+                                                                                                                                                                                                      RN
+X06009027         ATHEY,FATIMA            DGD46-19      Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    01/11/26-0954          SCH US
+                                                                                                                                                                                                      RN
+X06009027         ATHEY,FATIMA            DGD46-19      Edoxaban 60 MG Tablet                                      60 MG              ONCE A DAY AT 6pm                    30/10/26-0415          SCH US
+                                                                                                                                                                                                      RN
+X06009027         ATHEY,FATIMA            DGD46-19      Donepezil 10 MG Tablet                                     10 MG              ONCE A DAY AT 10pm                   31/10/26-0336          SCH US
+                                                                                                                                                                                                      RN
+X06009027         ATHEY,FATIMA            DGD46-19      Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     30/10/26-0505          SCH US
+                                                                                                                                                                                                      RN
+X06009034         NESBITT,RACHEL          DGD46-24      Haloperidol 500 MICROGRAM Tablet                           500 MICROGRAM      AS REQUIRED EVERY 4 HR               02/11/26-0632          PRN US
+                                                                                                                                                                                                      RN
+X06009034         NESBITT,RACHEL          DGD46-24      Donepezil 10 MG Tablet                                     10 MG              ONCE A DAY AT 10pm                   02/11/26-0531          SCH US
+                                                                                                                                                                                                      RN
+X06009034         NESBITT,RACHEL          DGD46-24      Lansoprazole 30 MG Capsule                                 30 MG              ONCE A DAY AT 8am                    01/11/26-2023          SCH US
+                                                                                                                                                                                                      RN
+X06009041         WOOD,CHLOE              DGD46-5       Adcal-D3 Chewable Tablet                                   1 TABLET           TWICE A DAY                          01/11/26-0215          SCH US
+                                                                                                                                                                                                      RN
+X06009041         WOOD,CHLOE              DGD46-5       Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     23/10/26-2216          SCH US
+                                                                                                                                                                                                      RN
+X06009058         HUSSAIN,SHEILA          DGD46-8       Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    01/11/26-1809          SCH US
+                                                                                                                                                                                                      RN
+X06010027         WAUGH,COLIN             DGE50-18      Sodium Chloride 0.9% Infusion 1000 ML                      1000 ML            OVER 8 HOURS                         02/11/26-0244          ONCE US
+                                                                                                                                                                                                      RN
+X06010034         NOLAN,IRENE             DGE50-7       Furosemide 40 MG Tablet                                    40 MG              ONCE A DAY AT 8am                    01/11/26-0433          SCH US
+                                                                                                                                                                                                      RN
+X06011010         NOLAN,LIAM              DGE51-11      Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     02/11/26-0331          SCH US
+                                                                                                                                                                                                      RN
+X06011027         WARD,ROBERT             DGE51-17      Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    31/10/26-0459          SCH US
+                                                                                                                                                                                                      RN
+X06011027         WARD,ROBERT             DGE51-17      Chlorphenamine 10 MG/1 ML Ampoule                          10 MG              ONCE ONLY                            31/10/26-1320          ONCE US
+                                                                                                                                                                                                      RN
+X06011027         WARD,ROBERT             DGE51-17      Macrogol Compound Oral Powder Sachet                       1 SACHET           TWICE A DAY                          31/10/26-2222          SCH US
+                                                                                                                                                                                                      RN
+X06011027         WARD,ROBERT             DGE51-17      Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 6pm                    31/10/26-1836          SCH US
+                                                                                                                                                                                                      RN
+X06011034         LEE,JOAN                DGE51-20      Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    01/11/26-2317          SCH US
+                                                                                                                                                                                                      RN
+X06011034         LEE,JOAN                DGE51-20      Donepezil 10 MG Tablet                                     10 MG              ONCE A DAY AT 10pm                   31/10/26-0058          SCH US
+                                                                                                                                                                                                      RN
+X06011034         LEE,JOAN                DGE51-20      Edoxaban 60 MG Tablet                                      60 MG              ONCE A DAY AT 6pm                    01/11/26-2159          SCH US
+                                                                                                                                                                                                      RN
+X06011041         THOMSON,AGNES           DGE51-22      Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     28/10/26-1853          SCH US
+                                                                                                                                                                                                      RN
+X06011041         THOMSON,AGNES           DGE51-22      Macrogol Compound Oral Powder Sachet                       1 SACHET           TWICE A DAY                          01/11/26-1341          SCH US
+                                                                                                                                                                                                      RN
+X06011041         THOMSON,AGNES           DGE51-22      Donepezil 10 MG Tablet                                     10 MG              ONCE A DAY AT 10pm                   28/10/26-0038          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 8
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06011041         THOMSON,AGNES           DGE51-22      Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          31/10/26-1951          SCH US
+                                                                                                                                                                                                      RN
+X06011058         ELDER,CHLOE             DGE51-6       Donepezil 10 MG Tablet                                     10 MG              ONCE A DAY AT 10pm                   30/10/26-0610          SCH US
+                                                                                                                                                                                                      RN
+X06011058         ELDER,CHLOE             DGE51-6       Haloperidol 500 MICROGRAM Tablet                           500 MICROGRAM      AS REQUIRED EVERY 4 HR               26/10/26-1954          PRN US
+                                                                                                                                                                                                      RN
+X06011058         ELDER,CHLOE             DGE51-6       Edoxaban 60 MG Tablet                                      60 MG              ONCE A DAY AT 6pm                    30/10/26-0337          SCH US
+                                                                                                                                                                                                      RN
+X06012010         PARKER,FATIMA           DGE52-13      Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    29/10/26-0216          SCH US
+                                                                                                                                                                                                      RN
+X06012010         PARKER,FATIMA           DGE52-13      Paracetamol 500 MG Tablet                                  1 G                FOUR TIMES A DAY                     29/10/26-1533          SCH US
+                                                                                                                                                                                                      RN
+X06012010         PARKER,FATIMA           DGE52-13      Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          21/10/26-1459          SCH US
+                                                                                                                                                                                                      RN
+X06012027         DUNN,SUSAN              DGE52-20      Macrogol Compound Oral Powder Sachet                       1 SACHET           TWICE A DAY                          26/10/26-1310          SCH US
+                                                                                                                                                                                                      RN
+X06012027         DUNN,SUSAN              DGE52-20      Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     24/10/26-0523          SCH US
+                                                                                                                                                                                                      RN
+X06012027         DUNN,SUSAN              DGE52-20      Adcal-D3 Chewable Tablet                                   1 TABLET           TWICE A DAY                          26/10/26-1850          SCH US
+                                                                                                                                                                                                      RN
+X06012034         SHIELD,THOMAS           DGE52-24      Haloperidol 500 MICROGRAM Tablet                           500 MICROGRAM      AS REQUIRED EVERY 4 HR               01/11/26-1753          PRN US
+                                                                                                                                                                                                      RN
+X06012041         CAMPBELL,PETER          DGE52-3       Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     30/10/26-0231          SCH US
+                                                                                                                                                                                                      RN
+X06012041         CAMPBELL,PETER          DGE52-3       Adcal-D3 Chewable Tablet                                   1 TABLET           TWICE A DAY                          29/10/26-0651          SCH US
+                                                                                                                                                                                                      RN
+X06012041         CAMPBELL,PETER          DGE52-3       Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    29/10/26-1152          SCH US
+                                                                                                                                                                                                      RN
+X06012065         KERR,GILLIAN            DGE52-6       Donepezil 10 MG Tablet                                     10 MG              ONCE A DAY AT 10pm                   01/11/26-1429          SCH US
+                                                                                                                                                                                                      RN
+X06012065         KERR,GILLIAN            DGE52-6       Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    28/10/26-2353          SCH US
+                                                                                                                                                                                                      RN
+X06012065         KERR,GILLIAN            DGE52-6       Haloperidol 500 MICROGRAM Tablet                           500 MICROGRAM      AS REQUIRED EVERY 4 HR               01/11/26-0152          PRN US
+                                                                                                                                                                                                      RN
+X06012065         KERR,GILLIAN            DGE52-6       Adcal-D3 Chewable Tablet                                   1 TABLET           TWICE A DAY                          30/10/26-1334          SCH US
+                                                                                                                                                                                                      RN
+X06012072         HERON,AGNES             DGE52-8       Macrogol Compound Oral Powder Sachet                       1 SACHET           TWICE A DAY                          02/11/26-0336          SCH US
+                                                                                                                                                                                                      RN
+X06013027         WALLACE,MICHAEL         DGE53-14      Edoxaban 60 MG Tablet                                      60 MG              ONCE A DAY AT 6pm                    02/11/26-0127          SCH US
+                                                                                                                                                                                                      RN
+X06013027         WALLACE,MICHAEL         DGE53-14      Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     01/11/26-0907          SCH US
+                                                                                                                                                                                                      RN
+X06013027         WALLACE,MICHAEL         DGE53-14      Adcal-D3 Chewable Tablet                                   1 TABLET           TWICE A DAY                          01/11/26-2335          SCH US
+                                                                                                                                                                                                      RN
+X06013058         HUSSAIN,ARTHUR          DGE53-4       Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    01/11/26-1838          SCH US
+                                                                                                                                                                                                      RN
+X06013065         VEITCH,MICHAEL          DGE53-9       Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    31/10/26-0529          SCH US
+                                                                                                                                                                                                      RN
+X06013065         VEITCH,MICHAEL          DGE53-9       Chlorphenamine 10 MG/1 ML Ampoule                          10 MG              ONCE ONLY                            01/11/26-0719          ONCE US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 9
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06013065         VEITCH,MICHAEL          DGE53-9       Donepezil 10 MG Tablet                                     10 MG              ONCE A DAY AT 10pm                   02/11/26-0307          SCH US
+                                                                                                                                                                                                      RN
+X06014027         HUSSAIN,BRENDA          DGE54-17      Doxycycline 100 MG Capsule                                 100 MG             ONCE A DAY AT 8am                    02/11/26-0515          SCH US
+                                                                                                                                                                                                      RN
+X06014027         HUSSAIN,BRENDA          DGE54-17      Paracetamol 500 MG Tablet                                  1 G                FOUR TIMES A DAY                     30/10/26-1857          SCH US
+                                                                                                                                                                                                      RN
+X06014058         BLAKEY,IMRAN            DGE54-3       Doxycycline 100 MG Capsule                                 100 MG             ONCE A DAY AT 8am                    28/10/26-0744          SCH US
+                                                                                                                                                                                                      RN
+X06014058         BLAKEY,IMRAN            DGE54-3       Salbutamol 2.5 MG/2.5 ML Nebules                           2.5 MG             FOUR TIMES A DAY                     26/10/26-2109          SCH US
+                                                                                                                                                                                                      RN
+X06014058         BLAKEY,IMRAN            DGE54-3       Prednisolone 5 MG Tablet                                   40 MG              ONCE A DAY AT 8am                    31/10/26-0931          SCH US
+                                                                                                                                                                                                      RN
+X06015010         QUINN,HANNAH            DGE55-10      Doxycycline 100 MG Capsule                                 100 MG             ONCE A DAY AT 8am                    28/10/26-0028          SCH US
+                                                                                                                                                                                                      RN
+X06015010         QUINN,HANNAH            DGE55-10      Ipratropium 500 MICROGRAM/2 ML Nebules                     500 MICROGRAM      FOUR TIMES A DAY                     02/11/26-0445          SCH US
+                                                                                                                                                                                                      RN
+X06015010         QUINN,HANNAH            DGE55-10      Trelegy Ellipta 92/55/22 MCG Inhaler                       1 PUFF             ONCE A DAY AT 8am                    30/10/26-2219          SCH US
+                                                                                                                                                                                                      RN
+X06015034         ATHEY,COLIN             DGE55-2       Clarithromycin 500 MG Tablet                               500 MG             TWICE A DAY                          01/11/26-0514          SCH US
+                                                                                                                                                                                                      RN
+X06015034         ATHEY,COLIN             DGE55-2       Trelegy Ellipta 92/55/22 MCG Inhaler                       1 PUFF             ONCE A DAY AT 8am                    01/11/26-1029          SCH US
+                                                                                                                                                                                                      RN
+X06015034         ATHEY,COLIN             DGE55-2       Ipratropium 500 MICROGRAM/2 ML Nebules                     500 MICROGRAM      FOUR TIMES A DAY                     31/10/26-2007          SCH US
+                                                                                                                                                                                                      RN
+X06015034         ATHEY,COLIN             DGE55-2       Carbocisteine 375 MG Capsule                               750 MG             THREE TIMES A DAY                    01/11/26-0805          SCH US
+                                                                                                                                                                                                      RN
+X06015041         MOFFAT,SHEILA           DGE55-21      Trelegy Ellipta 92/55/22 MCG Inhaler                       1 PUFF             ONCE A DAY AT 8am                    02/11/26-0050          SCH US
+                                                                                                                                                                                                      RN
+X06015065         SCOTT,GORDON            DGE55-3       Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 6pm                    31/10/26-0013          SCH US
+                                                                                                                                                                                                      RN
+X06015065         SCOTT,GORDON            DGE55-3       Prednisolone 5 MG Tablet                                   40 MG              ONCE A DAY AT 8am                    30/10/26-1057          SCH US
+                                                                                                                                                                                                      RN
+X06015065         SCOTT,GORDON            DGE55-3       Ipratropium 500 MICROGRAM/2 ML Nebules                     500 MICROGRAM      FOUR TIMES A DAY                     02/11/26-0510          SCH US
+                                                                                                                                                                                                      RN
+X06016027         KEENAN,ROBERT           DGE56-15      Aspirin 300 MG Dispersible Tablet                          300 MG             ONCE A DAY AT 8am                    30/10/26-1047          SCH US
+                                                                                                                                                                                                      RN
+X06016027         KEENAN,ROBERT           DGE56-15      Alteplase 50 MG Injection                                  63 MG              ONCE ONLY                            02/11/26-0601          ONCE US
+                                                                                                                                                                                                      RN
+X06016027         KEENAN,ROBERT           DGE56-15      Atorvastatin 80 MG Tablet                                  80 MG              ONCE A DAY AT 10pm                   01/11/26-1943          SCH US
+                                                                                                                                                                                                      RN
+X06016027         KEENAN,ROBERT           DGE56-15      Cyclizine 50 MG Tablet                                     50 MG              AS REQUIRED EVERY 8 HR               30/10/26-2247          PRN US
+                                                                                                                                                                                                      RN
+X06016034         KEENAN,IAN              DGE56-19      Alteplase 50 MG Injection                                  63 MG              ONCE ONLY                            31/10/26-0444          ONCE US
+                                                                                                                                                                                                      RN
+X06016034         KEENAN,IAN              DGE56-19      Aspirin 300 MG Dispersible Tablet                          300 MG             ONCE A DAY AT 8am                    31/10/26-1154          SCH US
+                                                                                                                                                                                                      RN
+X06017010         CROZIER,PRIYA           DGE58-10      Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 6pm                    31/10/26-1747          SCH US
+                                                                                                                                                                                                      RN
+X06017010         CROZIER,PRIYA           DGE58-10      Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    31/10/26-1929          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 10
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06017010         CROZIER,PRIYA           DGE58-10      Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     29/10/26-2300          SCH US
+                                                                                                                                                                                                      RN
+X06017010         CROZIER,PRIYA           DGE58-10      Haloperidol 500 MICROGRAM Tablet                           500 MICROGRAM      AS REQUIRED EVERY 4 HR               29/10/26-0759          PRN US
+                                                                                                                                                                                                      RN
+X06017034         SHIELD,NORMAN           DGE58-19      Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     01/11/26-2240          SCH US
+                                                                                                                                                                                                      RN
+X06017034         SHIELD,NORMAN           DGE58-19      Edoxaban 60 MG Tablet                                      60 MG              ONCE A DAY AT 6pm                    30/10/26-2215          SCH US
+                                                                                                                                                                                                      RN
+X06017034         SHIELD,NORMAN           DGE58-19      Adcal-D3 Chewable Tablet                                   1 TABLET           TWICE A DAY                          02/11/26-0613          SCH US
+                                                                                                                                                                                                      RN
+X06017034         SHIELD,NORMAN           DGE58-19      Haloperidol 500 MICROGRAM Tablet                           500 MICROGRAM      AS REQUIRED EVERY 4 HR               31/10/26-2254          PRN US
+                                                                                                                                                                                                      RN
+X06018065         HOGG,PETER              DGF61-4       Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    30/10/26-0013          SCH US
+                                                                                                                                                                                                      RN
+X06018065         HOGG,PETER              DGF61-4       Haloperidol 500 MICROGRAM Tablet                           500 MICROGRAM      AS REQUIRED EVERY 4 HR               28/10/26-2141          PRN US
+                                                                                                                                                                                                      RN
+X06018072         VEITCH,ARTHUR           DGF61-8       Edoxaban 60 MG Tablet                                      60 MG              ONCE A DAY AT 6pm                    30/10/26-0302          SCH US
+                                                                                                                                                                                                      RN
+X06018072         VEITCH,ARTHUR           DGF61-8       Adcal-D3 Chewable Tablet                                   1 TABLET           TWICE A DAY                          30/10/26-0757          SCH US
+                                                                                                                                                                                                      RN
+X06018072         VEITCH,ARTHUR           DGF61-8       Macrogol Compound Oral Powder Sachet                       1 SACHET           TWICE A DAY                          29/10/26-0253          SCH US
+                                                                                                                                                                                                      RN
+X06019010         ZAMAN,CHLOE             DGF62-10      Sodium Chloride 0.9% Infusion 1000 ML                      1000 ML            OVER 8 HOURS                         02/11/26-0017          ONCE US
+                                                                                                                                                                                                      RN
+X06019010         ZAMAN,CHLOE             DGF62-10      Amlodipine 5 MG Tablet                                     5 MG               ONCE A DAY AT 8am                    02/11/26-0051          SCH US
+                                                                                                                                                                                                      RN
+X06019010         ZAMAN,CHLOE             DGF62-10      Prednisolone 5 MG Tablet                                   30 MG              ONCE A DAY AT 8am                    02/11/26-0611          SCH US
+                                                                                                                                                                                                      RN
+X06019027         ATHEY,LESLEY            DGF62-13      Furosemide 40 MG Tablet                                    40 MG              ONCE A DAY AT 8am                    27/10/26-2213          SCH US
+                                                                                                                                                                                                      RN
+X06019034         LUMSDEN,NORMAN          DGF62-6       Atorvastatin 40 MG Tablet                                  40 MG              ONCE A DAY AT 10pm                   28/10/26-0202          SCH US
+                                                                                                                                                                                                      RN
+X06019034         LUMSDEN,NORMAN          DGF62-6       Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          22/10/26-1412          SCH US
+                                                                                                                                                                                                      RN
+X06019034         LUMSDEN,NORMAN          DGF62-6       Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    29/10/26-1414          SCH US
+                                                                                                                                                                                                      RN
+X06019034         LUMSDEN,NORMAN          DGF62-6       Levetiracetam 500 MG Tablet                                500 MG             TWICE A DAY                          31/10/26-0039          SCH US
+                                                                                                                                                                                                      RN
+X06020010         DOUGLAS,SHEILA          DGF63-10      Amoxicillin 250 MG/5 ML Oral Suspension                    250 MG             THREE TIMES A DAY                    29/10/26-0551          SCH US
+                                                                                                                                                                                                      RN
+X06020010         DOUGLAS,SHEILA          DGF63-10      Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 6pm                    30/10/26-1738          SCH US
+                                                                                                                                                                                                      RN
+X06020027         WALTON,RAVI             DGF63-11      Ceftriaxone 1 G Injection                                  1 G                ONCE A DAY AT 10am                   26/10/26-1226          SCH US
+                                                                                                                                                                                                      RN
+X06020034         MALIK,FATIMA            DGF63-17      Salbutamol 100 MCG Inhaler                                 10 PUFFS           AS REQUIRED EVERY 4 HR               28/10/26-1823          PRN US
+                                                                                                                                                                                                      RN
+X06020034         MALIK,FATIMA            DGF63-17      Lansoprazole 30 MG Capsule                                 30 MG              ONCE A DAY AT 8am                    02/11/26-0547          SCH US
+                                                                                                                                                                                                      RN
+X06020034         MALIK,FATIMA            DGF63-17      Ceftriaxone 1 G Injection                                  1 G                ONCE A DAY AT 10am                   31/10/26-2359          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 11
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06020034         MALIK,FATIMA            DGF63-17      Chlorphenamine 10 MG/1 ML Ampoule                          10 MG              ONCE ONLY                            31/10/26-0618          ONCE US
+                                                                                                                                                                                                      RN
+X06020058         GOWLAND,IRENE           DGF63-SR3     Prednisolone 5 MG Soluble Tablet                           20 MG              ONCE A DAY AT 8am                    01/11/26-1530          SCH US
+                                                                                                                                                                                                      RN
+X06020058         GOWLAND,IRENE           DGF63-SR3     Ibuprofen 100 MG/5 ML Oral Suspension                      150 MG             AS REQUIRED EVERY 8 HR               31/10/26-2340          PRN US
+                                                                                                                                                                                                      RN
+X06020058         GOWLAND,IRENE           DGF63-SR3     Ceftriaxone 1 G Injection                                  1 G                ONCE A DAY AT 10am                   31/10/26-1059          SCH US
+                                                                                                                                                                                                      RN
+X06020058         GOWLAND,IRENE           DGF63-SR3     Amoxicillin 250 MG/5 ML Oral Suspension                    250 MG             THREE TIMES A DAY                    01/11/26-0747          SCH US
+                                                                                                                                                                                                      RN
+X06021010         OWENS,RAVI              DGF64-13      Ibuprofen 100 MG/5 ML Oral Suspension                      150 MG             AS REQUIRED EVERY 8 HR               02/11/26-0657          PRN US
+                                                                                                                                                                                                      RN
+X06021034         BELL,AISHA              DGF64-20      Cyclizine 50 MG Tablet                                     50 MG              AS REQUIRED EVERY 8 HR               27/10/26-0959          PRN US
+                                                                                                                                                                                                      RN
+X06021034         BELL,AISHA              DGF64-20      Prednisolone 5 MG Soluble Tablet                           20 MG              ONCE A DAY AT 8am                    31/10/26-1413          SCH US
+                                                                                                                                                                                                      RN
+X06021034         BELL,AISHA              DGF64-20      Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          28/10/26-2120          SCH US
+                                                                                                                                                                                                      RN
+X06021041         MARSHALL,LIAM           DGF64-21      Ceftriaxone 1 G Injection                                  1 G                ONCE A DAY AT 10am                   02/11/26-0608          SCH US
+                                                                                                                                                                                                      RN
+X06021041         MARSHALL,LIAM           DGF64-21      Ibuprofen 100 MG/5 ML Oral Suspension                      150 MG             AS REQUIRED EVERY 8 HR               31/10/26-1559          PRN US
+                                                                                                                                                                                                      RN
+X06021058         SCOTT,PATRICIA          DGF64-6       Paracetamol 500 MG Tablet                                  1 G                AS REQUIRED EVERY 6 HR               02/11/26-0110          PRN US
+                                                                                                                                                                                                      RN
+X06021058         SCOTT,PATRICIA          DGF64-6       Salbutamol 100 MCG Inhaler                                 10 PUFFS           AS REQUIRED EVERY 4 HR               02/11/26-0653          PRN US
+                                                                                                                                                                                                      RN
+X06021058         SCOTT,PATRICIA          DGF64-6       Ceftriaxone 1 G Injection                                  1 G                ONCE A DAY AT 10am                   02/11/26-0548          SCH US
+                                                                                                                                                                                                      RN
+X06021065         WRIGHT,MICHAEL          DGF64-8       Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          30/10/26-1859          SCH US
+                                                                                                                                                                                                      RN
+X06021065         WRIGHT,MICHAEL          DGF64-8       Paracetamol 500 MG Tablet                                  1 G                FOUR TIMES A DAY                     31/10/26-2318          SCH US
+                                                                                                                                                                                                      RN
+X06021065         WRIGHT,MICHAEL          DGF64-8       Senna 7.5 MG Tablet                                        2 TABLETS          ONCE A DAY AT 10pm                   02/11/26-0151          SCH US
+                                                                                                                                                                                                      RN
+X06021065         WRIGHT,MICHAEL          DGF64-8       Amoxicillin 250 MG/5 ML Oral Suspension                    250 MG             THREE TIMES A DAY                    01/11/26-1838          SCH US
+                                                                                                                                                                                                      RN
+X06022010         BIBI,MOHAMMED           DGF65-1       Chlorphenamine 10 MG/1 ML Ampoule                          10 MG              ONCE ONLY                            01/11/26-0734          ONCE US
+                                                                                                                                                                                                      RN
+X06022010         BIBI,MOHAMMED           DGF65-1       Prednisolone 5 MG Soluble Tablet                           20 MG              ONCE A DAY AT 8am                    01/11/26-1729          SCH US
+                                                                                                                                                                                                      RN
+X06022027         GIBSON,PRIYA            DGF65-14      Paracetamol 500 MG Tablet                                  1 G                AS REQUIRED EVERY 6 HR               01/11/26-0856          PRN US
+                                                                                                                                                                                                      RN
+X06022027         GIBSON,PRIYA            DGF65-14      Paracetamol 120 MG/5 ML Oral Suspension                    240 MG             FOUR TIMES A DAY                     02/11/26-0012          SCH US
+                                                                                                                                                                                                      RN
+X06022027         GIBSON,PRIYA            DGF65-14      Cyclizine 50 MG Tablet                                     50 MG              AS REQUIRED EVERY 8 HR               02/11/26-0152          PRN US
+                                                                                                                                                                                                      RN
+X06022027         GIBSON,PRIYA            DGF65-14      Salbutamol 100 MCG Inhaler                                 10 PUFFS           AS REQUIRED EVERY 4 HR               02/11/26-0545          PRN US
+                                                                                                                                                                                                      RN
+X06022034         GRAY,MOHAMMED           DGF65-22      Paracetamol 120 MG/5 ML Oral Suspension                    240 MG             FOUR TIMES A DAY                     01/11/26-2243          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 12
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06022034         GRAY,MOHAMMED           DGF65-22      Ibuprofen 100 MG/5 ML Oral Suspension                      150 MG             AS REQUIRED EVERY 8 HR               01/11/26-1408          PRN US
+                                                                                                                                                                                                      RN
+X06022034         GRAY,MOHAMMED           DGF65-22      Salbutamol 100 MCG Inhaler                                 10 PUFFS           AS REQUIRED EVERY 4 HR               28/10/26-2359          PRN US
+                                                                                                                                                                                                      RN
+X06022034         GRAY,MOHAMMED           DGF65-22      Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          30/10/26-0958          SCH US
+                                                                                                                                                                                                      RN
+X06022058         MCCANN,MARGARET         DGF65-5       Prednisolone 5 MG Soluble Tablet                           20 MG              ONCE A DAY AT 8am                    28/10/26-0752          SCH US
+                                                                                                                                                                                                      RN
+X06022058         MCCANN,MARGARET         DGF65-5       Ibuprofen 100 MG/5 ML Oral Suspension                      150 MG             AS REQUIRED EVERY 8 HR               02/11/26-0356          PRN US
+                                                                                                                                                                                                      RN
+X06022058         MCCANN,MARGARET         DGF65-5       Paracetamol 120 MG/5 ML Oral Suspension                    240 MG             FOUR TIMES A DAY                     01/11/26-0106          SCH US
+                                                                                                                                                                                                      RN
+X06022058         MCCANN,MARGARET         DGF65-5       Salbutamol 100 MCG Inhaler                                 10 PUFFS           AS REQUIRED EVERY 4 HR               02/11/26-0126          PRN US
+                                                                                                                                                                                                      RN
+X06023010         WILSON,DEREK            DGNICU-10     Phytomenadione 2 MG/0.2 ML Ampoule                         1 MG               ONCE ONLY                            31/10/26-1637          ONCE US
+                                                                                                                                                                                                      RN
+X06023010         WILSON,DEREK            DGNICU-10     Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 6pm                    02/11/26-0021          SCH US
+                                                                                                                                                                                                      RN
+X06023010         WILSON,DEREK            DGNICU-10     Benzylpenicillin 600 MG Injection                          50 MG              TWICE A DAY                          31/10/26-1307          SCH US
+                                                                                                                                                                                                      RN
+X06023010         WILSON,DEREK            DGNICU-10     Gentamicin 20 MG/2 ML Ampoule                              10 MG              EVERY 36 HOURS                       22/10/26-0858          SCH US
+                                                                                                                                                                                                      RN
+X06023027         FORSTER,LINDA           DGNICU-12     Chlorphenamine 10 MG/1 ML Ampoule                          10 MG              ONCE ONLY                            30/10/26-0657          ONCE US
+                                                                                                                                                                                                      RN
+X06023027         FORSTER,LINDA           DGNICU-12     Benzylpenicillin 600 MG Injection                          50 MG              TWICE A DAY                          28/10/26-0116          SCH US
+                                                                                                                                                                                                      RN
+X06023027         FORSTER,LINDA           DGNICU-12     Gentamicin 20 MG/2 ML Ampoule                              10 MG              EVERY 36 HOURS                       27/10/26-0234          SCH US
+                                                                                                                                                                                                      RN
+X06023041         FRASER,BRIAN            DGNICU-20     Gentamicin 20 MG/2 ML Ampoule                              10 MG              EVERY 36 HOURS                       02/11/26-0529          SCH US
+                                                                                                                                                                                                      RN
+X06024010         ZAMAN,AGNES             EAU-SR-20     Morphine Sulphate 10 MG/1 ML Ampoule                       2.5 MG             AS REQUIRED EVERY 2 HR               02/11/26-0225          PRN US
+                                                                                                                                                                                                      RN
+X06024010         ZAMAN,AGNES             EAU-SR-20     Cyclizine 50 MG Tablet                                     50 MG              AS REQUIRED EVERY 8 HR               02/11/26-0238          PRN US
+                                                                                                                                                                                                      RN
+X06024010         ZAMAN,AGNES             EAU-SR-20     Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          02/11/26-0301          SCH US
+                                                                                                                                                                                                      RN
+X06024010         ZAMAN,AGNES             EAU-SR-20     Gentamicin 80 MG/2 ML Ampoule                              360 MG             ONCE A DAY AT 2pm                    02/11/26-0148          SCH US
+                                                                                                                                                                                                      RN
+X06024027         GRAY,MARGARET           EAU-SR-24     Gentamicin 80 MG/2 ML Ampoule                              360 MG             ONCE A DAY AT 2pm                    02/11/26-0638          SCH US
+                                                                                                                                                                                                      RN
+X06024027         GRAY,MARGARET           EAU-SR-24     Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          02/11/26-0506          SCH US
+                                                                                                                                                                                                      RN
+X06024034         SMITH,MOIRA             EAU-SR-5      Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          30/10/26-2333          SCH US
+                                                                                                                                                                                                      RN
+X06024034         SMITH,MOIRA             EAU-SR-5      Paracetamol 500 MG Tablet                                  1 G                AS REQUIRED EVERY 6 HR               30/10/26-2333          PRN US
+                                                                                                                                                                                                      RN
+X06024041         PRICE,HANNAH            EAU-SR-8      Ondansetron 4 MG/2 ML Ampoule                              4 MG               AS REQUIRED EVERY 8 HR               02/11/26-0102          PRN US
+                                                                                                                                                                                                      RN
+X06024041         PRICE,HANNAH            EAU-SR-8      Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          02/11/26-0056          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 13
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06024041         PRICE,HANNAH            EAU-SR-8      Paracetamol 500 MG Tablet                                  1 G                FOUR TIMES A DAY                     01/11/26-1831          SCH US
+                                                                                                                                                                                                      RN
+X06024041         PRICE,HANNAH            EAU-SR-8      Sodium Chloride 0.9% Infusion 1000 ML                      1000 ML            OVER 6 HOURS                         01/11/26-1331          ONCE US
+                                                                                                                                                                                                      RN
+X06025010         SURTEES,LINDA           EAU:1-3-11    Sodium Chloride 0.9% Infusion 1000 ML                      1000 ML            OVER 6 HOURS                         02/11/26-0424          ONCE US
+                                                                                                                                                                                                      RN
+X06025010         SURTEES,LINDA           EAU:1-3-11    Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          01/11/26-0558          SCH US
+                                                                                                                                                                                                      RN
+X06025010         SURTEES,LINDA           EAU:1-3-11    Morphine Sulphate 10 MG/1 ML Ampoule                       2.5 MG             AS REQUIRED EVERY 2 HR               02/11/26-0130          PRN US
+                                                                                                                                                                                                      RN
+X06025010         SURTEES,LINDA           EAU:1-3-11    Ondansetron 4 MG/2 ML Ampoule                              4 MG               AS REQUIRED EVERY 8 HR               01/11/26-0558          PRN US
+                                                                                                                                                                                                      RN
+X06025027         HAMILTON,IAN            EAU:1-3-20    Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    02/11/26-0527          SCH US
+                                                                                                                                                                                                      RN
+X06025027         HAMILTON,IAN            EAU:1-3-20    Morphine Sulphate 10 MG/1 ML Ampoule                       2.5 MG             AS REQUIRED EVERY 2 HR               02/11/26-0527          PRN US
+                                                                                                                                                                                                      RN
+X06025034         PEARSON,OLIVIA          EAU:1-3-21    Paracetamol 500 MG Tablet                                  1 G                AS REQUIRED EVERY 6 HR               02/11/26-0224          PRN US
+                                                                                                                                                                                                      RN
+X06025034         PEARSON,OLIVIA          EAU:1-3-21    Senna 7.5 MG Tablet                                        2 TABLETS          ONCE A DAY AT 10pm                   02/11/26-0010          SCH US
+                                                                                                                                                                                                      RN
+X06025034         PEARSON,OLIVIA          EAU:1-3-21    Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    31/10/26-1912          SCH US
+                                                                                                                                                                                                      RN
+X06025034         PEARSON,OLIVIA          EAU:1-3-21    Lansoprazole 30 MG Capsule                                 30 MG              ONCE A DAY AT 8am                    30/10/26-1815          SCH US
+                                                                                                                                                                                                      RN
+X06025041         REAY,MAVIS              EAU:1-3-22    Ondansetron 4 MG/2 ML Ampoule                              4 MG               AS REQUIRED EVERY 8 HR               31/10/26-2340          PRN US
+                                                                                                                                                                                                      RN
+X06025041         REAY,MAVIS              EAU:1-3-22    Morphine Sulphate 10 MG/1 ML Ampoule                       2.5 MG             AS REQUIRED EVERY 2 HR               31/10/26-0018          PRN US
+                                                                                                                                                                                                      RN
+X06025041         REAY,MAVIS              EAU:1-3-22    Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          31/10/26-0608          SCH US
+                                                                                                                                                                                                      RN
+X06025065         BLACK,MOIRA             EAU:1-3-5     Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          31/10/26-1947          SCH US
+                                                                                                                                                                                                      RN
+X06025065         BLACK,MOIRA             EAU:1-3-5     Gentamicin 80 MG/2 ML Ampoule                              360 MG             ONCE A DAY AT 2pm                    01/11/26-1445          SCH US
+                                                                                                                                                                                                      RN
+X06025065         BLACK,MOIRA             EAU:1-3-5     Morphine Sulphate 10 MG/1 ML Ampoule                       2.5 MG             AS REQUIRED EVERY 2 HR               01/11/26-0710          PRN US
+                                                                                                                                                                                                      RN
+X06025072         CHAPPELL,MOIRA          EAU:1-3-8     Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          31/10/26-1611          SCH US
+                                                                                                                                                                                                      RN
+X06025072         CHAPPELL,MOIRA          EAU:1-3-8     Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    02/11/26-0004          SCH US
+                                                                                                                                                                                                      RN
+X06026010         THIRLWELL,GORDON        EAU:4-6-13    Ondansetron 4 MG/2 ML Ampoule                              4 MG               AS REQUIRED EVERY 8 HR               01/11/26-1948          PRN US
+                                                                                                                                                                                                      RN
+X06026010         THIRLWELL,GORDON        EAU:4-6-13    Morphine Sulphate 10 MG/1 ML Ampoule                       2.5 MG             AS REQUIRED EVERY 2 HR               01/11/26-1327          PRN US
+                                                                                                                                                                                                      RN
+X06026010         THIRLWELL,GORDON        EAU:4-6-13    Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    02/11/26-0249          SCH US
+                                                                                                                                                                                                      RN
+X06026058         STOKOE,SHEILA           EAU:4-6-3     Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          02/11/26-0011          SCH US
+                                                                                                                                                                                                      RN
+X06027027         FORSTER,ARTHUR          SDEC-INP-2    Gentamicin 80 MG/2 ML Ampoule                              360 MG             ONCE A DAY AT 2pm                    26/10/26-0637          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 14
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06027027         FORSTER,ARTHUR          SDEC-INP-2    Morphine Sulphate 10 MG/1 ML Ampoule                       2.5 MG             AS REQUIRED EVERY 2 HR               31/10/26-0132          PRN US
+                                                                                                                                                                                                      RN
+X06027027         FORSTER,ARTHUR          SDEC-INP-2    Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          28/10/26-1819          SCH US
+                                                                                                                                                                                                      RN
+X06027027         FORSTER,ARTHUR          SDEC-INP-2    Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    02/11/26-0223          SCH US
+                                                                                                                                                                                                      RN
+X06027041         SCOTT,BRIAN             SDEC-INP-21   Ondansetron 4 MG/2 ML Ampoule                              4 MG               AS REQUIRED EVERY 8 HR               01/11/26-1237          PRN US
+                                                                                                                                                                                                      RN
+X06027041         SCOTT,BRIAN             SDEC-INP-21   Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          30/10/26-1213          SCH US
+                                                                                                                                                                                                      RN
+X06027041         SCOTT,BRIAN             SDEC-INP-21   Gentamicin 80 MG/2 ML Ampoule                              360 MG             ONCE A DAY AT 2pm                    24/10/26-0205          SCH US
+                                                                                                                                                                                                      RN
+X06027058         HOGG,DANIEL             SDEC-INP-3    Chlorphenamine 10 MG/1 ML Ampoule                          10 MG              ONCE ONLY                            02/11/26-0659          ONCE US
+                                                                                                                                                                                                      RN
+X06027058         HOGG,DANIEL             SDEC-INP-3    Apixaban 5 MG Tablet                                       5 MG               TWICE A DAY                          02/11/26-0659          SCH US
+                                                                                                                                                                                                      RN
+X06027058         HOGG,DANIEL             SDEC-INP-3    Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    02/11/26-0659          SCH US
+                                                                                                                                                                                                      RN
+X06027065         BURDON,JOHN             SDEC-INP-4    Sodium Chloride 0.9% Infusion 1000 ML                      1000 ML            OVER 6 HOURS                         02/11/26-0631          ONCE US
+                                                                                                                                                                                                      RN
+X06027065         BURDON,JOHN             SDEC-INP-4    Ondansetron 4 MG/2 ML Ampoule                              4 MG               AS REQUIRED EVERY 8 HR               02/11/26-0631          PRN US
+                                                                                                                                                                                                      RN
+X06027065         BURDON,JOHN             SDEC-INP-4    Morphine Sulphate 10 MG/1 ML Ampoule                       2.5 MG             AS REQUIRED EVERY 2 HR               02/11/26-0631          PRN US
+                                                                                                                                                                                                      RN
+X06027065         BURDON,JOHN             SDEC-INP-4    Gentamicin 80 MG/2 ML Ampoule                              360 MG             ONCE A DAY AT 2pm                    02/11/26-0631          SCH US
+                                                                                                                                                                                                      RN
+X06028027         DOBSON,GORDON           STEAU-13      Gentamicin 80 MG/2 ML Ampoule                              360 MG             ONCE A DAY AT 2pm                    02/11/26-0102          SCH US
+                                                                                                                                                                                                      RN
+X06028027         DOBSON,GORDON           STEAU-13      Morphine Sulphate 10 MG/1 ML Ampoule                       2.5 MG             AS REQUIRED EVERY 2 HR               01/11/26-1653          PRN US
+                                                                                                                                                                                                      RN
+X06028058         ELLWOOD,STUART          STEAU-19      Gentamicin 80 MG/2 ML Ampoule                              360 MG             ONCE A DAY AT 2pm                    31/10/26-1522          SCH US
+                                                                                                                                                                                                      RN
+X06028058         ELLWOOD,STUART          STEAU-19      Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    31/10/26-1959          SCH US
+                                                                                                                                                                                                      RN
+X06028058         ELLWOOD,STUART          STEAU-19      Chlorphenamine 10 MG/1 ML Ampoule                          10 MG              ONCE ONLY                            02/11/26-0235          ONCE US
+                                                                                                                                                                                                      RN
+X06028058         ELLWOOD,STUART          STEAU-19      Ondansetron 4 MG/2 ML Ampoule                              4 MG               AS REQUIRED EVERY 8 HR               29/10/26-0504          PRN US
+                                                                                                                                                                                                      RN
+X06028072         THOMSON,OLIVIA          STEAU-3       Co-Amoxiclav 1.2 G Injection                               1.2 G              THREE TIMES A DAY                    31/10/26-1746          SCH US
+                                                                                                                                                                                                      RN
+X06028072         THOMSON,OLIVIA          STEAU-3       Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          31/10/26-1128          SCH US
+                                                                                                                                                                                                      RN
+X06028072         THOMSON,OLIVIA          STEAU-3       Sodium Chloride 0.9% Infusion 1000 ML                      1000 ML            OVER 6 HOURS                         01/11/26-2250          ONCE US
+                                                                                                                                                                                                      RN
+X06029010         KAUR,SHEILA             STWARD1-13    Ondansetron 4 MG/2 ML Ampoule                              4 MG               AS REQUIRED EVERY 8 HR               02/11/26-0435          PRN US
+                                                                                                                                                                                                      RN
+X06029010         KAUR,SHEILA             STWARD1-13    Cefuroxime 1.5 G Injection                                 1.5 G              THREE TIMES A DAY                    02/11/26-0435          SCH US
+                                                                                                                                                                                                      RN
+X06029027         WALLACE,CHLOE           STWARD1-3     Co-codamol 30/500 MG Tablet                                2 TABLETS          FOUR TIMES A DAY                     29/10/26-1104          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 15
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06029027         WALLACE,CHLOE           STWARD1-3     Ondansetron 4 MG/2 ML Ampoule                              4 MG               AS REQUIRED EVERY 8 HR               01/11/26-0517          PRN US
+                                                                                                                                                                                                      RN
+X06029034         LOWES,SHEILA            STWARD1-8     Chlorphenamine 10 MG/1 ML Ampoule                          10 MG              ONCE ONLY                            18/10/26-0600          ONCE US
+                                                                                                                                                                                                      RN
+X06030010         DAVISON,PATRICIA        STWARD2-20    Bisoprolol 2.5 MG Tablet                                   2.5 MG             ONCE A DAY AT 8am                    02/11/26-0039          SCH US
+                                                                                                                                                                                                      RN
+X06030027         SWAN,KEITH              STWARD2-3     Lansoprazole 30 MG Capsule                                 30 MG              ONCE A DAY AT 8am                    28/10/26-1302          SCH US
+                                                                                                                                                                                                      RN
+X06030027         SWAN,KEITH              STWARD2-3     Haloperidol 500 MICROGRAM Tablet                           500 MICROGRAM      AS REQUIRED EVERY 4 HR               30/10/26-0451          PRN US
+                                                                                                                                                                                                      RN
+X06031010         KERR,EMMA               STWARD3-10    Lactulose 3.35 G/5 ML Oral Solution                        10 ML              TWICE A DAY                          02/11/26-0150          SCH US
+                                                                                                                                                                                                      RN
+X06031010         KERR,EMMA               STWARD3-10    Thiamine 100 MG Tablet                                     100 MG             THREE TIMES A DAY                    02/11/26-0214          SCH US
+                                                                                                                                                                                                      RN
+X06031027         RENWICK,DAVID           STWARD3-11    Rifaximin 550 MG Tablet                                    550 MG             TWICE A DAY                          01/11/26-1327          SCH US
+                                                                                                                                                                                                      RN
+X06031027         RENWICK,DAVID           STWARD3-11    Mesalazine 800 MG M/R Tablet                               2.4 G              TWICE A DAY                          02/11/26-0042          SCH US
+                                                                                                                                                                                                      RN
+X06031027         RENWICK,DAVID           STWARD3-11    Enoxaparin 40 MG/0.4 ML Syringe                            40 MG              ONCE A DAY AT 6pm                    01/11/26-1327          SCH US
+                                                                                                                                                                                                      RN
+X06031027         RENWICK,DAVID           STWARD3-11    Infliximab 100 MG Injection                                400 MG             ONCE ONLY                            02/11/26-0139          ONCE US
+                                                                                                                                                                                                      RN
+X06031058         CHOUDHURY,DANIEL        STWARD3-19    Chlordiazepoxide 10 MG Capsule                             20 MG              FOUR TIMES A DAY                     02/11/26-0559          SCH US
+                                                                                                                                                                                                      RN
+X06031065         HOGG,KATHLEEN           STWARD3-7     Rifaximin 550 MG Tablet                                    550 MG             TWICE A DAY                          24/10/26-2252          SCH US
+                                                                                                                                                                                                      RN
+X06031065         HOGG,KATHLEEN           STWARD3-7     Infliximab 100 MG Injection                                400 MG             ONCE ONLY                            20/10/26-0142          ONCE US
+                                                                                                                                                                                                      RN
+X06031065         HOGG,KATHLEEN           STWARD3-7     Mesalazine 800 MG M/R Tablet                               2.4 G              TWICE A DAY                          01/11/26-0145          SCH US
+                                                                                                                                                                                                      RN
+X06031065         HOGG,KATHLEEN           STWARD3-7     Thiamine 100 MG Tablet                                     100 MG             THREE TIMES A DAY                    23/10/26-0409          SCH US
+                                                                                                                                                                                                      RN
+X06031072         ZAMAN,COLIN             STWARD3-9     Mesalazine 800 MG M/R Tablet                               2.4 G              TWICE A DAY                          27/10/26-1959          SCH US
+                                                                                                                                                                                                      RN
+X06031072         ZAMAN,COLIN             STWARD3-9     Spironolactone 100 MG Tablet                               100 MG             ONCE A DAY AT 8am                    28/10/26-1340          SCH US
+                                                                                                                                                                                                      RN
+X06031072         ZAMAN,COLIN             STWARD3-9     Rifaximin 550 MG Tablet                                    550 MG             TWICE A DAY                          31/10/26-0656          SCH US
+                                                                                                                                                                                                      RN
+X06031072         ZAMAN,COLIN             STWARD3-9     Infliximab 100 MG Injection                                400 MG             ONCE ONLY                            27/10/26-1959          ONCE US
+                                                                                                                                                                                                      RN
+X06032034         KNOX,MOHAMMED           STWARD5-14    Co-Trimoxazole 480 MG Tablet                               480 MG             ONCE A DAY ON MON WED FRI            28/10/26-1734          SCH US
+                                                                                                                                                                                                      RN
+X06032034         KNOX,MOHAMMED           STWARD5-14    Paracetamol 500 MG Tablet                                  1 G                AS REQUIRED EVERY 6 HR               02/11/26-0646          PRN US
+                                                                                                                                                                                                      RN
+X06032034         KNOX,MOHAMMED           STWARD5-14    Ondansetron 8 MG Tablet                                    8 MG               AS REQUIRED EVERY 12 HR              27/10/26-1717          PRN US
+                                                                                                                                                                                                      RN
+X06032034         KNOX,MOHAMMED           STWARD5-14    Aciclovir 400 MG Tablet                                    400 MG             TWICE A DAY                          31/10/26-2051          SCH US
+                                                                                                                                                                                                      RN
+X06032041         PATTISON,ALAN           STWARD5-18    Mycophenolate Mofetil 500 MG Tablet                        1 G                TWICE A DAY                          27/10/26-0413          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 16
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06032041         PATTISON,ALAN           STWARD5-18    Aciclovir 400 MG Tablet                                    400 MG             TWICE A DAY                          28/10/26-0247          SCH US
+                                                                                                                                                                                                      RN
+X06032058         ALLAN,DAVID             STWARD5-20    Aciclovir 400 MG Tablet                                    400 MG             TWICE A DAY                          26/10/26-2346          SCH US
+                                                                                                                                                                                                      RN
+X06032058         ALLAN,DAVID             STWARD5-20    Tacrolimus 1 MG Capsule                                    3 MG               TWICE A DAY                          31/10/26-1516          SCH US
+                                                                                                                                                                                                      RN
+X06032058         ALLAN,DAVID             STWARD5-20    Co-Trimoxazole 480 MG Tablet                               480 MG             ONCE A DAY ON MON WED FRI            28/10/26-0935          SCH US
+                                                                                                                                                                                                      RN
+X06032058         ALLAN,DAVID             STWARD5-20    Sevelamer 800 MG Tablet                                    800 MG             THREE TIMES A DAY WITH MEALS         28/10/26-0950          SCH US
+                                                                                                                                                                                                      RN
+X06032065         BAXTER,DAVID            STWARD5-23    Ondansetron 8 MG Tablet                                    8 MG               AS REQUIRED EVERY 12 HR              29/10/26-1029          PRN US
+                                                                                                                                                                                                      RN
+X06032065         BAXTER,DAVID            STWARD5-23    Allopurinol 100 MG Tablet                                  100 MG             ONCE A DAY AT 8am                    01/11/26-1013          SCH US
+                                                                                                                                                                                                      RN
+X06032065         BAXTER,DAVID            STWARD5-23    Tacrolimus 1 MG Capsule                                    3 MG               TWICE A DAY                          30/10/26-1511          SCH US
+                                                                                                                                                                                                      RN
+X06033010         SWAN,DAVID              STWARD6-1     Ramipril 2.5 MG Capsule                                    2.5 MG             ONCE A DAY AT 8am                    30/10/26-0116          SCH US
+                                                                                                                                                                                                      RN
+X06033010         SWAN,DAVID              STWARD6-1     Bisoprolol 5 MG Tablet                                     5 MG               ONCE A DAY AT 8am                    29/10/26-1320          SCH US
+                                                                                                                                                                                                      RN
+X06033010         SWAN,DAVID              STWARD6-1     Amiodarone 200 MG Tablet                                   200 MG             THREE TIMES A DAY                    29/10/26-2358          SCH US
+                                                                                                                                                                                                      RN
+X06033010         SWAN,DAVID              STWARD6-1     Glyceryl Trinitrate 400 MICROGRAM Spray                    1 SPRAY            AS REQUIRED                          31/10/26-1749          PRN US
+                                                                                                                                                                                                      RN
+X06033034         VEITCH,OLIVIA           STWARD6-19    Lansoprazole 30 MG Capsule                                 30 MG              ONCE A DAY AT 8am                    29/10/26-1738          SCH US
+                                                                                                                                                                                                      RN
+X06033034         VEITCH,OLIVIA           STWARD6-19    Ramipril 2.5 MG Capsule                                    2.5 MG             ONCE A DAY AT 8am                    02/11/26-0334          SCH US
+                                                                                                                                                                                                      RN
+X06033034         VEITCH,OLIVIA           STWARD6-19    Senna 7.5 MG Tablet                                        2 TABLETS          ONCE A DAY AT 10pm                   26/10/26-2305          SCH US
+                                                                                                                                                                                                      RN
+X06033034         VEITCH,OLIVIA           STWARD6-19    Warfarin 1 MG Tablet                                       3 MG               ONCE A DAY AT 6pm                    31/10/26-0356          SCH US
+                                                                                                                                                                                                      RN
+X06033041         ROWELL,JOHN             STWARD6-2     Ticagrelor 90 MG Tablet                                    90 MG              TWICE A DAY                          23/10/26-1926          SCH US
+                                                                                                                                                                                                      RN
+X06033058         MILNE,EMMA              STWARD6-21    Bisoprolol 5 MG Tablet                                     5 MG               ONCE A DAY AT 8am                    01/11/26-1858          SCH US
+                                                                                                                                                                                                      RN
+X06033058         MILNE,EMMA              STWARD6-21    Furosemide 20 MG/2 ML Ampoule                              40 MG              TWICE A DAY                          01/11/26-0540          SCH US
+                                                                                                                                                                                                      RN
+X06033058         MILNE,EMMA              STWARD6-21    Ramipril 2.5 MG Capsule                                    2.5 MG             ONCE A DAY AT 8am                    02/11/26-0448          SCH US
+                                                                                                                                                                                                      RN
+X06033072         SWAN,KATHLEEN           STWARD6-7     Glyceryl Trinitrate 400 MICROGRAM Spray                    1 SPRAY            AS REQUIRED                          02/11/26-0650          PRN US
+                                                                                                                                                                                                      RN
+X06034010         YOUNG,RAVI              STWARD7-1.4   Levothyroxine 100 MICROGRAM Tablet                         100 MICROGRAM      ONCE A DAY AT 6am                    30/10/26-0026          SCH US
+                                                                                                                                                                                                      RN
+X06034010         YOUNG,RAVI              STWARD7-1.4   Insulin Aspart (Novorapid) 100 Units/ML                    8 UNIT             THREE TIMES A DAY WITH MEALS         28/10/26-2250          SCH US
+                                                                                                                                                                                                      RN
+X06034010         YOUNG,RAVI              STWARD7-1.4   Insulin Glargine (Lantus) 100 Units/ML                     22 UNIT            ONCE A DAY AT 10pm                   29/10/26-1203          SCH US
+                                                                                                                                                                                                      RN
+X06034027         GRAHAM,MARGARET         STWARD7-2.4   Insulin Glargine (Lantus) 100 Units/ML                     22 UNIT            ONCE A DAY AT 10pm                   02/11/26-0120          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 17
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06034034         CHARLTON,GRAHAM         STWARD7-3.4   Levothyroxine 100 MICROGRAM Tablet                         100 MICROGRAM      ONCE A DAY AT 6am                    27/10/26-2016          SCH US
+                                                                                                                                                                                                      RN
+X06034041         ALLAN,FATIMA            STWARD7-4.2   Metformin 500 MG Tablet                                    1 G                TWICE A DAY                          31/10/26-1432          SCH US
+                                                                                                                                                                                                      RN
+X06034041         ALLAN,FATIMA            STWARD7-4.2   Cyclizine 50 MG Tablet                                     50 MG              AS REQUIRED EVERY 8 HR               01/11/26-1501          PRN US
+                                                                                                                                                                                                      RN
+X06035041         BAXTER,GILLIAN          STWARD8-19    Adcal-D3 Chewable Tablet                                   1 TABLET           TWICE A DAY                          01/11/26-2148          SCH US
+                                                                                                                                                                                                      RN
+X06035041         BAXTER,GILLIAN          STWARD8-19    Levodopa/Carbidopa 100 MG/25 MG Tablet                     1 TABLET           FOUR TIMES A DAY                     28/10/26-1527          SCH US
+                                                                                                                                                                                                      RN
+X06035041         BAXTER,GILLIAN          STWARD8-19    Macrogol Compound Oral Powder Sachet                       1 SACHET           TWICE A DAY                          02/11/26-0001          SCH US
+                                                                                                                                                                                                      RN
+X06035041         BAXTER,GILLIAN          STWARD8-19    Haloperidol 500 MICROGRAM Tablet                           500 MICROGRAM      AS REQUIRED EVERY 4 HR               27/10/26-1220          PRN US
+                                                                                                                                                                                                      RN
+X06035058         WALKER,DANIEL           STWARD8-20    Chlorphenamine 10 MG/1 ML Ampoule                          10 MG              ONCE ONLY                            30/10/26-1624          ONCE US
+                                                                                                                                                                                                      RN
+X06035058         WALKER,DANIEL           STWARD8-20    Adcal-D3 Chewable Tablet                                   1 TABLET           TWICE A DAY                          01/11/26-0609          SCH US
+                                                                                                                                                                                                      RN
+X06036027         DUFFY,MAVIS             STSURGIP-1.4  Metronidazole 500 MG/100 ML Infusion                       500 MG             THREE TIMES A DAY                    02/11/26-0229          SCH US
+                                                                                                                                                                                                      RN
+X06036027         DUFFY,MAVIS             STSURGIP-1.4  Cefuroxime 1.5 G Injection                                 1.5 G              THREE TIMES A DAY                    02/11/26-0646          SCH US
+                                                                                                                                                                                                      RN
+X06036027         DUFFY,MAVIS             STSURGIP-1.4  Tinzaparin 10,000 Units/0.5 ML Syringe                     4500 UNIT          ONCE A DAY AT 6pm                    30/10/26-0909          SCH US
+                                                                                                                                                                                                      RN
+X06036034         BELL,EMMA               STSURGIP-1.6  Tinzaparin 10,000 Units/0.5 ML Syringe                     4500 UNIT          ONCE A DAY AT 6pm                    24/10/26-0320          SCH US
+                                                                                                                                                                                                      RN
+X06036034         BELL,EMMA               STSURGIP-1.6  Co-codamol 30/500 MG Tablet                                2 TABLETS          FOUR TIMES A DAY                     26/10/26-0207          SCH US
+                                                                                                                                                                                                      RN
+X06037010         MARSHALL,DAVID          STWARD10-10   Trelegy Ellipta 92/55/22 MCG Inhaler                       1 PUFF             ONCE A DAY AT 8am                    31/10/26-0233          SCH US
+                                                                                                                                                                                                      RN
+X06037010         MARSHALL,DAVID          STWARD10-10   Salbutamol 2.5 MG/2.5 ML Nebules                           2.5 MG             FOUR TIMES A DAY                     02/11/26-0247          SCH US
+                                                                                                                                                                                                      RN
+X06037010         MARSHALL,DAVID          STWARD10-10   Doxycycline 100 MG Capsule                                 100 MG             ONCE A DAY AT 8am                    31/10/26-0235          SCH US
+                                                                                                                                                                                                      RN
+X06037010         MARSHALL,DAVID          STWARD10-10   Paracetamol 500 MG Tablet                                  1 G                FOUR TIMES A DAY                     31/10/26-1414          SCH US
+                                                                                                                                                                                                      RN
+X06037027         ELLIS,DAVID             STWARD10-13   Salbutamol 2.5 MG/2.5 ML Nebules                           2.5 MG             FOUR TIMES A DAY                     29/10/26-0937          SCH US
+                                                                                                                                                                                                      RN
+X06037027         ELLIS,DAVID             STWARD10-13   Doxycycline 100 MG Capsule                                 100 MG             ONCE A DAY AT 8am                    31/10/26-1133          SCH US
+                                                                                                                                                                                                      RN
+X06037027         ELLIS,DAVID             STWARD10-13   Prednisolone 5 MG Tablet                                   40 MG              ONCE A DAY AT 8am                    26/10/26-1621          SCH US
+                                                                                                                                                                                                      RN
+X06037027         ELLIS,DAVID             STWARD10-13   Cyclizine 50 MG Tablet                                     50 MG              AS REQUIRED EVERY 8 HR               26/10/26-1632          PRN US
+                                                                                                                                                                                                      RN
+X06037041         REAY,CHLOE              STWARD10-21   Clarithromycin 500 MG Tablet                               500 MG             TWICE A DAY                          31/10/26-1357          SCH US
+                                                                                                                                                                                                      RN
+X06037058         WOOD,ROBERT             STWARD10-7    Ipratropium 500 MICROGRAM/2 ML Nebules                     500 MICROGRAM      FOUR TIMES A DAY                     02/11/26-0427          SCH US
+                                                                                                                                                                                                      RN
+X06037058         WOOD,ROBERT             STWARD10-7    Prednisolone 5 MG Tablet                                   40 MG              ONCE A DAY AT 8am                    30/10/26-1836          SCH US
+                                                                                                                                                                                                      RN
+
+DATE: 02/11/26 @ 0745                                                           South Tyneside&Sunderland NHS PHA *LIVE*                                                                          PAGE 18
+USER: TESTUSER                                                                                BACKUPSRHV6
+Unit Number        Patient Name           Patients Location Medication                                                                                                   Px Date      Type
+X06037058         WOOD,ROBERT             STWARD10-7    Clarithromycin 500 MG Tablet                               500 MG             TWICE A DAY                          30/10/26-1836          SCH US
+                                                                                                                                                                                                      RN
+X06037058         WOOD,ROBERT             STWARD10-7    Salbutamol 2.5 MG/2.5 ML Nebules                           2.5 MG             FOUR TIMES A DAY                     01/11/26-1924          SCH US
+                                                                                                                                                                                                      RN
+X06037065         OWENS,ALAN              STWARD10-9    Ipratropium 500 MICROGRAM/2 ML Nebules                     500 MICROGRAM      FOUR TIMES A DAY                     02/11/26-0242          SCH US
+                                                                                                                                                                                                      RN
+X06037065         OWENS,ALAN              STWARD10-9    Carbocisteine 375 MG Capsule                               750 MG             THREE TIMES A DAY                    23/10/26-0749          SCH US
+                                                                                                                                                                                                      RN
+X06037065         OWENS,ALAN              STWARD10-9    Doxycycline 100 MG Capsule                                 100 MG             ONCE A DAY AT 8am                    30/10/26-0022          SCH US
+                                                                                                                                                                                                      RN
+PRN =    66 SCH =   309 ONCE =    22 Grand Total =   397

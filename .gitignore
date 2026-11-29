@@ -1,0 +1,19 @@
+node_modules/
+dist/
+out/
+tests/private/
+Ward Reports/
+.DS_Store
+*.zip
+pcf/**/node_modules
+pcf/**/out
+pcf/**/obj
+pcf/**/bin
+pcf/**/generated
+pcf/**/~
+# made by scripts/prepare-pcf.mjs
+src/hosts/pcf/defaults.generated.ts
+pcf/WorkloadSnapshotPCF/WorkloadSnapshotPlanner/css/
+# Lists downloaded from the live Power App (see the README.txt in the folder)
+Downloaded Power App lists (WorkloadSnapshotConfig CSV)/*.csv
+Workload Tracker.xlsx

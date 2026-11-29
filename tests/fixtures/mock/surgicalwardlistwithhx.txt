@@ -1,0 +1,1838 @@
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    1
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGC30
+
+ 1         ATKINSON,Marjorie                                          X05331011                  14/03/1948           78          F       WALMAR                 27/10/26
+           Boots - Bede
+
+ PRC       30/10/26 11:20                        No queries
+AF on apixaban
+CKD stage 3
+
+ 2         O'NEILL,Darren                                             X05331022                  22/06/1981           45          M       WAKS                   01/11/26
+
+Nil significant
+
+ 3         QURESHI,Amina                                              X05331033                  09/11/1991           34          F       CORJ                   30/10/26
+           Nomad Patient
+           Lloyds - Fulwell
+
+ PRI       31/10/26 15:40                        Awaiting GP reply re insulin doses
+Type 1 diabetes - insulin pump
+Coeliac disease
+
+ 5         THOMPSON,William                                           X05331044                  03/02/1944           82          M       PERG                   24/10/26
+           Nomad Patient
+           Restricted Supply Arrangements
+
+ PRC       27/10/26 09:10                        Sinemet times confirmed
+Parkinson's disease - on Sinemet
+Vascular dementia
+
+ 6         DIXON,Sarah                                                X05331055                  17/08/1970           56          F       KIPM                   02/11/26
+
+Hypertension
+T2DM tablet controlled
+
+ 8         MCALLISTER,Hugh                                            X05331066                  30/05/1959           67          M       SIND                   29/10/26
+
+ TMR       30/10/26 14:05                        Level 2 complete
+Epilepsy on levetiracetam
+Previous MI 2019
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    2
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGC31
+
+ 1         RUTHERFORD,Bessie                                          X05332011                  05/12/1934           91          F       ROYJ                   28/10/26
+           Nomad Patient
+
+ PRI       29/10/26 10:15                        Outstanding - awaiting blister pack info from care home
+Dementia - resides in nursing home
+Lacks capacity - DoLS in place
+
+ 10        ROBSON,Callum                                              X05332066                  19/02/1998           28          M       VOZA                   01/11/26
+
+Crohn's disease on adalimumab injections
+
+ 3         NATH,Vikram                                                X05332022                  18/04/1974           52          M       JATJ                   01/11/26
+
+Alcohol dependence - approx 30 units/week
+T2DM
+
+ 4         POTTS,Eileen                                               X05332033                  26/09/1952           74          F       SMAPP                  31/10/26
+           Well Pharmacy
+
+ PRC       01/11/26 12:20                        No queries
+AF on edoxaban
+Hypothyroid
+
+ 7         AHMED,Khalid                                               X05332044                  11/01/1963           63          M       HOLS                   02/11/26
+
+T2DM
+Hypertension
+
+ 9         WILKINSON,Joan                                             X05332055                  08/07/1941           85          F       FAROG                  25/10/26
+           Nomad Patient
+
+ UQ        26/10/26 11:30                        Warfarin dose query - INR 4.2 see PCP
+Mechanical aortic valve 2015 - on warfarin
+COPD
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    3
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGC33
+
+ 1         FLETCHER,Norma                                             X05333011                  02/10/1960           66          F       COCH                   29/10/26
+           Nomad Patient
+
+ PRC       30/10/26 09:45                        Mestinon times confirmed
+Myasthenia gravis - on pyridostigmine
+Hypothyroid
+
+ 2         SINGH,Harpreet                                             X05333022                  14/06/1977           49          M       MCNE                   01/11/26
+
+Hypertension
+
+ 4         DONNELLY,Bridget                                           X05333033                  21/03/1955           71          F       OOZN                   30/10/26
+
+ TMR       31/10/26 11:10
+Rheumatoid arthritis - methotrexate weekly (Tue)
+
+ 5         OKAFOR,Chidera                                             X05333044                  07/12/1993           33          M       TAHAS                  02/11/26
+
+Nil known
+
+ 6         PRATT,Dorothy                                              X05333055                  12/01/1946           80          F       HARC                   27/10/26
+           Nomad Patient
+           Restricted Supply Arrangements
+
+ PRC       28/10/26 10:05
+Vascular dementia
+Bilateral hearing loss
+
+ 7         LAVENDER,Sean                                              X05333066                  25/11/1967           58          M       WILMA                  31/10/26
+
+ PRI       01/11/26 13:30                        Awaiting community pharmacist re Epanutin dose
+Epilepsy - on phenytoin (Epanutin)
+Fractured clavicle 2020
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    4
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGC36
+
+ 1         GIBSON,Arthur                                              X05336011                  16/05/1949           77          M       SALAA                  26/10/26
+
+ PRC       27/10/26 10:40
+Ischaemic heart disease
+Peripheral vascular disease
+
+ 2         DRYDEN,Pamela                                              X05336022                  28/02/1957           69          F       DUNLP                  30/10/26
+           Nomad Patient
+
+ PRC       31/10/26 14:15                        HD days confirmed
+ESRF - haemodialysis Mon/Wed/Fri
+Renal anaemia
+
+ 4         MBEKI,Thabo                                                X05336033                  10/09/1966           60          M       TERVG                  01/11/26
+
+Type 2 diabetes on insulin
+Diabetic foot ulcer
+
+ 5         CARTER,Edna                                                X05336044                  04/04/1942           84          F       TURNM                  29/10/26
+           Boots - Fulwell
+
+ PRI       30/10/26 12:25                        Dossette box query outstanding
+COPD - home nebs
+AF on rivaroxaban
+Kyphoscoliosis
+
+ 6         WATTS,Brian                                                X05336055                  19/10/1955           71          M       RAMJ                   02/11/26
+
+AAA - for repair
+Hypertension
+Gout
+
+ 8         HINDMARSH,Sylvia                                           X05336066                  23/08/1951           75          F       PERDA                  28/10/26
+
+ Q         29/10/26 15:20                        Warfarin dose unclear - clinic letter awaited
+Previous DVT 2019 - lifelong warfarin
+AF
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    5
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGD41
+
+ 2         PEARSON,Ronald                                             X05341011                  08/01/1953           73          M       JENB                   27/10/26
+           Nomad Patient
+
+ PRC       28/10/26 09:35
+BPH - on tamsulosin
+Hypertension
+
+ 3         VAZ,Catarina                                               X05341022                  15/07/1974           52          F       GOWB                   01/11/26
+           Nomad Patient
+           Restricted Supply Arrangements
+
+Kidney transplant 2021 - tacrolimus + mycophenolate
+Biopsy-proven rejection 2023
+
+ 5         BRADLEY,Kenneth                                            X05341033                  30/04/1958           68          M       BRYDA                  30/10/26
+
+ TMR       31/10/26 10:50
+Prostate cancer - on bicalutamide
+HTN
+
+ 6         STOREY,Maureen                                             X05341044                  11/02/1947           79          F       LEWGA                  29/10/26
+
+ PRI       30/10/26 16:10                        GP list requested - awaiting fax
+Recurrent UTIs - long-term nitrofurantoin
+Osteoporosis
+
+ 7         ALOYSIUS,Mervyn                                            X05341055                  06/06/1945           81          M       MACKK                  25/10/26
+           Nomad Patient
+
+ PRC       26/10/26 11:00
+Long-term urethral catheter
+Glaucoma - timolol drops
+
+ 9         NGUYEN,Linh                                                X05341066                  27/09/1982           44          F       RICP                   02/11/26
+
+Nil significant
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    6
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGD42
+
+ 1         ARMSTRONG,Ivy                                              X05342011                  13/12/1938           88          F       NANU                   26/10/26
+           Nomad Patient
+
+ PRC       28/10/26 13:15                        Apixaban held - on enoxaparin
+Fractured NOF
+AF - apixaban (held periop)
+
+ 3         CROWE,Malcolm                                              X05342022                  20/05/1952           74          M       BOWAN                  30/10/26
+
+ PRC       31/10/26 09:25
+COPD
+Osteoarthritis
+
+ 4         HALLIDAY,Greta                                             X05342033                  02/03/1959           67          F       FENDD                  01/11/26
+
+Rheumatoid arthritis - on etanercept
+Fibromyalgia
+
+ 6         BOOTH,Dennis                                               X05342044                  17/11/1947           79          M       WRIK                   29/10/26
+           Nomad Patient
+           Restricted Supply Arrangements
+
+ TMR       30/10/26 11:40                        Sinemet at 6am self-admin
+Parkinson's disease - Sinemet x4 daily
+Postural hypotension
+
+ 7         FROST,Lillian                                              X05342055                  09/04/1934           92          F       PAGJ                   24/10/26
+
+ PRC       26/10/26 14:30
+Dementia - Alzheimer's
+Osteoporosis - denosumab due Dec
+
+ 8         KUMAR,Rajesh                                               X05342066                  05/08/1971           55          M       FERNJ                  02/11/26
+
+Asthma
+Hayfever
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    7
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGD47
+
+ 1         WALKER,Susan                                               X05347011                  24/01/1967           59          F       BEEA                   30/10/26
+
+ PRC       31/10/26 10:20
+Prolapse - for repair
+Hypertension
+
+ 2         ABBOTT,Caroline                                            X05347022                  16/10/1981           45          F       EMMC                   01/11/26
+
+Epilepsy - lamotrigine
+Migraine
+
+ 4         O'HARA,Frances                                             X05347033                  08/05/1955           71          F       GARH                   29/10/26
+           Nomad Patient
+
+ PRI       30/10/26 13:45                        Clarifying HRT patch strength
+Breast cancer - on letrozole
+AF on apixaban
+
+ 5         TODD,Marlene                                               X05347044                  21/12/1950           76          F       GHOSA                  28/10/26
+
+ PRC       29/10/26 11:50
+Heart failure NYHA III
+Permanent pacemaker
+AF on edoxaban
+
+ 6         RILEY,Gemma                                                X05347055                  12/09/1990           36          F       HINHKS                 02/11/26
+
+Endometriosis
+Iron deficiency anaemia
+
+ 8         CHAPMAN,Vera                                               X05347066                  03/03/1943           83          F       BEEA                   27/10/26
+           Nomad Patient
+
+ TMR       28/10/26 10:35
+Ovarian cancer - palliative
+Syringe driver in situ
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    8
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGD48
+
+ 1         MILBURN,Elsie                                              X05348011                  18/02/1956           70          F       DOWDA                  31/10/26
+
+ PRC       01/11/26 09:15
+Elective TKR - day 2
+Hypertension
+
+ 2         SNAITH,Walter                                              X05348022                  29/06/1960           66          M       GREES                  01/11/26
+
+Type 2 diabetes on insulin
+CKD stage 2
+
+ 3         PATTERSON,Nora                                             X05348033                  07/04/1949           77          F       KRISM                  30/10/26
+           Nomad Patient
+
+ PRI       31/10/26 12:00                        PEG feed rate to confirm with SALT
+Multiple sclerosis
+PEG fed
+Recurrent aspiration pneumonia
+
+ 5         RIPLEY,Denzil                                              X05348044                  25/05/1964           62          M       DALS                   02/11/26
+
+Opioid dependence - methadone 60 ML daily via supervised consumption
+Chronic back pain
+
+ 6         BLENKINSOPP,Rita                                           X05348055                  14/10/1945           81          F       MIYU                   28/10/26
+           Nomad Patient
+
+ PRC       29/10/26 15:10
+Glaucoma - timolol eye drops
+Hypertension
+
+ 9         ELLIOTT,Frank                                              X05348066                  01/09/1953           73          M       DEHT                   29/10/26
+
+ TMR       30/10/26 13:25
+Epilepsy - carbamazepine M/R
+Osteoarthritis knee - for TKR
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    9
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGB20
+
+ 1         STOKOE,Liam                                                X06001010                  19/09/2006           20          M       PRASK                  30/10/26
+           Restricted Supply Arrangements
+
+ PRC       31/10/26 11:05                        Query re allergy - penicillin
+Chest pain - ?ACS
+
+ 10        BIBI,Alan                                                  X06001027                  27/04/1999           27          M       CHAKR                  27/10/26
+
+Fall - ?mechanical
+
+ 18        EMBLETON,Colin                                             X06001034                  04/09/2004           22          M       PRASK                  19/10/26
+
+Fall - ?mechanical
+
+ 6         TURNBULL,Kenneth                                           X06001041                  22/06/1956           70          M       KHANA                  29/10/26
+           Asda Pharmacy - Boldon
+
+Fall - ?mechanical
+
+ 7         BELL,Mavis                                                 X06001058                  01/08/1968           58          F       ADEBA                  31/10/26
+
+ PRC       02/11/26 01:33                        No queries
+Schizophrenia - depot antipsychotic
+
+ Total Patients on Ward:                5
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    10
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGB21
+
+ 11        WILSON,Chloe                                               X06002010                  05/07/1942           84          F       HUSSM                  26/10/26
+
+ PRC       01/11/26 15:44                        Care home MAR chart received
+Frailty
+Recurrent falls
+
+ 18        HERON,Emma                                                 X06002027                  05/03/1932           94          F       SHARD                  15/10/26
+
+ PRC       16/10/26 16:54                        No queries
+Parkinson's disease
+
+ 5         ORD,Ravi                                                   X06002034                  23/06/1942           84          M       JONRH                  27/10/26
+
+ PRI       30/10/26 15:59                        Dosette box - community pharmacy informed
+Nil significant
+
+ Total Patients on Ward:                3
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    11
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGB22
+
+ 19        ROBINSON,Mohammed                                          X06003010                  20/03/1968           58          M       LOWEP                  23/10/26
+           Restricted Supply Arrangements
+
+NSTEMI
+T2DM
+
+ 2         LOWES,Kenneth                                              X06003027                  24/07/1953           73          M       GUPTR                  26/10/26
+           Nomad Patient
+
+ TMR       31/10/26 15:59                        Heart failure meds titration plan
+Nil significant
+
+ 21        DAWSON,Daniel                                              X06003034                  26/11/1974           51          M       ELSM                   31/10/26
+           Restricted Supply Arrangements
+
+ TMR       02/11/26 00:41                        DAPT duration confirmed
+NSTEMI
+T2DM
+
+ 23        FENWICK,Susan                                              X06003041                  26/09/1975           51          F       ELSM                   20/10/26
+
+ PRI       29/10/26 12:02
+AF
+Hypothyroid
+
+ Total Patients on Ward:                4
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    12
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGB26
+
+ 1.2       OGLE,Derek                                                 X06004010                  05/10/1973           53          M       OWENG                  31/10/26
+           Superdrug - Hebburn
+
+ TMR       02/11/26 01:28                        Biologic dose and date confirmed
+Alcohol dependence
+Liver cirrhosis - Child-Pugh B
+
+ 3.2       CROZIER,John                                               X06004027                  19/07/1979           47          M       MANNS                  29/10/26
+
+ Q         30/10/26 16:50                        Biologic dose and date confirmed
+Ulcerative colitis
+
+ 4.1       OGLE,Brenda                                                X06004034                  10/10/1943           83          F       SHARD                  29/10/26
+           Restricted Supply Arrangements
+
+Alcohol dependence
+Liver cirrhosis - Child-Pugh B
+
+ Total Patients on Ward:                3
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    13
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGB28
+
+ 15        ELLIS,Linda                                                X06005010                  13/10/2003           23          F       YOUSF                  02/11/26
+
+CKD stage 5 - haemodialysis Mon/Wed/Fri
+
+ 16        HERON,Mohammed                                             X06005027                  14/02/1974           52          M       BELLJ                  27/10/26
+
+ TMR       30/10/26 16:41                        Dialysis days - doses timed after HD
+Myeloma - on chemotherapy
+
+ 23        ELDER,Priya                                                X06005034                  16/04/1998           28          F       LOWEP                  20/10/26
+
+Sickle cell disease
+
+ 3         THIRLWELL,Aisha                                            X06005041                  04/04/1947           79          F       WHITC                  26/10/26
+           Restricted Supply Arrangements
+
+Hypertension
+
+ Total Patients on Ward:                4
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    14
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGC32
+
+ 16        RAHMAN,Karen                                               X06006010                  07/05/1963           63          F       MANNS                  30/10/26
+
+Rheumatoid arthritis - on methotrexate
+
+ 2         OWENS,Emma                                                 X06006027                  11/08/1999           27          F       MANNS                  19/10/26
+
+AF on apixaban
+CKD stage 3
+
+ 23        DAS,Fatima                                                 X06006034                  12/08/1978           48          F       MANNS                  01/11/26
+           Lloyds - Fulwell
+
+ TMR       02/11/26 05:45                        Allergy status confirmed
+AF on apixaban
+CKD stage 3
+
+ 8         HUTCHINSON,Ian                                             X06006041                  18/10/2007           19          M       TAYLM                  30/10/26
+
+ PRC       02/11/26 00:22                        No queries
+Rheumatoid arthritis - on methotrexate
+
+ Total Patients on Ward:                4
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    15
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGCCU
+
+ 1.4       REID,Kenneth                                               X06007010                  20/06/1967           59          M       VERMA                  27/10/26
+
+ TMR       01/11/26 16:52                        Heart failure meds titration plan
+AF
+Hypothyroid
+
+ 2.1       HUTCHINSON,Emma                                            X06007027                  07/02/1979           47          F       FORSJ                  29/10/26
+
+NSTEMI
+T2DM
+
+ 3.3       HALL,Norman                                                X06007034                  15/04/2000           26          M       YOUSF                  29/10/26
+           Superdrug - Hebburn
+
+ UQ        31/10/26 09:07                        Heart failure meds titration plan
+NSTEMI
+T2DM
+
+ 3.5       MILNE,Hannah                                               X06007041                  28/05/1979           47          F       PRASK                  01/11/26
+           Superdrug - Hebburn
+
+ UQ        02/11/26 02:39
+NSTEMI
+T2DM
+
+ 4.6       WAUGH,Kathleen                                             X06007058                  21/08/1955           71          F       OWENG                  24/10/26
+
+Mechanical mitral valve - on warfarin
+
+ 5.1       FLEMING,Hannah                                             X06007065                  13/10/1985           41          F       OWENG                  01/11/26
+           Boots - Bede
+           Restricted Supply Arrangements
+
+ PRI       02/11/26 06:03                        Warfarin dose query - INR 3.8
+Heart failure - EF 30%
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    16
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGD40
+
+ 10        DUNN,Irene                                                 X06008010                  20/10/1960           66          F       YOUSF                  15/10/26
+           Lloyds - Fulwell
+
+Type 1 diabetes
+
+ 13        JOBLING,Gillian                                            X06008027                  02/04/1984           42          F       RAOSU                  29/10/26
+           Asda Pharmacy - Boldon
+
+ TMR       31/10/26 14:39                        Sick day rules discussed
+Addison's disease
+
+ 14        HARDY,Mohammed                                             X06008034                  27/09/1939           87          M       HUSSM                  30/10/26
+
+Hypothyroid
+
+ 19        CORBETT,Kenneth                                            X06008041                  07/01/1970           56          M       VERMA                  27/10/26
+           Restricted Supply Arrangements
+
+Nil significant
+
+ 21        OGLE,Graham                                                X06008058                  12/08/1938           88          M       KHANA                  01/11/26
+           Well Pharmacy
+
+ PRI       02/11/26 06:12
+Nil significant
+
+ 23        SWAN,Olivia                                                X06008065                  18/11/1967           58          F       VERMA                  31/10/26
+           Lloyds - Fulwell
+
+Pituitary adenoma
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    17
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGD46
+
+ 10        BELL,Mohammed                                              X06009010                  01/04/1945           81          M       FORSJ                  31/10/26
+
+Nil significant
+
+ 19        ATHEY,Fatima                                               X06009027                  01/03/1932           94          F       ELSM                   29/10/26
+           Well Pharmacy
+           Restricted Supply Arrangements
+
+ TMR       01/11/26 14:56                        Blister pack from Boots - Bede
+Frailty
+Recurrent falls
+
+ 24        NESBITT,Rachel                                             X06009034                  11/07/1930           96          F       VERMA                  01/11/26
+
+ TMR       02/11/26 00:44
+Heart failure
+CKD stage 4
+
+ 5         WOOD,Chloe                                                 X06009041                  06/07/1941           85          F       WHITC                  17/10/26
+
+ TMR       24/10/26 14:30                        Dosette box - community pharmacy informed
+AF on edoxaban
+Osteoporosis
+
+ 8         HUSSAIN,Sheila                                             X06009058                  15/09/1933           93          F       DAVK                   31/10/26
+           Restricted Supply Arrangements
+
+ TMR       02/11/26 00:28                        Awaiting family re medicines at home
+Frailty
+Recurrent falls
+
+ Total Patients on Ward:                5
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    18
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGE50
+
+ 15        ELLIS,Brenda                                               X06010010                  02/08/1938           88          F       KHANA                  02/11/26
+           Restricted Supply Arrangements
+
+Previous DVT 2021
+
+ 18        WAUGH,Colin                                                X06010027                  02/09/1995           31          M       SHARD                  02/11/26
+
+Nil significant
+
+ 7         NOLAN,Irene                                                X06010034                  17/06/1957           69          F       MANNS                  31/10/26
+
+ TMR       01/11/26 11:41                        Allergy status confirmed
+Nil significant
+
+ Total Patients on Ward:                3
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    19
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGE51
+
+ 11        NOLAN,Liam                                                 X06011010                  20/07/1934           92          M       FORSJ                  02/11/26
+           Well Pharmacy
+           Restricted Supply Arrangements
+
+AF on edoxaban
+Osteoporosis
+
+ 17        WARD,Robert                                                X06011027                  11/07/1931           95          M       TAYLM                  29/10/26
+
+Frailty
+Recurrent falls
+
+ 20        LEE,Joan                                                   X06011034                  01/05/1947           79          F       WHITC                  26/10/26
+           Restricted Supply Arrangements
+
+Frailty
+Recurrent falls
+
+ 22        THOMSON,Agnes                                              X06011041                  07/02/1943           83          F       BELLJ                  26/10/26
+           Nomad Patient
+
+ TMR       28/10/26 09:55                        Dosette box - community pharmacy informed
+AF on edoxaban
+Osteoporosis
+
+ 6         ELDER,Chloe                                                X06011058                  14/11/1941           84          F       BELLJ                  26/10/26
+
+ PRC       29/10/26 10:24                        Care home MAR chart received
+Frailty
+Recurrent falls
+
+ 9         SCOTT,David                                                X06011065                  07/04/1944           82          M       ZAKIR                  29/10/26
+           Asda Pharmacy - Boldon
+
+Frailty
+Recurrent falls
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    20
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGE52
+
+ 13        PARKER,Fatima                                              X06012010                  24/09/1931           95          F       KHANA                  19/10/26
+           Boots - Bede
+
+Heart failure
+CKD stage 4
+
+ 20        DUNN,Susan                                                 X06012027                  19/03/1940           86          F       SHARD                  19/10/26
+
+Frailty
+Recurrent falls
+
+ 24        SHIELD,Thomas                                              X06012034                  11/02/1951           75          M       HUSSM                  01/11/26
+
+ PRI       02/11/26 06:01                        Care home MAR chart received
+Parkinson's disease
+
+ 3         CAMPBELL,Peter                                             X06012041                  12/12/1949           76          M       SHARD                  28/10/26
+           Superdrug - Hebburn
+
+ PRC       29/10/26 13:31                        No queries
+Vascular dementia
+Hypertension
+
+ 4         GREEN,Daniel                                               X06012058                  15/05/1946           80          M       ADEBA                  28/10/26
+
+ PRI       30/10/26 12:54                        Dosette box - community pharmacy informed
+Dementia - Alzheimer's type
+Lacks capacity - DoLS in place
+
+ 6         KERR,Gillian                                               X06012065                  25/12/1932           93          F       IQBAN                  26/10/26
+
+ PRI       27/10/26 13:43                        Dosette box - community pharmacy informed
+Vascular dementia
+Hypertension
+
+ 8         HERON,Agnes                                                X06012072                  19/01/1933           93          F       TAYLM                  02/11/26
+
+Heart failure
+CKD stage 4
+
+ Total Patients on Ward:                7
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    21
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGE53
+
+ 11        GRAHAM,Gillian                                             X06013010                  25/02/1940           86          F       JONRH                  27/10/26
+
+ PRI       28/10/26 16:23                        Blister pack from Boots - Bede
+Parkinson's disease
+
+ 14        WALLACE,Michael                                            X06013027                  22/10/1945           81          M       MANNS                  01/11/26
+           Well Pharmacy
+
+ PRI       02/11/26 02:14                        Blister pack from Boots - Bede
+Frailty
+Recurrent falls
+
+ 19        MCCANN,Sheila                                              X06013034                  04/05/1935           91          F       GUPTR                  26/10/26
+           Asda Pharmacy - Boldon
+
+Nil significant
+
+ 23        OWENS,Ian                                                  X06013041                  27/07/1948           78          M       NAIRV                  30/10/26
+
+ UQ        02/11/26 06:47
+Vascular dementia
+Hypertension
+
+ 4         HUSSAIN,Arthur                                             X06013058                  17/02/1944           82          M       RAOSU                  31/10/26
+
+ PRI       02/11/26 06:00
+AF on edoxaban
+Osteoporosis
+
+ 9         VEITCH,Michael                                             X06013065                  07/08/1951           75          M       WHITC                  26/10/26
+           Lloyds - Fulwell
+
+ PRI       29/10/26 16:56                        Care home MAR chart received
+Nil significant
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    22
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGE54
+
+ 16        ALLAN,Ravi                                                 X06014010                  02/03/1961           65          M       BRWN                   31/10/26
+           Lloyds - Fulwell
+
+ PRC       02/11/26 00:56                        No queries
+Nil significant
+
+ 17        HUSSAIN,Brenda                                             X06014027                  28/03/1993           33          F       MANNS                  29/10/26
+           Boots - Bede
+           Restricted Supply Arrangements
+
+Pulmonary fibrosis
+
+ 18        HERON,Arthur                                               X06014034                  17/06/1974           52          M       SHARD                  01/11/26
+
+ Q         02/11/26 01:43                        Inhaler technique checked
+Lung cancer - palliative care
+
+ 21        GOWLAND,Arthur                                             X06014041                  22/12/1991           34          M       VERMA                  31/10/26
+
+COPD - home oxygen
+
+ 3         BLAKEY,Imran                                               X06014058                  27/07/1944           82          M       OWENG                  26/10/26
+
+ UQ        27/10/26 14:01                        Home nebuliser - own supply
+Asthma
+Anxiety
+
+ Total Patients on Ward:                5
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    23
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGE55
+
+ 10        QUINN,Hannah                                               X06015010                  23/07/1964           62          F       GUPTR                  27/10/26
+           Restricted Supply Arrangements
+
+Asthma
+Anxiety
+
+ 17        ANDERSON,Patricia                                          X06015027                  18/12/1987           38          F       IQBAN                  29/10/26
+
+ PRI       01/11/26 12:43                        Steroid reducing course agreed
+COPD - home oxygen
+
+ 2         ATHEY,Colin                                                X06015034                  15/06/1986           40          M       JONRH                  31/10/26
+           Nomad Patient
+
+Bronchiectasis
+
+ 21        MOFFAT,Sheila                                              X06015041                  09/10/1954           72          F       YOUSF                  27/10/26
+           Nomad Patient
+
+ PRC       01/11/26 10:11                        Steroid reducing course agreed
+Nil significant
+
+ 24        KEENAN,Fatima                                              X06015058                  13/01/1954           72          F       GUPTR                  31/10/26
+           Restricted Supply Arrangements
+
+ PRI       02/11/26 03:09
+Bronchiectasis
+
+ 3         SCOTT,Gordon                                               X06015065                  01/02/1983           43          M       YOUSF                  28/10/26
+           Nomad Patient
+
+Nil significant
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    24
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGE56
+
+ 13        GREEN,Olivia                                               X06016010                  27/05/1930           96          F       ZAKIR                  27/10/26
+           Superdrug - Hebburn
+
+ TMR       29/10/26 09:05                        Swallow assessment pending
+Ischaemic stroke 2024
+Hypertension
+
+ 15        KEENAN,Robert                                              X06016027                  23/03/1951           75          M       BELLJ                  30/10/26
+           Well Pharmacy
+
+ PRC       31/10/26 09:39                        Statin dose checked
+Ischaemic stroke 2024
+Hypertension
+
+ 19        KEENAN,Ian                                                 X06016034                  22/05/1940           86          M       JONRH                  29/10/26
+
+Dysphagia - PEG fed
+
+ Total Patients on Ward:                3
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    25
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGE58
+
+ 10        CROZIER,Priya                                              X06017010                  26/03/1934           92          F       FORSJ                  29/10/26
+           Well Pharmacy
+           Restricted Supply Arrangements
+
+Dementia - Alzheimer's type
+Lacks capacity - DoLS in place
+
+ 14        HEPPLE,Irene                                               X06017027                  05/03/1939           87          F       CHAKR                  02/11/26
+           Lloyds - Fulwell
+
+AF on edoxaban
+Osteoporosis
+
+ 19        SHIELD,Norman                                              X06017034                  08/03/1948           78          M       ADEBA                  30/10/26
+
+ PRI       02/11/26 05:30                        Care home MAR chart received
+Frailty
+Recurrent falls
+
+ Total Patients on Ward:                3
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    26
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGF61
+
+ 10        TODD,Lesley                                                X06018010                  09/05/1936           90          F       VERMA                  31/10/26
+           Nomad Patient
+
+ PRC       02/11/26 04:53                        No queries
+Nil significant
+
+ 11        RENWICK,Graham                                             X06018027                  28/04/1944           82          M       PRASK                  01/11/26
+           Lloyds - Fulwell
+
+ UQ        02/11/26 02:27                        Blister pack from Boots - Bede
+Parkinson's disease
+
+ 14        ALLAN,Arthur                                               X06018034                  02/07/1940           86          M       RAOSU                  15/10/26
+           Lloyds - Fulwell
+
+Vascular dementia
+Hypertension
+
+ 15        KNOX,Kenneth                                               X06018041                  13/04/1945           81          M       NAIRV                  02/11/26
+           Nomad Patient
+
+Nil significant
+
+ 3         DOBSON,Ravi                                                X06018058                  13/03/1950           76          M       WHITC                  31/10/26
+
+AF on edoxaban
+Osteoporosis
+
+ 4         HOGG,Peter                                                 X06018065                  20/01/1945           81          M       HUSSM                  28/10/26
+           Asda Pharmacy - Boldon
+           Restricted Supply Arrangements
+
+ PRI       30/10/26 10:01
+Dementia - Alzheimer's type
+Lacks capacity - DoLS in place
+
+ 8         VEITCH,Arthur                                              X06018072                  12/05/1937           89          M       NAIRV                  28/10/26
+
+Vascular dementia
+Hypertension
+
+ Total Patients on Ward:                7
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    27
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGF62
+
+ 10        ZAMAN,Chloe                                                X06019010                  26/01/1956           70          F       DAVK                   01/11/26
+           Boots - Bede
+
+Previous DVT 2021
+
+ 13        ATHEY,Lesley                                               X06019027                  10/05/1960           66          F       CHAKR                  27/10/26
+           Asda Pharmacy - Boldon
+
+ PRC       29/10/26 15:19                        Awaiting GP summary
+Hypertension
+T2DM
+
+ 6         LUMSDEN,Norman                                             X06019034                  04/07/1967           59          M       DAVK                   19/10/26
+           Nomad Patient
+
+ PRC       27/10/26 15:56                        No queries
+Nil significant
+
+ Total Patients on Ward:                3
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    28
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGF63
+
+ 10        DOUGLAS,Sheila                                             X06020010                  09/01/2018           8           F       SINHA                  26/10/26
+
+Cystic fibrosis
+
+ 11        WALTON,Ravi                                                X06020027                  02/09/2014           12          M       OKOLI                  26/10/26
+           Asda Pharmacy - Boldon
+
+ PRI       30/10/26 10:54                        Weight-based doses checked
+Epilepsy - on sodium valproate
+
+ 17        MALIK,Fatima                                               X06020034                  15/12/2021           4           F       HEWIT                  28/10/26
+
+ TMR       29/10/26 14:59                        Weight-based doses checked
+Cerebral palsy - gastrostomy fed
+
+ 24        FORSTER,Imran                                              X06020041                  21/11/2024           1           M       OKOLI                  30/10/26
+           Restricted Supply Arrangements
+
+Epilepsy - on sodium valproate
+
+ SR3       GOWLAND,Irene                                              X06020058                  13/07/2011           15          F       HEWIT                  31/10/26
+           Nomad Patient
+
+ PRC       02/11/26 02:25                        No queries
+Cerebral palsy - gastrostomy fed
+
+ Total Patients on Ward:                5
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    29
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGF64
+
+ 13        OWENS,Ravi                                                 X06021010                  22/10/2017           9           M       OKOLI                  02/11/26
+
+Asthma
+
+ 14        OGLE,Peter                                                 X06021027                  08/01/2017           9           M       MURRK                  26/10/26
+
+Epilepsy - on sodium valproate
+
+ 20        BELL,Aisha                                                 X06021034                  21/08/2021           5           F       HEWIT                  27/10/26
+           Restricted Supply Arrangements
+
+Cystic fibrosis
+
+ 21        MARSHALL,Liam                                              X06021041                  10/05/2011           15          M       PAEDA                  31/10/26
+           Asda Pharmacy - Boldon
+
+Asthma
+
+ 6         SCOTT,Patricia                                             X06021058                  22/02/2018           8           F       OKOLI                  02/11/26
+           Nomad Patient
+
+Cerebral palsy - gastrostomy fed
+
+ 8         WRIGHT,Michael                                             X06021065                  26/09/2020           6           M       HEWIT                  30/10/26
+
+Nil significant
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    30
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGF65
+
+ 1         BIBI,Mohammed                                              X06022010                  10/11/2015           10          M       MURRK                  31/10/26
+
+Asthma
+
+ 14        GIBSON,Priya                                               X06022027                  07/12/2021           4           F       OKOLI                  01/11/26
+           Nomad Patient
+
+Asthma
+
+ 22        GRAY,Mohammed                                              X06022034                  18/12/2021           4           M       MURRK                  28/10/26
+
+ UQ        29/10/26 11:47
+Cerebral palsy - gastrostomy fed
+
+ 3         ROSS,Keith                                                 X06022041                  07/06/2020           6           M       OKOLI                  02/11/26
+
+Cerebral palsy - gastrostomy fed
+
+ 5         MCCANN,Margaret                                            X06022058                  01/12/2024           1           F       HEWIT                  24/10/26
+
+ PRI       25/10/26 13:36                        Weight-based doses checked
+Nil significant
+
+ Total Patients on Ward:                5
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    31
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+DGNICU
+
+ 10        WILSON,Derek                                               X06023010                  20/10/2026           13d         M       MURRK                  22/10/26
+
+Neonatal jaundice
+
+ 12        FORSTER,Linda                                              X06023027                  24/10/2026           9d          F       HEWIT                  26/10/26
+           Asda Pharmacy - Boldon
+
+ PRC       31/10/26 09:06                        Doses checked against weight
+Neonatal jaundice
+
+ 14        OLIVER,Ravi                                                X06023034                  27/10/2026           6d          M       SINHA                  30/10/26
+
+ PRI       31/10/26 09:56                        Gentamicin level due
+Nil significant
+
+ 20        FRASER,Brian                                               X06023041                  25/10/2026           8d          M       PAEDA                  28/10/26
+
+Neonatal jaundice
+
+ 22        RAHMAN,Peter                                               X06023058                  30/10/2026           3d          M       OKOLI                  02/11/26
+
+Prematurity - 31 weeks
+
+ Total Patients on Ward:                5
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    32
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+EAU-SR
+
+ 20        ZAMAN,Agnes                                                X06024010                  18/04/1962           64          F       JONRH                  02/11/26
+
+Nil known
+
+ 24        GRAY,Margaret                                              X06024027                  14/02/1972           54          F       GUPTR                  01/11/26
+
+Chest pain - ?ACS
+
+ 5         SMITH,Moira                                                X06024034                  06/04/1962           64          F       HUSSM                  30/10/26
+
+ PRI       31/10/26 12:04                        PODs checked
+Chest pain - ?ACS
+
+ 8         PRICE,Hannah                                               X06024041                  08/04/2007           19          F       ZAKIR                  31/10/26
+           Restricted Supply Arrangements
+
+ TMR       01/11/26 12:45                        PODs checked
+Epilepsy
+Learning disability
+
+ Total Patients on Ward:                4
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    33
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+EAU:1-3
+
+ 11        SURTEES,Linda                                              X06025010                  12/04/1985           41          F       WHITC                  01/11/26
+           Lloyds - Fulwell
+
+ TMR       02/11/26 05:06                        Query re allergy - penicillin
+Sepsis - source unknown
+
+ 20        HAMILTON,Ian                                               X06025027                  18/02/1966           60          M       RAOSU                  02/11/26
+
+Fall - ?mechanical
+
+ 21        PEARSON,Olivia                                             X06025034                  06/07/1947           79          F       FORSJ                  30/10/26
+           Well Pharmacy
+
+Schizophrenia - depot antipsychotic
+
+ 22        REAY,Mavis                                                 X06025041                  25/11/1993           32          F       WHITC                  26/10/26
+
+Nil known
+
+ 4         KAUR,Michael                                               X06025058                  04/07/1981           45          M       FORSJ                  30/10/26
+
+ Q         01/11/26 13:53                        Query re allergy - penicillin
+Nil known
+
+ 5         BLACK,Moira                                                X06025065                  21/04/1987           39          F       ELSM                   31/10/26
+
+ PRC       02/11/26 02:12                        PODs checked
+Sepsis - source unknown
+
+ 8         CHAPPELL,Moira                                             X06025072                  25/08/1959           67          F       RAOSU                  29/10/26
+
+ PRC       31/10/26 10:43                        No queries
+Sepsis - source unknown
+
+ Total Patients on Ward:                7
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    34
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+EAU:4-6
+
+ 13        THIRLWELL,Gordon                                           X06026010                  04/05/1965           61          M       MANNS                  01/11/26
+
+Chest pain - ?ACS
+
+ 20        FRASER,Norman                                              X06026027                  16/02/1962           64          M       KHANA                  29/10/26
+
+Fall - ?mechanical
+
+ 23        BELL,Colin                                                 X06026034                  10/11/1958           67          M       SHARD                  23/10/26
+           Asda Pharmacy - Boldon
+
+ TMR       29/10/26 10:43                        Admission meds rec in progress
+Sepsis - source unknown
+
+ 24        ORMSTON,Susan                                              X06026041                  12/08/2000           26          F       WHITC                  01/11/26
+
+ PRI       02/11/26 05:41
+Nil known
+
+ 3         STOKOE,Sheila                                              X06026058                  03/10/1974           52          F       HUSSM                  29/10/26
+           Nomad Patient
+
+ PRI       01/11/26 10:31                        PODs checked
+Sepsis - source unknown
+
+ 5         VEITCH,Emma                                                X06026065                  27/10/1972           54          F       FORSJ                  31/10/26
+           Restricted Supply Arrangements
+
+Sepsis - source unknown
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    35
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+SDEC-INP
+
+ 14        UNDERWOOD,Derek                                            X06027010                  19/05/1970           56          M       ZAKIR                  27/10/26
+
+ PRI       02/11/26 00:21                        Admission meds rec in progress
+Nil known
+
+ 2         FORSTER,Arthur                                             X06027027                  02/05/1965           61          M       DAVK                   18/10/26
+
+ Q         24/10/26 15:15                        Admission meds rec in progress
+Schizophrenia - depot antipsychotic
+
+ 20        FAWCETT,Brian                                              X06027034                  07/02/1989           37          M       LOWEP                  31/10/26
+
+ TMR       01/11/26 10:52                        Query re allergy - penicillin
+Epilepsy
+Learning disability
+
+ 21        SCOTT,Brian                                                X06027041                  20/01/1964           62          M       SHARD                  20/10/26
+
+Nil known
+
+ 3         HOGG,Daniel                                                X06027058                  01/07/1988           38          M       IQBAN                  02/11/26
+
+Epilepsy
+Learning disability
+
+ 4         BURDON,John                                                X06027065                  12/05/1991           35          M       NAIRV                  02/11/26
+           Well Pharmacy
+
+Epilepsy
+Learning disability
+
+ 8         FENWICK,Patricia                                           X06027072                  25/06/1963           63          F       DAVK                   30/10/26
+           Restricted Supply Arrangements
+
+ PRC       01/11/26 11:02                        Admission meds rec in progress
+Nil known
+
+ Total Patients on Ward:                7
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    36
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+STEAU
+
+ 11        EASTON,Lesley                                              X06028010                  28/05/1987           39          F       OWENG                  22/10/26
+           Restricted Supply Arrangements
+
+ Q         25/10/26 12:29                        PODs checked
+Fall - ?mechanical
+
+ 13        DOBSON,Gordon                                              X06028027                  14/05/1976           50          M       OWENG                  28/10/26
+
+Epilepsy
+Learning disability
+
+ 16        ANDERSON,George                                            X06028034                  04/11/1995           30          M       VERMA                  27/10/26
+           Lloyds - Fulwell
+
+Schizophrenia - depot antipsychotic
+
+ 17        PURVIS,Gordon                                              X06028041                  06/01/2007           19          M       JONRH                  01/11/26
+
+Fall - ?mechanical
+
+ 19        ELLWOOD,Stuart                                             X06028058                  21/12/1984           41          M       ELSM                   28/10/26
+           Asda Pharmacy - Boldon
+           Restricted Supply Arrangements
+
+Fall - ?mechanical
+
+ 22        HALL,Agnes                                                 X06028065                  05/05/1986           40          F       MANNS                  01/11/26
+           Boots - Bede
+
+Fall - ?mechanical
+
+ 3         THOMSON,Olivia                                             X06028072                  10/04/2001           25          F       HUSSM                  30/10/26
+           Boots - Bede
+
+ PRI       01/11/26 13:16                        PODs checked
+Sepsis - source unknown
+
+ Total Patients on Ward:                7
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    37
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+STWARD1
+
+ 13        KAUR,Sheila                                                X06029010                  02/05/1951           75          F       CORJ                   02/11/26
+
+Appendicitis - post appendicectomy
+
+ 3         WALLACE,Chloe                                              X06029027                  02/01/1972           54          F       IQBAN                  28/10/26
+
+Hypertension
+T2DM
+
+ 8         LOWES,Sheila                                               X06029034                  06/02/1984           42          F       MUSAY                  16/10/26
+
+ PRC       24/10/26 15:37                        Bowel prep counselling done
+Gallstones - for lap chole
+
+ Total Patients on Ward:                3
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    38
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+STWARD2
+
+ 20        DAVISON,Patricia                                           X06030010                  08/02/1940           86          F       IQBAN                  27/10/26
+
+ PRI       28/10/26 09:35                        Awaiting family re medicines at home
+Dementia - Alzheimer's type
+Lacks capacity - DoLS in place
+
+ 3         SWAN,Keith                                                 X06030027                  15/08/1950           76          M       JONRH                  26/10/26
+
+Frailty
+Recurrent falls
+
+ 4         MILNE,Patricia                                             X06030034                  06/12/1935           90          F       ELSM                   30/10/26
+           Well Pharmacy
+           Restricted Supply Arrangements
+
+Vascular dementia
+Hypertension
+
+ Total Patients on Ward:                3
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    39
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+STWARD3
+
+ 10        KERR,Emma                                                  X06031010                  22/01/1988           38          F       ELSM                   02/11/26
+
+Nil known
+
+ 11        RENWICK,David                                              X06031027                  09/06/1995           31          M       ELSM                   01/11/26
+           Boots - Bede
+
+ TMR       02/11/26 01:46                        Withdrawal regime checked
+Alcohol dependence
+Liver cirrhosis - Child-Pugh B
+
+ 12        TURNBULL,Ravi                                              X06031034                  25/09/1946           80          M       GUPTR                  30/10/26
+
+ PRC       01/11/26 09:20                        No queries
+Ulcerative colitis
+
+ 17        HEPPLE,Norman                                              X06031041                  04/11/1954           71          M       HUSSM                  28/10/26
+
+ PRC       29/10/26 13:04                        Awaiting endoscopy - NBM
+Crohn's disease on adalimumab injections
+
+ 19        CHOUDHURY,Daniel                                           X06031058                  23/06/2004           22          M       YOUSF                  02/11/26
+
+Crohn's disease on adalimumab injections
+
+ 7         HOGG,Kathleen                                              X06031065                  17/02/1940           86          F       KHANA                  20/10/26
+
+ TMR       23/10/26 14:13                        Withdrawal regime checked
+Ulcerative colitis
+
+ 9         ZAMAN,Colin                                                X06031072                  26/06/1985           41          M       BELLJ                  27/10/26
+
+ TMR       01/11/26 09:05                        Awaiting endoscopy - NBM
+Crohn's disease on adalimumab injections
+
+ Total Patients on Ward:                7
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    40
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+STWARD5
+
+ 10        SURTEES,Aisha                                              X06032010                  01/02/1995           31          F       ELSM                   27/10/26
+           Boots - Bede
+           Restricted Supply Arrangements
+
+ PRI       29/10/26 13:14                        Dialysis days - doses timed after HD
+CKD stage 5 - haemodialysis Mon/Wed/Fri
+
+ 13        ELLIS,Margaret                                             X06032027                  26/11/1938           87          F       OWENG                  31/10/26
+
+Myeloma - on chemotherapy
+
+ 14        KNOX,Mohammed                                              X06032034                  12/10/1961           65          M       FORSJ                  26/10/26
+           Asda Pharmacy - Boldon
+
+ PRI       28/10/26 13:03                        Tacrolimus level requested
+Sickle cell disease
+
+ 18        PATTISON,Alan                                              X06032041                  16/02/1994           32          M       BELLJ                  26/10/26
+           Boots - Bede
+
+ PRC       29/10/26 16:24                        No queries
+Myeloma - on chemotherapy
+
+ 20        ALLAN,David                                                X06032058                  07/07/1955           71          M       VERMA                  26/10/26
+
+Hypertension
+
+ 23        BAXTER,David                                               X06032065                  15/02/2003           23          M       RAOSU                  29/10/26
+
+ Q         02/11/26 05:54                        Dialysis days - doses timed after HD
+Renal transplant 2019
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    41
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+STWARD6
+
+ 1         SWAN,David                                                 X06033010                  10/10/1954           72          M       ZAKIR                  29/10/26
+
+ PRC       01/11/26 15:11                        No queries
+NSTEMI
+T2DM
+
+ 13        HARDY,Margaret                                             X06033027                  09/06/1966           60          F       ZAKIR                  24/10/26
+
+ PRI       28/10/26 11:00                        Warfarin dose query - INR 3.8
+Nil significant
+
+ 19        VEITCH,Olivia                                              X06033034                  25/05/2001           25          F       KHANA                  22/10/26
+           Restricted Supply Arrangements
+
+ TMR       25/10/26 10:18                        Warfarin dose query - INR 3.8
+AF
+Hypothyroid
+
+ 2         ROWELL,John                                                X06033041                  05/04/2002           24          M       YOUSF                  20/10/26
+
+ PRI       26/10/26 14:37
+Mechanical mitral valve - on warfarin
+
+ 21        MILNE,Emma                                                 X06033058                  03/01/1991           35          F       DAVK                   30/10/26
+
+ UQ        01/11/26 14:01                        Heart failure meds titration plan
+AF
+Hypothyroid
+
+ 5         KAUR,Kenneth                                               X06033065                  05/03/2001           25          M       OWENG                  27/10/26
+
+Heart failure - EF 30%
+
+ 7         SWAN,Kathleen                                              X06033072                  17/12/1963           62          F       JONRH                  31/10/26
+
+ PRI       01/11/26 16:43                        Heart failure meds titration plan
+Mechanical mitral valve - on warfarin
+
+ Total Patients on Ward:                7
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    42
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+STWARD7
+
+ 1.4       YOUNG,Ravi                                                 X06034010                  17/10/1986           40          M       LOWEP                  26/10/26
+
+ TMR       31/10/26 12:45                        Insulin doses confirmed with patient
+T2DM - insulin treated
+Retinopathy
+
+ 2.4       GRAHAM,Margaret                                            X06034027                  09/09/1994           32          F       GUPTR                  31/10/26
+           Nomad Patient
+
+ PRC       01/11/26 11:42
+Addison's disease
+
+ 3.4       CHARLTON,Graham                                            X06034034                  02/11/1972           54          M       TAYLM                  27/10/26
+
+T2DM - insulin treated
+Retinopathy
+
+ 4.2       ALLAN,Fatima                                               X06034041                  02/06/1995           31          F       CHAKR                  29/10/26
+           Well Pharmacy
+
+T2DM - insulin treated
+Retinopathy
+
+ Total Patients on Ward:                4
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    43
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+STWARD8
+
+ 10        JAMIESON,Gordon                                            X06035010                  11/04/1937           89          M       YOUSF                  30/10/26
+
+Vascular dementia
+Hypertension
+
+ 12        TAYLOR,Kathleen                                            X06035027                  08/10/1932           94          F       OWENG                  29/10/26
+           Well Pharmacy
+
+ Q         02/11/26 04:37                        Care home MAR chart received
+Parkinson's disease
+
+ 16        IRVING,Margaret                                            X06035034                  06/12/1948           77          F       HUSSM                  27/10/26
+           Restricted Supply Arrangements
+
+Heart failure
+CKD stage 4
+
+ 19        BAXTER,Gillian                                             X06035041                  25/04/1934           92          F       VERMA                  27/10/26
+
+AF on edoxaban
+Osteoporosis
+
+ 20        WALKER,Daniel                                              X06035058                  13/03/1936           90          M       ZAKIR                  30/10/26
+
+Parkinson's disease
+
+ Total Patients on Ward:                5
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    44
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+STSURGIP
+
+ 1.3       BURDON,Arthur                                              X06036010                  22/01/1958           68          M       FAROG                  24/10/26
+
+Hypertension
+T2DM
+
+ 1.4       DUFFY,Mavis                                                X06036027                  16/11/1942           83          F       LOWEP                  16/10/26
+
+Appendicitis - post appendicectomy
+
+ 1.6       BELL,Emma                                                  X06036034                  03/10/1946           80          F       ROYJ                   17/10/26
+
+Gallstones - for lap chole
+
+ 2.5       OLIVER,Susan                                               X06036041                  24/01/1992           34          F       WALMAR                 26/10/26
+
+ UQ        31/10/26 15:58                        Anticoagulation held pre-op - restart date
+Hypertension
+T2DM
+
+ 5.1       BIBI,Thomas                                                X06036058                  15/04/1965           61          M       TAYLM                  26/10/26
+           Restricted Supply Arrangements
+
+ PRI       01/11/26 16:36                        Bowel prep counselling done
+Gallstones - for lap chole
+
+ Total Patients on Ward:                5
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    45
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+Bed       Patient Name                                                Med Rec Num                Birthdate           Age         Sex      Consultant           Admit Date
+STWARD10
+
+ 10        MARSHALL,David                                             X06037010                  27/10/1978           48          M       DAVK                   27/10/26
+           Lloyds - Fulwell
+
+COPD - home oxygen
+
+ 13        ELLIS,David                                                X06037027                  11/08/1981           45          M       BRWN                   26/10/26
+
+ PRI       29/10/26 13:52                        Inhaler technique checked
+Lung cancer - palliative care
+
+ 20        SURTEES,Arthur                                             X06037034                  25/11/1996           29          M       HUSSM                  29/10/26
+
+ PRC       02/11/26 02:17                        Steroid reducing course agreed
+COPD - home oxygen
+
+ 21        REAY,Chloe                                                 X06037041                  04/03/1948           78          F       ADEBA                  28/10/26
+
+COPD - home oxygen
+
+ 7         WOOD,Robert                                                X06037058                  27/12/1953           72          M       DAVK                   30/10/26
+
+ PRC       02/11/26 01:15                        No queries
+Pulmonary fibrosis
+
+ 9         OWENS,Alan                                                 X06037065                  11/08/1965           61          M       YOUSF                  20/10/26
+
+COPD - home oxygen
+
+ Total Patients on Ward:                6
+ Status Key: PRC - Review Complete; PRI - Review Incomplete; Q - Outstanding Queries
+                       UQ - Urgent Queries; TMR - Tech Meds Rec
+
+South Tyneside and Sunderland                                               Pharmacy - Ward List                                         Page:    46
+NHS Foundation Trust                                                                                                                     Date:    02/11/26 07:41
+                                                                                                                                         User:    Test,User
+
+
+ No records found.
+

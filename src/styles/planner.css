@@ -1,0 +1,729 @@
+/* --- Main colour scheme (NHS blue accent, pale blue table headers) --- */
+.wp-root {
+  --hdr: #dce6f1;
+  --accent: #005eb8;
+  --border: #9aa5b1;
+}
+/* --- General page layout, top blue banner, white cards, and buttons --- */
+.wp-root * {
+  box-sizing: border-box;
+}
+.wp-root {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  margin: 0;
+  background: #f2f4f7;
+  color: #212b32;
+}
+.wp-root header {
+  background: var(--accent);
+  color: #fff;
+  padding: 14px 24px;
+}
+.wp-root header h1 {
+  margin: 0;
+  font-size: 20px;
+}
+.wp-root header p {
+  margin: 4px 0 0;
+  opacity: 0.9;
+  font-size: 13px;
+}
+.wp-root main {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 16px 24px 40px;
+}
+.wp-root .card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+.wp-root .drop {
+  border: 2px dashed var(--border);
+  border-radius: 6px;
+  padding: 26px;
+  text-align: center;
+  color: #4c6272;
+  transition: background 0.15s;
+}
+.wp-root .drop.over {
+  background: #e8f1fb;
+  border-color: var(--accent);
+}
+.wp-root .btns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+/* "Copy ward codes / order types" row above the report drop box */
+.wp-root .emr-bar {
+  align-items: center;
+  margin: 0 0 16px;
+}
+/* Step instructions on the Workload table page; report names in green */
+.wp-root p.step {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+.wp-root p.step .rep {
+  color: #007f3b;
+  font-weight: bold;
+}
+.wp-root #emrMsg {
+  font-size: 13px;
+}
+.wp-root .btn {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 4px;
+  border: 1px solid var(--accent);
+  background: #fff;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 14px;
+}
+.wp-root .btn:hover {
+  background: #e8f1fb;
+}
+.wp-root .btn.primary {
+  background: var(--accent);
+  color: #fff;
+}
+.wp-root .btn.primary:hover {
+  background: #004a93;
+}
+.wp-root .btn:disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+.wp-root header nav {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+.wp-root header nav button {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.wp-root header nav button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+.wp-root header nav button[aria-current="page"] {
+  background: #fff;
+  color: var(--accent);
+}
+/* --- Page switching ---
+   All the pages ("Workload table", "Ward directory", "Surgeon
+   mnemonics" and "Directorate settings") live in this one file.
+   These rules hide the pages you aren't currently viewing so only the
+   selected page is shown on screen. */
+.wp-root:not([data-page="planner"]) main > section:not([data-page]),
+.wp-root main > section[data-page]:not(.current) {
+  display: none !important;
+}
+.wp-root main > section[data-page] h2 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+/* --- "Ward directory" and "Critical medicines" editor styles ---
+   Styles the editable tables where staff can add, edit, reorder, or
+   delete wards and medicines. Newly added rows are tinted yellow (.new)
+   and rows with validation problems are tinted red (.bad). */
+.wp-root .ed-bar {
+  align-items: center;
+  margin-bottom: 8px;
+}
+.wp-root .ed-bar input[type="search"] {
+  font: inherit;
+  padding: 6px 8px;
+  min-width: 260px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+.wp-root .ed-msg {
+  font-size: 13px;
+}
+.wp-root .ed-errs ul {
+  margin: 4px 0 8px;
+  padding-left: 20px;
+  font-size: 13px;
+}
+.wp-root .ed-scroll {
+  max-height: calc(100vh - 300px);
+  min-height: 200px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+.wp-root table.ed {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  font-size: 13px;
+}
+.wp-root table.ed thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--hdr);
+  text-align: left;
+  padding: 5px 6px;
+  border-bottom: 1px solid #ccc;
+}
+/* Click-to-sort column headings (Surgeon mnemonics) */
+.wp-root table.ed thead th.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+.wp-root table.ed thead th.sortable:hover {
+  text-decoration: underline;
+}
+.wp-root table.ed thead th.sortable .arrow {
+  color: #4c6272;
+  font-size: 11px;
+  margin-left: 4px;
+}
+.wp-root table.ed td {
+  border-bottom: 1px solid #e3e6ea;
+  padding: 2px 4px;
+  vertical-align: top;
+}
+.wp-root table.ed td.n {
+  padding-top: 6px;
+}
+/* Critical medicines: most of the width goes to the aliases */
+.wp-root table.ed th.c-name {
+  width: 16%;
+}
+.wp-root table.ed th.c-aliases {
+  width: 44%;
+}
+/* Surgeon mnemonics: name, specialty and mnemonic columns */
+.wp-root #surgEdit th.c-name,
+.wp-root #surgEdit th.c-specialty {
+  width: 40%;
+}
+/* Wrapping boxes look like the single-line ones; the hidden copy that
+   sizes them needs the same padding and border */
+.wp-root table.ed .grow > textarea,
+.wp-root table.ed .grow::after {
+  padding: 4px 6px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  line-height: 1.35;
+}
+.wp-root table.ed .grow > textarea:hover {
+  border-color: #ccc;
+}
+.wp-root table.ed td.n {
+  color: #4c6272;
+  text-align: right;
+  width: 1%;
+}
+.wp-root table.ed td.act {
+  white-space: nowrap;
+  width: 1%;
+}
+/* Tick boxes (Ward directory: Surgical ward) */
+.wp-root table.ed th.c-surgical {
+  width: 1%;
+  text-align: center;
+}
+.wp-root table.ed td.chk {
+  text-align: center;
+  vertical-align: middle;
+}
+.wp-root table.ed td.chk input {
+  width: auto;
+  margin: 0;
+}
+.wp-root table.ed input {
+  width: 100%;
+  font: inherit;
+  padding: 4px 6px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  background: transparent;
+}
+.wp-root table.ed input:hover {
+  border-color: #ccc;
+}
+.wp-root table.ed input:focus {
+  outline: 2px solid var(--accent);
+  background: #fff;
+}
+
+.wp-root table.ed .link {
+  font: inherit;
+  font-size: 12px;
+  border: none;
+  background: none;
+  color: var(--accent);
+  cursor: pointer;
+  padding: 2px 0;
+}
+.wp-root table.ed .link:hover {
+  text-decoration: underline;
+}
+.wp-root table.ed tr.bad td {
+  background: #fde8e6;
+}
+.wp-root table.ed tr.new td {
+  background: #fff7d6;
+}
+.wp-root table.ed .icon {
+  font: inherit;
+  border: 1px solid transparent;
+  background: none;
+  cursor: pointer;
+  padding: 2px 7px;
+  border-radius: 3px;
+  color: #4c6272;
+}
+.wp-root table.ed .icon:hover {
+  border-color: var(--border);
+  color: #212b32;
+}
+.wp-root table.ed .icon.del:hover {
+  color: #d5281b;
+  border-color: #d5281b;
+}
+.wp-root table.ed .icon:disabled {
+  visibility: hidden;
+}
+/* Yellow dot on the navigation tab when an editor has unsaved changes */
+.wp-root header nav button.unsaved::after {
+  content: " \2022";
+  color: #ffb81c;
+}
+/* --- Status messages, toolbar controls, and column chooser pop-up ---
+   Green (.ok), amber (.warn), and red (.err) colours for feedback messages,
+   plus the pop-up dialog box used to tick/untick which columns to show. */
+.wp-root #status {
+  margin-top: 12px;
+  font-size: 13px;
+}
+.wp-root #status ul {
+  margin: 4px 0;
+  padding-left: 20px;
+}
+.wp-root #logs > summary,
+.wp-root #errors > summary {
+  font-size: 14px;
+}
+.wp-root #errors {
+  margin-bottom: 6px;
+}
+.wp-root #errors > summary {
+  font-weight: bold;
+}
+.wp-root #errors .logs-body {
+  padding-left: 20px;
+}
+.wp-root #logs > summary span {
+  font-weight: bold;
+}
+.wp-root .logs-body {
+  margin: 6px 0 0 18px;
+}
+.wp-root .ok {
+  color: #007f3b;
+}
+.wp-root .warn {
+  color: #b35900;
+}
+.wp-root .err {
+  color: #d5281b;
+}
+.wp-root #controls {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.wp-root #controls[hidden] {
+  display: none;
+}
+.wp-root #controls select {
+  font-size: 14px;
+  padding: 4px;
+}
+.wp-root #copyMsg {
+  font-size: 13px;
+}
+.wp-root #dsetStaffDialog {
+  border: none;
+  border-radius: 6px;
+  padding: 20px;
+  width: min(820px, 94vw);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+.wp-root #dsetStaffDialog::backdrop {
+  background: rgba(0, 0, 0, 0.35);
+}
+.wp-root #dsetStaffDialog h3 {
+  margin: 0 0 4px;
+}
+.wp-root #dsetStaffDialog .staff-opts {
+  gap: 16px;
+}
+.wp-root #dsetStaffDialog .staff-scroll {
+  max-height: 40vh;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+.wp-root #staffCells td.pos {
+  color: #4c6272;
+  white-space: nowrap;
+  padding-top: 6px;
+}
+.wp-root #staffCells td.blank {
+  background: #808080;
+  color: #fff;
+  padding-top: 6px;
+}
+.wp-root #staffPreview {
+  overflow: auto;
+  margin: 4px 0 12px;
+}
+.wp-root #colDialog,
+.wp-root #dsetColDialog {
+  border: none;
+  border-radius: 6px;
+  padding: 20px;
+  width: min(560px, 92vw);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+.wp-root #colDialog::backdrop,
+.wp-root #dsetColDialog::backdrop {
+  background: rgba(0, 0, 0, 0.35);
+}
+.wp-root #colDialog h3,
+.wp-root #dsetColDialog h3 {
+  margin: 0 0 4px;
+}
+.wp-root #colList fieldset,
+.wp-root #dsetColList fieldset {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin: 0 0 10px;
+  padding: 6px 10px;
+}
+.wp-root #colList legend,
+.wp-root #dsetColList legend {
+  font-weight: bold;
+  font-size: 13px;
+}
+.wp-root #colList label,
+.wp-root #dsetColList label {
+  display: inline-block;
+  margin: 3px 16px 3px 0;
+  white-space: nowrap;
+}
+/* Directorate settings: the default row's name, and the columns button */
+.wp-root table.ed td.fixed {
+  padding-top: 6px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+.wp-root table.ed td.cols {
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.wp-root #dsetEdit tbody tr {
+  cursor: pointer;
+}
+.wp-root #dsetEdit tbody tr:hover td {
+  background: #f0f4f5;
+}
+.wp-root #dsetEdit td {
+  padding-top: 6px;
+  vertical-align: top;
+}
+.wp-root #dsetEdit td.name {
+  font-weight: bold;
+}
+.wp-root #dsetEdit td.inherit {
+  color: #768692;
+}
+/* Directorate settings pop-ups: a directorate's settings, and the check
+   before saving */
+.wp-root #dsetEditDialog,
+.wp-root #dsetSaveDialog {
+  border: none;
+  border-radius: 6px;
+  padding: 20px;
+  width: min(900px, 94vw);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+.wp-root #dsetEditDialog::backdrop,
+.wp-root #dsetSaveDialog::backdrop {
+  background: rgba(0, 0, 0, 0.35);
+}
+.wp-root #dsetEditDialog h3,
+.wp-root #dsetSaveDialog h3 {
+  margin: 0 0 4px;
+}
+.wp-root .dset-ed-name {
+  display: block;
+  margin: 0 0 10px;
+}
+.wp-root .dset-ed-name[hidden] {
+  display: none;
+}
+.wp-root #dsetEdKinds fieldset {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin: 0 0 10px;
+  padding: 6px 10px;
+}
+.wp-root #dsetEdKinds legend {
+  font-weight: bold;
+  font-size: 13px;
+}
+.wp-root #dsetEdKinds .tip {
+  margin: 0 0 4px;
+  font-size: 13px;
+  color: #4c6272;
+}
+.wp-root #dsetEdKinds .cut-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  align-items: center;
+  margin: 6px 0 0;
+}
+.wp-root #dsetEdKinds .cut-opts input[type="number"] {
+  width: 5.5em;
+}
+.wp-root #dsetEdKinds .cut-inherit {
+  color: #4c6272;
+}
+.wp-root .dset-ed-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 0 0 10px;
+}
+.wp-root #dsetEdPreview {
+  overflow: auto;
+  margin: 4px 0 12px;
+}
+.wp-root table.dset-preview {
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.wp-root table.dset-preview th {
+  border: 1px solid #000;
+  padding: 2px 6px;
+  background: #e8edee;
+  text-align: center;
+}
+.wp-root #dsetSaveList {
+  max-height: 55vh;
+  overflow: auto;
+  margin: 0 0 12px;
+}
+.wp-root #dsetSaveList h4 {
+  margin: 10px 0 2px;
+}
+.wp-root #dsetSaveList ul {
+  margin: 0;
+  padding-left: 20px;
+}
+/* --- Main workload summary table styles ---
+   Keeps the workload and staffing tables inside the white card: text wraps
+   (with hyphenation) as the window narrows, and only in a very narrow
+   window does the card scroll sideways. */
+.wp-root #tableWrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.wp-root table.wl {
+  border-collapse: collapse;
+  margin-bottom: 14px;
+  max-width: 100%;
+}
+/* Full width only when there are pharmacist/comment columns to give the space to */
+.wp-root table.wl.main.full {
+  width: 100%;
+}
+.wp-root table.wl th,
+.wp-root table.wl td {
+  border: 1px solid #000;
+  padding: 2px 4px;
+  font-size: 13px;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+.wp-root table.wl td.txt {
+  overflow-wrap: anywhere;
+  min-width: 64px;
+}
+@media (max-width: 1150px) {
+  .wp-root table.wl th,
+  .wp-root table.wl td {
+    font-size: 11px;
+    padding: 1px 3px;
+  }
+  .wp-root table.wl.main td.edit.pharm {
+    min-width: 80px;
+  }
+  .wp-root table.wl.main td.edit.comment {
+    min-width: 110px;
+  }
+}
+/* Count columns shrink to their content so the pharmacist and comment
+   columns get the spare width */
+.wp-root table.wl.main.full td.num {
+  width: 1%;
+}
+@media (min-width: 1150px) {
+  .wp-root table.wl.main td.txt {
+    min-width: 90px;
+  }
+}
+.wp-root table.wl.main td.pharm {
+  width: 14%;
+  min-width: 110px;
+}
+.wp-root table.wl.main td.comment {
+  width: 24%;
+  min-width: 160px;
+}
+/* --- Auto-growing text boxes (.grow) ---
+   Standard web text boxes don't automatically expand as you type. This
+   places an invisible copy of the typed text behind the text box so the
+   table cell stretches taller and wider automatically to fit everything. */
+.wp-root .grow {
+  display: grid;
+}
+.wp-root .grow::after {
+  content: attr(data-val) " ";
+  visibility: hidden;
+  white-space: pre-wrap;
+}
+.wp-root .grow > textarea,
+.wp-root .grow::after {
+  grid-area: 1 / 1;
+  font: inherit;
+  padding: 2px 0;
+  margin: 0;
+  border: none;
+  overflow-wrap: anywhere;
+  line-height: 1.3;
+}
+.wp-root .grow > textarea {
+  width: 100%;
+  min-width: 0;
+  resize: none;
+  overflow: hidden;
+  background: transparent;
+  text-align: inherit;
+}
+.wp-root .grow > textarea:focus {
+  outline: 2px solid var(--accent);
+  background: #fff;
+}
+.wp-root table.wl.general th {
+  text-align: left;
+}
+.wp-root table.wl.staff td.edit.wide {
+  min-width: 120px;
+}
+.wp-root table.wl.staff.general td.edit.wide {
+  min-width: 200px;
+}
+.wp-root table.wl th {
+  background: var(--hdr);
+}
+.wp-root table.wl td.num {
+  text-align: center;
+}
+.wp-root table.wl td.grey {
+  background: #808080;
+}
+.wp-root table.wl td.closed {
+  text-align: center;
+  color: #d5281b;
+}
+.wp-root table.wl input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font: inherit;
+  padding: 2px 0;
+}
+.wp-root table.wl input:focus {
+  outline: 2px solid var(--accent);
+  background: #fff;
+}
+.wp-root table.wl input {
+  min-width: 0;
+}
+.wp-root table.wl td.num input {
+  text-align: center;
+}
+.wp-root table.wl td.edit {
+  min-width: 40px;
+}
+.wp-root table.wl td.edit.wide {
+  min-width: 70px;
+}
+.wp-root .legend {
+  font-size: 12px;
+  color: #4c6272;
+}
+.wp-root details.key {
+  margin-top: 6px;
+}
+.wp-root details.key > summary {
+  font-size: 12px;
+}
+.wp-root details summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+.wp-root .btn.small {
+  padding: 2px 10px;
+  font-size: 12px;
+}
+/* --- Power Apps code component additions --- */
+/* The planner fills the control and scrolls inside it */
+.wp-root.wp-live {
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+/* Result of saving or clearing the shared reports */
+.wp-root .share-msg {
+  margin-top: 10px;
+  font-size: 13px;
+}
+.wp-root .share-msg:empty {
+  display: none;
+}
+/* In-page confirm box (Teams can block the browser's confirm()) */
+.wp-root .ask-dialog {
+  border: none;
+  border-radius: 6px;
+  padding: 20px;
+  width: min(460px, 92vw);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+.wp-root .ask-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.35);
+}
+.wp-root .ask-dialog p {
+  margin: 0 0 8px;
+}

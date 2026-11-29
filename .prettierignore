@@ -1,0 +1,12 @@
+node_modules
+package-lock.json
+tests/golden
+tests/private
+tests/fixtures/lists
+lib
+data
+docs
+dist
+pcf
+src/hosts/pcf/defaults.generated.ts
+src/hosts/browser/page.html
