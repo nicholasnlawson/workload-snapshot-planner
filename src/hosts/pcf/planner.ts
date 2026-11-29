@@ -198,15 +198,30 @@ export function mountPcfPlanner(
   // Starts with the built-in lists and no reports; the host app then
   // passes in the shared lists and reports from SharePoint.
   setSharedConfig("");
+  // Asks the host app to load the shared reports and lists, as the start
+  // screen's OnVisible doesn't always run Select(btnLoad) when the app opens
+  // (e.g. in Teams). The app's OnChange has no branch for "load", so it only
+  // runs Select(btnLoad). Asked again a few times until the reports arrive
+  // (an empty list of reports arrives as "[]").
+  let reportsReceived = false;
+  const loadTimers = [0, 3000, 10000, 30000].map((ms) =>
+    setTimeout(() => {
+      if (!reportsReceived) requestSave({ op: "load" });
+    }, ms),
+  );
 
   return {
     setReports(json) {
+      if (String(json || "").trim()) reportsReceived = true;
       const { snaps, problems } = readSharedSnapshots(json);
       planner.setSharedSnapshots(snaps, problems);
     },
     setConfig: setSharedConfig,
     setSaveStatus,
     setUser: (name) => (userName = String(name || "")),
-    destroy: () => planner.destroy(),
+    destroy: () => {
+      loadTimers.forEach(clearTimeout);
+      planner.destroy();
+    },
   };
 }

@@ -148,11 +148,7 @@ results** to **No**.
 
 ## 3. Import the code component
 
-1. An admin must allow code components once per environment: Power Platform
-   admin centre → Environments → *your environment* → **Settings** →
-   **Product** → **Features** → turn on **Allow publishing of canvas apps with
-   code components** (already on if the GNCR Processor works there).
-2. make.powerapps.com → *same environment* → **Solutions** → **Import solution**
+ make.powerapps.com → *same environment* → **Solutions** → **Import solution**
    → choose `WorkloadSnapshotSolution.zip` → **Import**.
 
 ## 4. Create the flows that permanently delete snapshots
@@ -167,67 +163,151 @@ snapshots itself. Only standard connectors are used.
 Both flows only ever read the items' ID numbers, never the snapshots, so
 nothing about patients is kept in the flows' run history.
 
-**Flow 1 – WSPExpireSnapshots** (deletes each snapshot 12 hours after upload,
-even when nobody opens the app)
+### How to build a flow in Power Automate (read this first)
 
-1. make.powerautomate.com → *same environment* → **Create** → **Scheduled
-   cloud flow**. Name `WSPExpireSnapshots`, repeat every **15 minutes**.
-2. **SharePoint – Send an HTTP request to SharePoint**, renamed
-   `Get snapshot IDs`:
+If you haven't built a flow before, these are the techniques both flows use:
+
+- **Where**: go to make.powerautomate.com and check the environment name in the
+  top right matches the one you imported the solution into (top right in
+  make.powerapps.com). If it doesn't, click it and switch.
+- **Adding a step**: in the designer, click **+ New step** (classic designer) or
+  the **+** on the arrow below a step (new designer), search for the action
+  (e.g. `SharePoint HTTP` to find *Send an HTTP request to SharePoint*), and
+  click it. The first time you use a SharePoint action you'll be asked to sign
+  in to create a connection.
+- **Renaming a step**: click the step's `...` menu → **Rename**. Renaming
+  matters: expressions such as `body('Get_snapshot_IDs')` use the step's name
+  with spaces changed to underscores, so if you don't rename, or rename to
+  something different, the expressions below won't work.
+- **Site Address**: pick the team's SharePoint site from the dropdown. If it
+  isn't listed, choose **Enter custom value** and paste the site's address
+  (the address you see in the browser when you open the site, up to but not
+  including `/Shared Documents` or anything after it).
+- **Text with `@{...}` in it (expressions)**: anything starting with `@{` is a
+  calculated *expression*, not literal text. In the classic designer, click in
+  the box, then in the pop-up choose the **Expression** tab, paste the
+  expression **without** the `@{` and `}` and click **OK/Update**. In the new
+  designer, click in the box, click the **fx** (lightning/flash) icon, paste
+  the expression without `@{` `}` and click **Add**. Text typed straight into
+  the box stays literal — make sure the `@{...}` parts end up as blue/purple
+  tokens, not plain text. Where the Uri has literal text mixed with an
+  expression (the `$filter` and `DELETE` Uris below), type the literal parts
+  and insert the expression where it appears.
+- **Dynamic content**: simple values like `Status code` can be picked from the
+  **dynamic content** / lightning-bolt panel instead of being typed as
+  expressions — pick the one belonging to the right step (e.g. the DELETE
+  action, not the GET).
+- **Configure run after**: click a step's `...` menu → **Configure run after**
+  to control when it runs if the previous step fails. This is how the flows
+  carry on past expected errors.
+- **Testing**: after saving, use **Test** (top right) → **Manually** → **Run
+  flow** for the instant flow, or just wait for the scheduled one (or run it
+  from the flow's page with **Run**). Open the run to see each step's inputs
+  and outputs — the GET step's output should show `value` with the IDs.
+
+> The expressions below are written for the **classic designer** names
+> (`Apply_to_each`). The new designer calls the loop `For_each` — use the
+> variant shown in brackets instead.
+
+### Flow 1 – WSPExpireSnapshots
+
+Deletes each snapshot 12 hours after upload, even when nobody opens the app.
+
+1. make.powerautomate.com → **Create** (left-hand bar) → **Scheduled cloud
+   flow**. In the dialog: name it `WSPExpireSnapshots`, set **Repeat every**
+   to **15 minutes** (15 / Minute), click **Create**. The flow opens with the
+   *Recurrence* trigger already in place.
+2. Click **+ New step** / **+** below the trigger and add **SharePoint – Send
+   an HTTP request to SharePoint**. Rename it to `Get snapshot IDs` and set:
    - Site Address: the team's site
    - Method: `GET`
-   - Uri:
-     `_api/web/lists/getbytitle('WorkloadSnapshots')/items?$select=Id&$top=5000&$filter=Created lt datetime'@{formatDateTime(addHours(utcNow(), -12), 'yyyy-MM-ddTHH:mm:ssZ')}'`
-   - Headers: `Accept` = `application/json;odata=nometadata`
-3. **Apply to each** (**For each** in the new designer), input
-   `@{body('Get_snapshot_IDs')?['value']}`, containing **SharePoint – Send an
+   - Uri: type
+     `_api/web/lists/getbytitle('WorkloadSnapshots')/items?$select=Id&$top=5000&$filter=Created lt datetime'`
+     then insert the expression `formatDateTime(addHours(utcNow(), -12), 'yyyy-MM-ddTHH:mm:ssZ')`
+     then type the closing `'`. (The whole thing reads:
+     `_api/web/lists/getbytitle('WorkloadSnapshots')/items?$select=Id&$top=5000&$filter=Created lt datetime'@{formatDateTime(addHours(utcNow(), -12), 'yyyy-MM-ddTHH:mm:ssZ')}'`)
+   - Headers: click the headers box / **Show advanced options**, add one entry
+     with key `Accept` and value `application/json;odata=nometadata`
+3. Add an **Apply to each** control (search `apply to each`; called **For
+   each** in the new designer). In its *Select an output from previous steps*
+   box, insert the expression `body('Get_snapshot_IDs')?['value']`.
+4. Click **Add an action** **inside the loop** and add **SharePoint – Send an
    HTTP request to SharePoint**:
    - Site Address: the team's site
    - Method: `DELETE`
-   - Uri: `_api/web/lists/getbytitle('WorkloadSnapshots')/items(@{items('Apply_to_each')?['Id']})`
-     (`items('For_each')` in the new designer)
-   - Headers: `IF-MATCH` = `*`
-4. **Save**.
+   - Uri: type
+     `_api/web/lists/getbytitle('WorkloadSnapshots')/items(`
+     then insert the expression `items('Apply_to_each')?['Id']`
+     (use `items('For_each')` in the new designer), then type the closing
+     `)`. Reading `Id` with `?` means a missing value deletes nothing rather
+     than erroring.
+   - Headers: key `IF-MATCH`, value `*` (required by SharePoint for DELETE)
+5. **Save**. It now runs every 15 minutes; nothing else is needed. You can
+   watch a run from the flow's page to confirm the GET finds IDs and the
+   DELETEs succeed.
 
-**Flow 2 – WSPDeleteSnapshots** (the planner's **Clear reports (for
-everyone)** button)
+### Flow 2 – WSPDeleteSnapshots
 
-1. **Create** → **Instant cloud flow** → trigger **When Power Apps calls a flow
-   (V2)**, no inputs. Name `WSPDeleteSnapshots`.
-2. **Initialize variable**:
+Runs when the planner's **Clear reports (for everyone)** button is pressed.
+
+1. **Create** → **Instant cloud flow**. In the dialog: name it
+   `WSPDeleteSnapshots`, under *Choose how to trigger this flow* tick **When
+   Power Apps calls a flow (V2)** (search `power apps` if it's not shown),
+   click **Create**. No inputs are needed on the trigger.
+2. Add **Initialize variable** (search `initialize variable`):
    - Name: `Failures`
    - Type: `Array`
-   - Value: `[]`
-3. **SharePoint – Send an HTTP request to SharePoint**, renamed `Get snapshot IDs`
-   (same as Flow 1, but without the `$filter` so it gets every snapshot):
+   - Value: leave empty (an empty array)
+3. Add **SharePoint – Send an HTTP request to SharePoint** and rename it
+   `Get snapshot IDs` (same as Flow 1 but without the `$filter`, so it gets
+   every snapshot):
    - Site Address: the team's site
    - Method: `GET`
    - Uri: `_api/web/lists/getbytitle('WorkloadSnapshots')/items?$select=Id&$top=5000`
    - Headers: `Accept` = `application/json;odata=nometadata`
-4. **Apply to each** (**For each** in the new designer), input
-   `@{body('Get_snapshot_IDs')?['value']}`:
-   - **SharePoint – Send an HTTP request to SharePoint**:
-     - Site Address: the team's site
-     - Method: `DELETE`
-     - Uri: `_api/web/lists/getbytitle('WorkloadSnapshots')/items(@{items('Apply_to_each')?['Id']})`
-       (`items('For_each')` in the new designer)
-     - Headers: `IF-MATCH` = `*`
-   - **Condition** — click `...` → **Configure run after** → tick **has failed**
-     only (this ignores `404` errors if an item was already deleted by
-     `WSPExpireSnapshots` or another user):
-     - `Status code` (from the `DELETE` action) **is not equal to** `404`
-     - **If yes**: **Append to array variable** → Name: `Failures`, Value:
-       `Status code` (from the `DELETE` action)
-5. After the loop, add **Condition 1** — click `...` → **Configure run after** →
-   tick both **is successful** and **has failed**:
-   - `@{length(variables('Failures'))}` **is greater than** `0`
-   - **If yes**: **Terminate** → Status: `Failed`, Message:
-     `One or more snapshots failed to delete`
-6. After `Condition 1`: **Respond to a Power App or flow**, with a **Number**
-   output `DELETED` = `@{length(body('Get_snapshot_IDs')?['value'])}`. This makes
-   the app wait until the deletion has finished. If any non-404 deletion fails,
-   the flow terminates as failed and the app shows an error.
-7. **Save**.
+4. Add an **Apply to each** / **For each** with input
+   `body('Get_snapshot_IDs')?['value']` (as an expression). Inside the loop,
+   add these two actions in order:
+   1. **SharePoint – Send an HTTP request to SharePoint**:
+      - Site Address: the team's site
+      - Method: `DELETE`
+      - Uri: `_api/web/lists/getbytitle('WorkloadSnapshots')/items(` +
+        expression `items('Apply_to_each')?['Id']`
+        (`items('For_each')` in the new designer) + `)`
+      - Headers: `IF-MATCH` = `*`
+   2. A **Condition** control (search `condition`). Before setting it up,
+      click its `...` → **Configure run after** and **untick everything except
+      "has failed"**, then **Done**. This makes the condition run only when
+      the DELETE fails — a `404` is expected when the item was already
+      deleted by WSPExpireSnapshots or another user, so only other failures
+      count. In the condition:
+      - Left box: pick **Status code** *of the DELETE action* from dynamic
+        content (be careful not to pick the GET's)
+      - Operator: **is not equal to**
+      - Right box: `404`
+      - In the **If yes** branch, add **Append to array variable**:
+        Name `Failures`, Value: the DELETE's **Status code** from dynamic
+        content. (The **If no** branch stays empty.)
+5. Below the loop, add a second **Condition**. Click its `...` → **Configure
+   run after** and tick **both "is successful" and "has failed"** — it must
+   run whether or not the loop above ended in failure. In the condition:
+   - Left box: expression `length(variables('Failures'))`
+   - Operator: **is greater than**
+   - Right box: `0`
+   - In the **If yes** branch, add **Terminate** (search `terminate`):
+     Status `Failed`, Message `One or more snapshots failed to delete`.
+     (The **If no** branch stays empty.)
+6. Below that condition, add **Respond to a Power App or flow** (search
+   `respond`). Click **Add an output** → **Number**, name it `DELETED`, and
+   set its value to the expression
+   `length(body('Get_snapshot_IDs')?['value'])`. This makes the app wait
+   until the deletion has finished. If any non-404 deletion fails, the flow
+   terminates as failed before reaching this step, and the app shows an
+   error.
+7. **Save**, then test it: **Test** → **Manually** → **Run flow**. It should
+   finish green even when there is nothing to delete (the loop just does
+   nothing). If you build this flow **before** building the canvas app, step
+   5's Power Automate pane will find it when you build the app.
 
 Never delete snapshots with `Remove` / `RemoveIf` in the app.
 
@@ -374,6 +454,11 @@ If(
 ```
 
 Messages that start with "Error" are shown in red in the planner.
+
+When it opens, the planner also sends `{"op": "load"}` (repeated a few times
+until the reports arrive), because `Screen1.OnVisible` doesn't always run
+`Select(btnLoad)` when the app starts (e.g. in Teams). No `Switch` branch is
+needed for it: the `Select(btnLoad)` at the end does the loading.
 
 8. **Save** and **Publish**. **Share** the app with the team's Microsoft 365
    group (the same people who can see the channel's SharePoint site). When

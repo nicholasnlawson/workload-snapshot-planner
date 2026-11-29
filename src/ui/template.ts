@@ -289,8 +289,6 @@ export const buildTemplate = (t: TemplateText): string => `<header>
         class="rep"
         >&lsquo;Pharmacy Wardlist&rsquo;</span
       >
-      plus optionally
-      <span class="rep">&lsquo;Pharmacy Wardlist with History&rsquo;</span>
       and <span class="rep">&lsquo;Unreviewed med list2&rsquo;</span>). Use
       <b>'Copy order types'</b> to copy a list of orders for the Unreviewed
       meds list. Save reports as a PDF to be uploaded below.

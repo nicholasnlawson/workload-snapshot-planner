@@ -215,7 +215,7 @@ function unusedReports(s: State): string[] {
     if (!stale.length) continue;
     const run = (map.get(stale[0]) as { reportDate?: Date | null }).reportDate;
     out.push(
-      `"${f.name}" (${f.kind}, run ${fmtDateTime(run)}) wasn't used for ${stale.length} of its ${f.wards.length} ward${f.wards.length === 1 ? "" : "s"}: it wasn't run within 1 hr of their ward list. Upload a ward list and ${f.kind} run at about the same time.`,
+      `"${f.name}" (${f.kind}, run ${fmtDateTime(run)}) wasn't used for ${stale.length} of its ${f.wards.length} ward${f.wards.length === 1 ? "" : "s"}: it wasn't run within 1 hr of their ward list. ${f.kind === "review list" ? "Upload a ward list and review list run at about the same time." : "Their ward list was used on its own."}`,
     );
   }
   for (const f of s.files)
