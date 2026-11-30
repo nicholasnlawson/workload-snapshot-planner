@@ -539,7 +539,8 @@ export function setupEditors(d: EditorDeps) {
   // --- A directorate's settings (the directorate pop-up) ---
   // Works on a copy of the row: each kind of column either uses the
   // Default row's cut-offs (the built-in ones for the Default row) or has
-  // its own number of cut-offs, unit, style and values. The preview shows
+  // its own number of cut-offs (none: no time columns), unit, style and
+  // values. The preview shows
   // the workload table headings they give. Done checks them and puts the
   // copy back in the page (not saved until Save).
   const edDialog = $<HTMLDialogElement>("dsetEditDialog");
@@ -615,14 +616,17 @@ export function setupEditors(d: EditorDeps) {
       if (!own)
         return `<fieldset data-k="${k}">${head} <span class="cut-inherit">(${esc(cutoffSummary(k, inherited(k)))})</span></fieldset>`;
       const vals = typed[k] ?? [];
-      return `<fieldset data-k="${k}">${head}<div class="cut-opts"><label>Number of cut-offs: ${opts(
-        Array.from({ length: MAX_CUTOFFS }, (_, j): [string, string] => [
-          String(j + 1),
-          String(j + 1),
+      const count = `<label>Number of cut-offs: ${opts(
+        Array.from({ length: MAX_CUTOFFS + 1 }, (_, j): [string, string] => [
+          String(j),
+          j ? String(j) : "None",
         ]),
         String(vals.length),
         "n",
-      )}</label><label>Unit: ${opts(
+      )}</label>`;
+      if (!vals.length)
+        return `<fieldset data-k="${k}">${head}<div class="cut-opts">${count}<span class="cut-inherit">No time columns</span></div><div class="err"></div></fieldset>`;
+      return `<fieldset data-k="${k}">${head}<div class="cut-opts">${count}<label>Unit: ${opts(
         CUTOFF_UNITS.map((u): [string, string] => [u, u]),
         own.unit,
         "unit",

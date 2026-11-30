@@ -9,7 +9,9 @@
 //   also includes <18 hrs).
 // - Patients with each recognised status: UQ (Urgent Queries),
 //   Q (Outstanding Queries), PRI (Review Incomplete, plus how many are
-//   >24 hrs old), TMR (Tech Meds Rec), and PRC (Review Complete).
+//   >24 hrs old), TMR (Tech Meds Rec), and PRC (Review Complete). UQ, Q
+//   and TMR can also be split by the age of the status (no cut-offs by
+//   default).
 // - Patients whose status has not been updated for >1 week ("notRv").
 // - Unreviewed prescription items from the Review List ("unrev"), plus
 //   how many were prescribed >48 hrs and >7 days before the report ran.
@@ -29,6 +31,7 @@ import { fresh } from "./reports";
 import {
   BUILTIN_CUTOFFS,
   columnDefaultsFor,
+  CUTOFF_KINDS,
   cutoffHrs,
   cutoffRanges,
   DEFAULT_DIRECTORATE,
@@ -70,7 +73,10 @@ export const hxBandKey = (h: number): string => `hx${h}`;
 // for the first ones (whatever their cut-off is, so "Columns..." choices
 // carry over), then the kind and its number
 const AGE_KEYS: Record<Exclude<CutoffKind, "hx">, string[]> = {
+  uq: [],
+  q: [],
   pri: ["pri24"],
+  tmr: [],
   notRv: ["notRv"],
   unrev: ["unrev48", "unrev7"],
 };
@@ -125,16 +131,28 @@ export function statCols(c: Cutoffs = BUILTIN_CUTOFFS): StatCol[] {
     { key: "hx", label: "Total", text: "Hx", group: H, zero: true },
     ...cols("hx", H, (r, w) => `${r}<br>${w}`, "Hx"),
     status("UQ"),
+    ...cols("uq", R, (r, w) => `UQ<br>${r} ${w}`, "UQ"),
     status("Q"),
+    ...cols("q", R, (r, w) => `Q<br>${r} ${w}`, "Q"),
     status("PRI"),
     ...cols("pri", R, (r, w) => `PRI<br>${r} ${w}`, "PRI"),
     status("TMR"),
+    ...cols("tmr", R, (r, w) => `TMR<br>${r} ${w}`, "TMR"),
     status("PRC"),
     ...cols("notRv", R, (r, w) => `Not r/v<br>${r} ${w}`, "Not r/v"),
     { key: "unrev", label: "Total", text: "Unreviewed", group: U, rev: true },
     ...cols("unrev", U, (r, w) => `${r}<br>${w}`, "Unreviewed", true),
   ];
 }
+
+// Statuses with time columns of their own (by the age of the status; PRC
+// has none, as its initial review is done)
+const STATUS_KINDS: Record<string, CutoffKind | undefined> = {
+  UQ: "uq",
+  Q: "q",
+  PRI: "pri",
+  TMR: "tmr",
+};
 
 export interface WardStats {
   pts: number;
@@ -159,7 +177,9 @@ export function wardStats(
     pts: w.patients.length,
     hx: 0,
     ...Object.fromEntries(
-      (["hx", "pri", "notRv"] as const).flatMap(keys).map((k) => [k, 0]),
+      CUTOFF_KINDS.filter((k) => k !== "unrev")
+        .flatMap(keys)
+        .map((k) => [k, 0]),
     ),
     unknown: [],
     noAdmit: [],
@@ -178,7 +198,8 @@ export function wardStats(
     const status = p.status as NonNullable<Patient["status"]>;
     st[code]++;
     const age = ms(w.reportDate) - ms(status.date);
-    if (code === "PRI") count("pri", age);
+    const kind = STATUS_KINDS[code];
+    if (kind) count(kind, age);
     if (w.reportDate) count("notRv", age);
   }
   const out = st as unknown as WardStats & Record<string, number>;

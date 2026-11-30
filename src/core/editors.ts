@@ -86,16 +86,20 @@ export const ED: Record<ListKind, EditorConfig> = {
     page: "settings",
     fields: [
       ["directorate", "Directorate"],
-      ["hx", CUTOFF_NAMES.hx, "cut"],
-      ["pri", CUTOFF_NAMES.pri, "cut"],
-      ["notRv", CUTOFF_NAMES.notRv, "cut"],
-      ["unrev", CUTOFF_NAMES.unrev, "cut"],
+      ...CUTOFF_KINDS.map((k): [string, string, "cut"] => [
+        k,
+        CUTOFF_NAMES[k],
+        "cut",
+      ]),
       ["columns", "Default columns", "cols"],
       ["staff", "Staffing table", "staff"],
     ],
     tips: {
       hx: "Patients needing a history: the time since admission at which each Hx column starts",
+      uq: "Patients with status UQ, by how long ago the status was last updated (no time columns unless cut-offs are given)",
+      q: "Patients with status Q, by how long ago the status was last updated (no time columns unless cut-offs are given)",
       pri: "Patients with status PRI, by how long ago the status was last updated (PRI >24 hrs column)",
+      tmr: "Patients with status TMR, by how long ago the status was last updated (no time columns unless cut-offs are given)",
       notRv:
         "Patients by how long ago their status was last reviewed (Not r/v >1 week column)",
       unrev:
@@ -132,9 +136,11 @@ export const draftCutoffs = (
 ): Cutoffs => mergedCutoffs(ownCutoffs(row), ownCutoffs(defaultRow));
 
 // A kind's cut-offs in words with their style, e.g. "18-24 hrs, 24-48 hrs,
-// >48 hrs (bands)"
+// >48 hrs (bands)", or "no cut-offs"
 export const cutoffSummary = (kind: CutoffKind, set: CutoffSet): string =>
-  `${describeCutoffs(kind, set)} (${set.style === "bands" ? "bands" : "over each"})`;
+  set.at.length
+    ? `${describeCutoffs(kind, set)} (${set.style === "bands" ? "bands" : "over each"})`
+    : describeCutoffs(kind, set);
 // Summaries of a row's default columns and staffing table
 export function columnsSummary(c: unknown, fixed?: boolean): string {
   if (!c || typeof c !== "object")

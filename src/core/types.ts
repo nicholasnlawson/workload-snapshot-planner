@@ -89,16 +89,18 @@ export interface Surgeon {
 }
 
 // The time cut-offs of one kind of workload table column: Hx (hours
-// since admission), PRI (hours since the PRI status), Not r/v (days since
-// the status was reviewed) or Unreviewed items (age of the prescription)
-export type CutoffKind = "hx" | "pri" | "notRv" | "unrev";
+// since admission), UQ, Q, PRI and TMR (hours since the status was set),
+// Not r/v (days since the status was reviewed) or Unreviewed items (age
+// of the prescription)
+export type CutoffKind = "hx" | "uq" | "q" | "pri" | "tmr" | "notRv" | "unrev";
 // "bands": each cut-off starts a column that ends at the next one (18, 24,
 // 48 gives 18-24, 24-48 and >48); "over": each cut-off is its own "over"
 // column, so the counts overlap (48 hrs, 7 days gives >48 hrs and >7 days)
 export type CutoffStyle = "bands" | "over";
 export type CutoffUnit = "hrs" | "days";
 export interface CutoffSet {
-  // The cut-offs, in increasing order (one column each)
+  // The cut-offs, in increasing order (one column each; none: no time
+  // columns for the kind)
   at: number[];
   unit: CutoffUnit;
   style: CutoffStyle;

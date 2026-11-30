@@ -108,8 +108,9 @@ export const buildTemplate = (t: TemplateText): string => `<header>
   <!--
     PAGE: DIRECTORATE SETTINGS EDITOR
     Sets, for each directorate, the workload table columns everyone sees by
-    default and the time cut-offs its columns use (the Hx time bands, PRI,
-    Not r/v and Unreviewed items ages). Saving makes the change for everyone.
+    default and the time cut-offs its columns use (the Hx time bands, UQ, Q,
+    PRI, TMR, Not r/v and Unreviewed items ages). Saving makes the change for
+    everyone.
   -->
   <section id="dsetPage" class="card" data-page="settings">
     <h2>Directorate settings</h2>
@@ -119,8 +120,8 @@ export const buildTemplate = (t: TemplateText): string => `<header>
       Sets each directorate's <b>default columns</b> in the workload table, the <b>time cut-offs</b> its columns use and its <b>staffing table</b>. Click a row (or <b>Edit</b>) to change it; <b>Save</b> shows every change before saving.<br>
       Every directorate is listed: the built-in ones, those used in the Ward directory and any added with <b>Add directorate</b> (which can then be chosen in the Ward directory).<br>
       The <b>Default</b> row is used for every directorate without settings of its own, for anything a directorate leaves as <b>Same as Default</b>, and for <b>All loaded wards</b> and <b>Not in directory</b>; values a row takes from elsewhere are shown in grey.<br>
-      Each kind of column (<b>Hx time bands</b>, <b>PRI patients</b>, <b>Patients not r/v</b>, <b>Unreviewed meds</b>) has its own cut-offs: how many there are (one column each), their unit (hrs or days), and their style. <b>Bands</b> run from each cut-off up to the next: <b>18, 24, 48</b> hrs gives 18&ndash;24 hrs, 24&ndash;48 hrs and &gt;48 hrs. <b>Over each cut-off</b> gives one &ldquo;over&rdquo; column per cut-off, so the counts overlap: <b>48, 168</b> hrs gives &gt;48 hrs and &gt;7 days (as Unreviewed items always has).<br>
-      Hx counts patients needing a history by hours since admission (Hx Total also counts those admitted less than the first cut-off ago); PRI counts PRI patients by the age of their status; Not r/v counts patients by how long ago their status was reviewed; Unreviewed meds counts review list items by how long before the review list they were prescribed. Hours of 7 days or more that are whole days are shown in days.<br>
+      Each kind of column (<b>Hx time bands</b>, <b>UQ patients</b>, <b>Q patients</b>, <b>PRI patients</b>, <b>TMR patients</b>, <b>Patients not r/v</b>, <b>Unreviewed meds</b>) has its own cut-offs: how many there are (one column each; <b>None</b> gives no time columns, just the total), their unit (hrs or days), and their style. PRC has no cut-offs, as its initial review is done. <b>Bands</b> run from each cut-off up to the next: <b>18, 24, 48</b> hrs gives 18&ndash;24 hrs, 24&ndash;48 hrs and &gt;48 hrs. <b>Over each cut-off</b> gives one &ldquo;over&rdquo; column per cut-off, so the counts overlap: <b>48, 168</b> hrs gives &gt;48 hrs and &gt;7 days (as Unreviewed items always has).<br>
+      Hx counts patients needing a history by hours since admission (Hx Total also counts those admitted less than the first cut-off ago); UQ, Q, PRI and TMR count patients with that status by the age of their status (UQ, Q and TMR have no cut-offs unless given some); Not r/v counts patients by how long ago their status was reviewed; Unreviewed meds counts review list items by how long before the review list they were prescribed. Hours of 7 days or more that are whole days are shown in days.<br>
       <b>Default columns</b> chooses the columns everyone sees for the directorate; anyone can still change them on their own computer with <b>Columns&hellip;</b> on the Workload table page.<br>
       <b>Staffing table</b> lays out the boxes shown above the table when <b>Include staffing &amp; pharmacist allocation</b> is ticked: their labels, how many go in each row, their order, and grey blank cells.<br>
       Changes take effect for everyone ${t.savedAs.dset}
@@ -403,8 +404,9 @@ ${t.afterButtons}
       <b>Hx.</b> = History required <b>Total</b> = all patients with history required; the hrs columns separate them by time since admission (cut-offs can be configured in directorate settings)<br>
       <b>UQ</b> = Urgent Queries<br>
       <b>Q</b> = Outstanding Queries<br>
-      <b>PRI</b> = Review Incomplete (a cut-off period can be specified in directorate settings)<br>
+      <b>PRI</b> = Review Incomplete<br>
       <b>TMR</b> = Tech Meds Rec<br>
+      UQ, Q, PRI and TMR can be split by the age of the status (cut-offs can be configured in directorate settings)<br>
       <b>PRC</b> = Review Complete<br>
       <b>Not r/v &gt;1 week</b> = patients with a status whose last PCP update was more than 7 days before the report date (cut-off period can be configured in directorate settings)<br>
       <b>Unreviewed items</b> come from the review list. <b>Total</b> = all unreviewed items; the hrs columns categorise them by time since prescription (cut-offs can be configured in directorate settings). &ndash; means no review list was loaded for that ward.<br> 

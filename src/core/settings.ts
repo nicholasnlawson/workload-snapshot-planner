@@ -2,9 +2,11 @@
 // DIRECTORATE SETTINGS (DEFAULT COLUMNS AND TIME CUT-OFFS)
 // =====================================================================
 // Each directorate can have its own default columns for the workload
-// table and its own time cut-offs for the four kinds of age column: the
-// Hx time bands, PRI, Not r/v and Unreviewed items. Each kind has its
-// cut-offs (one column each), a unit (hrs or days) and a style: bands
+// table and its own time cut-offs for each kind of age column: the Hx
+// time bands, UQ, Q, PRI, TMR, Not r/v and Unreviewed items (PRC has
+// none: the initial review is done). Each kind has its cut-offs (one
+// column each, or none for no time columns), a unit (hrs or days) and a
+// style: bands
 // (18, 24, 48 gives 18-24, 24-48 and >48) or "over" each cut-off (the
 // counts overlap: 48 hrs and 7 days gives >48 hrs and >7 days). The entry
 // for directorate "*" is the default: it is used for every directorate
@@ -27,17 +29,43 @@ import type {
 import { clean, esc } from "./util";
 
 export const DEFAULT_DIRECTORATE = "*";
-export const CUTOFF_KINDS: CutoffKind[] = ["hx", "pri", "notRv", "unrev"];
+// In workload table order
+export const CUTOFF_KINDS: CutoffKind[] = [
+  "hx",
+  "uq",
+  "q",
+  "pri",
+  "tmr",
+  "notRv",
+  "unrev",
+];
 // What each kind is called on the settings page and in messages
 export const CUTOFF_NAMES: Record<CutoffKind, string> = {
   hx: "Hx time bands",
+  uq: "UQ patients",
+  q: "Q patients",
   pri: "PRI patients",
+  tmr: "TMR patients",
   notRv: "Patients not r/v",
   unrev: "Unreviewed meds",
 };
+// Short names (the table's column headings)
+export const CUTOFF_SHORT: Record<CutoffKind, string> = {
+  hx: "Hx",
+  uq: "UQ",
+  q: "Q",
+  pri: "PRI",
+  tmr: "TMR",
+  notRv: "Not r/v",
+  unrev: "Unreviewed items",
+};
+// UQ, Q and TMR have no time columns unless a directorate gives them some
 export const BUILTIN_CUTOFFS: Cutoffs = {
   hx: { at: [18, 24, 48], unit: "hrs", style: "bands" },
+  uq: { at: [], unit: "hrs", style: "bands" },
+  q: { at: [], unit: "hrs", style: "bands" },
   pri: { at: [24], unit: "hrs", style: "bands" },
+  tmr: { at: [], unit: "hrs", style: "bands" },
   notRv: { at: [7], unit: "days", style: "bands" },
   // 168 hrs is shown as 7 days
   unrev: { at: [48, 168], unit: "hrs", style: "over" },
@@ -57,10 +85,11 @@ const obj = (x: unknown) =>
     unknown
   >;
 
-// Problem with a list of cut-offs, or "" if it can be used (an Hx band
-// may start at 0 hrs; the other kinds count ages over the cut-off)
+// Problem with a list of cut-offs, or "" if it can be used (none is
+// allowed: no time columns; an Hx band may start at 0 hrs; the other
+// kinds count ages over the cut-off)
 export function cutoffsProblem(kind: CutoffKind, b: unknown): string {
-  if (!Array.isArray(b) || !b.length) return "give at least one number";
+  if (!Array.isArray(b)) return "give a list of numbers";
   if (b.length > MAX_CUTOFFS) return `give at most ${MAX_CUTOFFS} numbers`;
   if (!b.every(isWhole)) return "use whole numbers";
   if (kind !== "hx" && b.includes(0)) return "use whole numbers above 0";
@@ -136,11 +165,14 @@ export function cutoffText(kind: CutoffKind, set: CutoffSet, i = 0): string {
   const { vals, word } = shownAs(kind, set, [set.at[i]]);
   return `${vals[0]} ${word}`;
 }
-// A kind's columns in words, e.g. "18-24 hrs, 24-48 hrs, >48 hrs"
+// A kind's columns in words, e.g. "18-24 hrs, 24-48 hrs, >48 hrs" ("no
+// cut-offs" when it has none)
 export const describeCutoffs = (kind: CutoffKind, set: CutoffSet): string =>
-  cutoffRanges(kind, set)
-    .map((r) => `${r.text} ${r.word}`)
-    .join(", ");
+  set.at.length
+    ? cutoffRanges(kind, set)
+        .map((r) => `${r.text} ${r.word}`)
+        .join(", ")
+    : "no cut-offs";
 
 // Staffing table limits
 export const MAX_STAFF_PER_ROW = 4;
@@ -377,12 +409,12 @@ export function cutoffsFor(s: State, sel: string): Cutoffs {
 export function cutoffNote(s: State, sel: string): string {
   const c = cutoffsFor(s, sel);
   if (JSON.stringify(c) === JSON.stringify(BUILTIN_CUTOFFS)) return "";
-  const part = (k: CutoffKind, name: string) =>
-    `${name} ${esc(describeCutoffs(k, c[k]))}`;
   return (
     `<b>Time cut-offs here</b> (set on the Directorate settings page): ` +
-    `${part("hx", "Hx")}; ${part("pri", "PRI")}; ${part("notRv", "Not r/v")}; ` +
-    `${part("unrev", "Unreviewed items")}.`
+    CUTOFF_KINDS.map(
+      (k) => `${CUTOFF_SHORT[k]} ${esc(describeCutoffs(k, c[k]))}`,
+    ).join("; ") +
+    "."
   );
 }
 

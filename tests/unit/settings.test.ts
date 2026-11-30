@@ -127,6 +127,7 @@ describe("directorate settings", () => {
     ]);
     const pri48 = { at: [48], unit: "hrs", style: "bands" };
     expect(cutoffsFor(s, "Surgery")).toEqual({
+      ...BUILTIN_CUTOFFS,
       hx: { at: [6, 12, 18, 24, 48], unit: "hrs", style: "bands" },
       pri: pri48,
       notRv: { at: [14], unit: "days", style: "bands" },
@@ -434,6 +435,68 @@ describe("directorate settings", () => {
     expect([st2.hx1d, st2.notRv, st2.notRv2]).toEqual([2, 1, 0]);
   });
 
+  it("UQ, Q and TMR can have cut-offs, and any kind can have none", () => {
+    const s = state([
+      {
+        directorate: "Medicine",
+        uq: { at: [24], unit: "hrs", style: "bands" },
+        q: { at: [1, 2], unit: "days", style: "over" },
+        tmr: { at: [12], unit: "hrs", style: "bands" },
+        hx: { at: [], unit: "hrs", style: "bands" },
+        pri: { at: [], unit: "hrs", style: "bands" },
+        notRv: { at: [], unit: "days", style: "bands" },
+        unrev: { at: [], unit: "hrs", style: "over" },
+      },
+    ]);
+    expect(s.dsetProblems).toEqual([]);
+    const c = cutoffsFor(s, "Medicine");
+    expect(statCols(c).map((col) => [col.key, col.text])).toEqual([
+      ["hx", "Hx"],
+      ["UQ", "UQ"],
+      ["uq1", "UQ >24 hrs"],
+      ["Q", "Q"],
+      ["q1", "Q >1 day"],
+      ["q2", "Q >2 days"],
+      ["PRI", "PRI"],
+      ["TMR", "TMR"],
+      ["tmr1", "TMR >12 hrs"],
+      ["PRC", "PRC"],
+      ["unrev", "Unreviewed"],
+    ]);
+    const status = (code: string, h: number) => ({
+      code,
+      date: hoursAgo(h),
+      comment: "",
+    });
+    s.wards.get("A1")!.patients = [
+      patient("1", 100, status("UQ", 10)),
+      patient("2", 100, status("UQ", 30)),
+      patient("3", 100, status("Q", 30)),
+      patient("4", 100, status("Q", 50)),
+      patient("5", 100, status("TMR", 20)),
+      patient("6", 100, status("PRC", 50)),
+      patient("7", 100),
+    ];
+    const st = wardStats(s, s.wards.get("A1")!, c);
+    expect([st.hx, st.UQ, st.uq1, st.Q, st.q1, st.q2, st.TMR, st.tmr1]).toEqual(
+      [1, 2, 1, 2, 2, 1, 1, 1],
+    );
+    expect(buildHTML(s, view("Medicine"), false)).toContain(
+      "<th>UQ<br>&gt;24 hrs</th>",
+    );
+    // The Default row (and other directorates) keep the legacy columns
+    expect(statCols(cutoffsFor(s, "Surgery")).map((col) => col.key)).toEqual(
+      statCols().map((col) => col.key),
+    );
+    expect(
+      validateDraft(
+        "dset",
+        [{ directorate: "A", uq: { at: [], unit: "hrs", style: "bands" } }],
+        [],
+      ).errors,
+    ).toEqual([]);
+  });
+
   it("dsetChanges lists each change, old and new, with the new headings", () => {
     const s = state([{ directorate: "*", priHrs: 36 }]);
     const changes = dsetChanges(s, [
@@ -449,13 +512,13 @@ describe("directorate settings", () => {
         directorate: "Default",
         lines: ["PRI patients: >36 hrs (bands) → built-in: >24 hrs (bands)"],
         headings:
-          "Hx time bands: 18-24 hrs, 24-48 hrs, >48 hrs; PRI patients: >24 hrs; Patients not r/v: >1 week; Unreviewed meds: >48 hrs, >7 days",
+          "Hx time bands: 18-24 hrs, 24-48 hrs, >48 hrs; UQ patients: no cut-offs; Q patients: no cut-offs; PRI patients: >24 hrs; TMR patients: no cut-offs; Patients not r/v: >1 week; Unreviewed meds: >48 hrs, >7 days",
       },
       {
         directorate: "Medicine",
         lines: ["PRI patients: same as Default → 24-48 hrs, >48 hrs (bands)"],
         headings:
-          "Hx time bands: 18-24 hrs, 24-48 hrs, >48 hrs; PRI patients: 24-48 hrs, >48 hrs; Patients not r/v: >1 week; Unreviewed meds: >48 hrs, >7 days",
+          "Hx time bands: 18-24 hrs, 24-48 hrs, >48 hrs; UQ patients: no cut-offs; Q patients: no cut-offs; PRI patients: 24-48 hrs, >48 hrs; TMR patients: no cut-offs; Patients not r/v: >1 week; Unreviewed meds: >48 hrs, >7 days",
       },
       { directorate: "Theatres", lines: ["New directorate."], headings: "" },
     ]);

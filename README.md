@@ -56,7 +56,8 @@ item. Times are milliseconds since 1970 (UTC). Snapshots are saved as JSON
 (`snapshotText`, with a version number) and read back with `parseSnapshot`,
 which keeps only these fields and refuses anything else.
 
-The directorate cut-offs (Hx bands, PRI, Not r/v, Unreviewed items) are applied
+The directorate cut-offs (Hx bands, UQ, Q, PRI, TMR, Not r/v, Unreviewed items;
+any kind may have none) are applied
 when the table is drawn, so changing them changes the table for snapshots
 already saved. Boarders are worked out again from the consultant mnemonics
 each time, so a change to the surgeon list or the Surgical ward ticks counts

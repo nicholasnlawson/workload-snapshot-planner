@@ -14,6 +14,14 @@
   margin: 0;
   background: #f2f4f7;
   color: #212b32;
+  text-align: left;
+}
+/* The host page may style every input and select (the PCF test harness
+   makes them 92% wide with padding, and centres text): keep the browser's
+   own sizes. :where keeps this weaker than any rule below. */
+.wp-root :where(input, select) {
+  width: auto;
+  padding: revert;
 }
 .wp-root header {
   background: var(--accent);
