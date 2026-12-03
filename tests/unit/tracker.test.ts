@@ -33,12 +33,12 @@ beforeAll(async () => {
 });
 
 describe("copy for Workload Tracker", () => {
-  it("headers, then one row per patient on the selected directorate's wards", () => {
-    const rows = trackerRows(s, "Surgery");
+  it("headers, then one row per patient on all loaded wards, whatever the directorate", () => {
+    const rows = trackerRows(s);
     expect(rows[0]).toEqual(TRACKER_HEADERS);
     expect(rows.slice(1).every((r) => r.length === 14)).toBe(true);
     expect(new Set(rows.slice(1).map((r) => r[0]))).toContain("DGC30");
-    expect(rows.slice(1).some((r) => r[0] === "DGB20")).toBe(false);
+    expect(rows.slice(1).some((r) => r[0] === "DGB20")).toBe(true);
     // DGC30 bed 1 in the report: bed and status comment aren't saved
     expect(
       rows.find((r) => r[0] === "DGC30" && r[9] === "2026-10-27 10:42"),
@@ -53,14 +53,13 @@ describe("copy for Workload Tracker", () => {
       "2026-10-30 11:20",
       TRACKER_MASK,
     ]);
-    const all = trackerRows(s, "__all").length - 1;
-    expect(all).toBe(
+    expect(rows.length - 1).toBe(
       [...s.wards.values()].reduce((n, w) => n + w.patients.length, 0),
     );
   });
 
   it("only medical boarders keep their bed", () => {
-    const beds = trackerRows(s, "__all")
+    const beds = trackerRows(s)
       .slice(1)
       .filter((r) => r[1] !== TRACKER_MASK)
       .map((r) => `${r[0]} ${r[1]}`)
@@ -75,13 +74,13 @@ describe("copy for Workload Tracker", () => {
   });
 
   it("no names, hospital numbers, birthdates or comments", () => {
-    const text = trackerText(s, "__all");
+    const text = trackerText(s);
     expect(raw).toMatch(/ATKINSON,Marjorie/);
     expect(raw).toMatch(/No queries/);
     expect(text).not.toMatch(/ATKINSON|Marjorie|X0\d{7}|14\/03\/1948|queries/);
     // Notes (community pharmacy etc.) are left blank
     expect(
-      trackerRows(s, "__all")
+      trackerRows(s)
         .slice(1)
         .every((r) => r[10] === ""),
     ).toBe(true);

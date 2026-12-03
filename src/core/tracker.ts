@@ -4,11 +4,11 @@
 // The Workload Tracker workbook's Import sheet takes the Ward List as a
 // table, one row per patient, pasted into cell A1; its "Run AUTO Populate
 // Tables" button works out the ward figures from it. trackerText() builds
-// that table (tab-separated, headers first) for the wards in the selected
-// directorate, from the snapshots. Fields a snapshot doesn't keep are
-// masked: name, hospital number, birthdate, age, sex, the status comment
-// and the bed (except a medical boarder's); notes are blank. Ward,
-// consultant, admission and status code and time are kept.
+// that table (tab-separated, headers first) for all loaded wards,
+// whichever directorate is shown, from the snapshots. Fields a snapshot
+// doesn't keep are masked: name, hospital number, birthdate, age, sex,
+// the status comment and the bed (except a medical boarder's); notes are
+// blank. Ward, consultant, admission and status code and time are kept.
 import type { Patient, State, Ward } from "./types";
 import { visibleWards } from "./wards";
 
@@ -54,11 +54,11 @@ const trackerRow = (code: string, p: Patient): string[] => [
   p.status ? p.status.comment || TRACKER_MASK : "",
 ];
 
-// Wards in the directorate's order, each under its code on the report
-// (a combined ward gives each of its parts)
-export function trackerRows(s: State, sel: string): string[][] {
+// All loaded wards in the ward directory's order, each under its code on
+// the report (a combined ward gives each of its parts)
+export function trackerRows(s: State): string[][] {
   const rows = [TRACKER_HEADERS];
-  for (const w of visibleWards(s, sel)) {
+  for (const w of visibleWards(s, "__all")) {
     if (w.closed) continue;
     const parts = (w.parts ?? [w.code])
       .map((c) => s.wards.get(c))
@@ -70,7 +70,7 @@ export function trackerRows(s: State, sel: string): string[][] {
   return rows;
 }
 
-export const trackerText = (s: State, sel: string): string =>
-  trackerRows(s, sel)
+export const trackerText = (s: State): string =>
+  trackerRows(s)
     .map((r) => r.join("\t"))
     .join("\r\n") + "\r\n";

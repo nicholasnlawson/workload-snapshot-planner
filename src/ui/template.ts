@@ -349,7 +349,7 @@ ${t.afterButtons}
     >
     <button id="colBtn" class="btn">Columns&hellip;</button>
     <button id="copyBtn" class="btn primary">Copy</button>
-    <button id="trackerBtn" class="btn" title="Patient rows (names and hospital numbers masked) for the Import sheet of the Workload Tracker spreadsheet">
+    <button id="trackerBtn" class="btn" title="Patient rows for all loaded wards (names and hospital numbers masked) for the Import sheet of the Workload Tracker spreadsheet">
       Copy for Workload Tracker
     </button>
     <!-- Save as CSV is switched off for now; uncomment to bring it back
