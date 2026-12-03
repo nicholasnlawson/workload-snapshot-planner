@@ -8,7 +8,7 @@
 - Verify: `npm run check` (typecheck, lint, format, unit tests), then `npm run build:pcf`
   (or `npm run build` when the .NET SDK is available).
 - Privacy is the point of this project: uploaded reports are read in the browser and only the
-  anonymised `Snapshot` (src/core/types.ts, src/core/snapshot.ts) is sent out via `saveRequest`.
+  de-identified `Snapshot` (src/core/types.ts, src/core/snapshot.ts) is sent out via `saveRequest`.
   Never add names, hospital numbers, birthdates, ages, sex, status comments, medicines, doses,
   history or non-boarder beds to a snapshot, and never send report text out. `parseSnapshot` keeps
   only the known fields. tests/unit/snapshot.test.ts pins this. A snapshot format change must bump

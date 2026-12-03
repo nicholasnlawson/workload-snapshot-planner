@@ -1,5 +1,5 @@
 // Loads reports into a planner state the way the app does: each report is
-// reduced to its anonymised snapshot, and the planner is rebuilt from the
+// reduced to its de-identified snapshot, and the planner is rebuilt from the
 // snapshots (only the latest upload of each kind, as in the Power App)
 import { readFileSync } from "node:fs";
 import { join } from "node:path";

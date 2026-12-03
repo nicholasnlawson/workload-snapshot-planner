@@ -1,7 +1,7 @@
 // =====================================================================
 // SHARED SNAPSHOTS AND LISTS (SAVED IN SHAREPOINT BY THE HOST APP)
 // =====================================================================
-// Each uploaded report is reduced to an anonymised snapshot (see
+// Each uploaded report is reduced to a de-identified snapshot (see
 // src/core/snapshot.ts). Only the snapshot is saved, in the
 // WorkloadSnapshots SharePoint list (by the host app), split into chunks
 // that fit in a SharePoint text column. Everyone who opens the app gets

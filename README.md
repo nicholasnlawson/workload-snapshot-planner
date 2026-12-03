@@ -3,7 +3,7 @@
 Builds the daily directorate workload table from Pharmacy **Ward List** and
 **Review List** reports, and finds medical boarders on surgical wards. It
 runs as a Power Apps / Teams code component (PCF control). Reports are read
-in the uploader's browser, and **only anonymised snapshots** (times, status
+in the uploader's browser, and **only de-identified snapshots** (times, status
 codes, consultant mnemonics, counts and medical boarders' beds) are saved in
 SharePoint and shared with everyone.
 
@@ -23,7 +23,7 @@ src/
     wardList.ts      reading Ward List reports (incl. ward list with history)
     reviewList.ts    reading Review List reports (unreviewed prescriptions)
     pages.ts         PDF/text page handling (PDF.js rows <-> fixed-width text)
-    snapshot.ts      reports -> anonymised snapshots, and snapshots -> wards
+    snapshot.ts      reports -> de-identified snapshots, and snapshots -> wards
     reports.ts       reading uploaded files, newest-report rules, rebuilding from snapshots
     lists.ts         reading the lists (ward directory, surgeons, directorate settings)
     settings.ts      directorate settings: default columns and time cut-offs
@@ -122,7 +122,8 @@ npm run pull-lists   # copy the live app's lists into data/ (see below)
    listed beds now give numbers of patients (unrecognised status codes, no
    admission date, no consultant). The check for unreviewed items not matched to
    a patient is gone (snapshots keep no hospital numbers).
-5. **Copy for Workload Tracker** fills the columns a snapshot doesn't keep with
+5. **Copy for Workload Tracker** copies all loaded wards, whichever
+   directorate is shown, and fills the columns a snapshot doesn't keep with
    `~~~~~`: bed (except medical boarders'), surname, forename, x_number, dob,
    age, sex and status_comment; notes are blank. Ward, consultant, admission
    time and status code and time are kept.

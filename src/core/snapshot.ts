@@ -1,5 +1,5 @@
 // =====================================================================
-// ANONYMISED SNAPSHOTS OF UPLOADED REPORTS
+// DE-IDENTIFIED SNAPSHOTS OF UPLOADED REPORTS
 // =====================================================================
 // A report is read on the computer it was uploaded from, and only its
 // snapshot leaves that computer (saved in SharePoint by the Power App).

@@ -1,4 +1,4 @@
-// Anonymised snapshots: the workload table built from them (after the
+// De-identified snapshots: the workload table built from them (after the
 // SharePoint round trip) is exactly the one the original Workload Planner
 // built from the full reports, and they hold nothing that identifies a
 // patient

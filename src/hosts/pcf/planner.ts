@@ -9,7 +9,7 @@
 // - The lists (and directorate settings) are read from, and saved to, the
 //   WorkloadSnapshotConfig SharePoint list (through the host app). The
 //   built-in copies (from data/) are used until a list is first saved.
-// - Uploaded reports are read here and only their anonymised snapshots
+// - Uploaded reports are read here and only their de-identified snapshots
 //   (src/core/snapshot.ts) are saved, in the WorkloadSnapshots SharePoint
 //   list (through the host app), so that everyone who opens the app sees
 //   the same table. Snapshots are cleared 12 hours after upload.
@@ -86,7 +86,7 @@ export function mountPcfPlanner(
         dset: "once saved.",
       },
       stepTwoNote:
-        "\n      The reports are read on this computer and only anonymised numbers\n      (times, status codes, consultant mnemonics and medical boarders' beds)\n      are shared with everyone who opens the planner. They are cleared\n      automatically 12 hours after they were uploaded.",
+        "\n      The reports are read on this computer and only de-identified numbers\n      (times, status codes, consultant mnemonics and medical boarders' beds)\n      are shared with everyone who opens the planner. They are cleared\n      automatically 12 hours after they were uploaded.",
       reportButtons:
         '      <button id="refreshBtn" class="btn">Refresh</button>\n      <button id="clearBtn" class="btn">Clear reports (for everyone)</button>',
       afterButtons: '    <div id="shareMsg" class="share-msg"></div>',
@@ -97,7 +97,7 @@ export function mountPcfPlanner(
       dataProblem: (kind) =>
         `The saved <b>${LISTS[kind].title}</b> couldn't be read. Save it again from the ${LISTS[kind].page} page.`,
       reportsHeading:
-        "Reports loaded (anonymised snapshots shared with everyone; each is cleared 12 hours after upload):",
+        "Reports loaded (de-identified snapshots shared with everyone; each is cleared 12 hours after upload):",
       fileMeta: (f) =>
         f.meta
           ? `, uploaded ${f.meta.by ? `by ${esc(f.meta.by)} ` : ""}${fmtDateTime(new Date(f.meta.at))}`
@@ -111,7 +111,7 @@ export function mountPcfPlanner(
     reportTtlMs: REPORT_TTL_MS,
     latestReportsOnly: true,
     withMeta: true,
-    // Only the anonymised snapshots are saved in SharePoint
+    // Only the de-identified snapshots are saved in SharePoint
     publishSnapshots(snaps) {
       requestSave({ op: "addReports", rows: snapshotRows(snaps) });
       planner.showMessage(

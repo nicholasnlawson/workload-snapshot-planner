@@ -2,7 +2,7 @@
 // LOADING REPORTS INTO THE PLANNER
 // =====================================================================
 // Uploaded report files are read here (readReportFiles), reduced to
-// anonymised snapshots (snapshot.ts), and only the snapshots are kept and
+// de-identified snapshots (snapshot.ts), and only the snapshots are kept and
 // shared. The planner is rebuilt from all the snapshots, ward lists first
 // and review lists after them, whatever order they were uploaded in.
 import type {

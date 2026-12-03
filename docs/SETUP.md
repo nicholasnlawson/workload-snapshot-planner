@@ -9,7 +9,7 @@ alongside the original Workload Planner.
 | What | Where |
 | --- | --- |
 | Lists (ward directory, surgeon mnemonics, directorate settings) | The **WorkloadSnapshotConfig** SharePoint list. Until a list is first saved from the app, the built-in copy (taken from the `data/*.js` files) is used |
-| Uploaded reports | **Not saved.** Each report is read in the browser of the person who uploads it, and only an anonymised **snapshot** of it (numbers, times and codes, below) is saved in the **WorkloadSnapshots** SharePoint list, so **everyone who opens the app sees the same table**. Snapshots are **permanently deleted 12 hours after upload** (not sent to the recycle bin) |
+| Uploaded reports | **Not saved.** Each report is read in the browser of the person who uploads it, and only a de-identified **snapshot** of it (numbers, times and codes, below) is saved in the **WorkloadSnapshots** SharePoint list, so **everyone who opens the app sees the same table**. Snapshots are **permanently deleted 12 hours after upload** (not sent to the recycle bin) |
 | **Clear reports (for everyone)** | Permanently deletes the shared snapshots straight away |
 | Typed-in boxes (pharmacists, comments, boarders) | Kept on your screen only |
 
@@ -107,7 +107,7 @@ The check works by reading the text, so it also counts some harmless text
 "context"); reword such text rather than loosening the check.
 
 The only data path out of the control is then its `saveRequest` output, which
-the app writes to SharePoint; for reports it carries only the anonymised
+the app writes to SharePoint; for reports it carries only the de-identified
 snapshots. The check stops changes being built by mistake.
 The runtime enforcement is the environment settings in step 7.
 
